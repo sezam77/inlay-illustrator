@@ -42,7 +42,11 @@ export const PAGE_TITLES = {
   model: "Model settings", // 모델설정
   "image-model": "Image generation model settings", // 이미지 생성 모델 설정
   system: "System settings", // 시스템설정
-  logs: "Run logs" // 실행 로그
+  logs: "Run logs", // 실행 로그
+  "fork-streaming": "Streaming mode",
+  "fork-prompts": "Prompt rules & review",
+  "fork-inspector": "Prompt inspector",
+  "fork-display": "Display"
 } as const;
 
 /* ---------------------------------------------------------------------------------------------- */

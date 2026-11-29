@@ -43,6 +43,7 @@ import type {
   SceneSystem,
   SelectionSummary,
 } from "./atelier.js";
+import type { ForkSettings, ImageReviewDecision, ImageReviewRequest, InspectorEntry, StreamProfile, StreamProfileScope } from "./fork.js";
 
 export const RPC_PROTOCOL_VERSION = 1;
 /** Message `type` used on the Spindle frontend/backend channel. */
@@ -588,6 +589,21 @@ export interface RpcMethods {
   "atelier.execution.setMode": { params: { mode: "default" | "comic" }; result: { state: AtelierState } };
   /** Reset an unreadable part (the stored file is kept in `config/legacy/`). */
   "atelier.repair": { params: { part: "catalog" | "library" | "freeGeneration"; confirm: true }; result: { state: AtelierState } };
+
+  /* Fork additions (contract fork.ts): prompt inspector, prompt rules, review gate, streaming mode */
+  "fork.settings.get": { params: Empty; result: { settings: ForkSettings } };
+  "fork.settings.set": { params: { settings: ForkSettings }; result: { settings: ForkSettings } };
+  "fork.inspector.list": { params: Empty; result: { entries: InspectorEntry[] } };
+  "fork.inspector.clear": { params: Empty; result: Ok };
+  "fork.review.list": { params: Empty; result: { reviews: ImageReviewRequest[] } };
+  "fork.review.resolve": { params: ImageReviewDecision; result: { ok: boolean } };
+  /** Profiles of a chat's scope (no chatId: the active chat). */
+  "fork.profiles.get": { params: { chatId?: string }; result: StreamProfileScope };
+  "fork.profiles.save": { params: { key: string; profiles: StreamProfile[] }; result: { profiles: StreamProfile[] } };
+  /** The instruction the roleplay model would get now (no chatId: the active chat). */
+  "fork.stream.preview": { params: { chatId?: string }; result: { text: string; scopeKey: string; enabled: boolean } };
+  /** Render a streamed illustration again (`index` = position among the message's illustrations). */
+  "fork.stream.reroll": { params: { chatId: string; messageId: string; index: number }; result: Ok };
 }
 
 export type RpcMethod = keyof RpcMethods;
@@ -616,6 +632,11 @@ export interface RpcEvents {
   error: { error: RpcError; context?: string };
   /** After every write of `config/atelier.json`. */
   "atelier.changed": AtelierChangedEvent;
+  /* Fork additions */
+  "fork.settings.changed": { settings: ForkSettings };
+  "fork.inspector.appended": { entry: InspectorEntry };
+  "fork.review.changed": { reviews: ImageReviewRequest[] };
+  "fork.profiles.changed": { key: string };
 }
 export type RpcEventName = keyof RpcEvents;
 
@@ -674,12 +695,15 @@ export const RPC_METHODS = [
   "atelier.documents.create", "atelier.documents.import", "atelier.documents.save", "atelier.documents.rename", "atelier.documents.delete", "atelier.documents.resetBuiltIn", "atelier.documents.activate", "atelier.documents.export", "atelier.documents.rawSource",
   "atelier.instructions.select", "atelier.instructions.create", "atelier.instructions.remove", "atelier.instructions.save", "atelier.instructions.setOutputMode", "atelier.instructions.setSystems", "atelier.instructions.setOption", "atelier.instructions.setSizes", "atelier.instructions.restore", "atelier.instructions.importLegacyDirections",
   "atelier.execution.set", "atelier.execution.setMode", "atelier.repair",
+  "fork.settings.get", "fork.settings.set", "fork.inspector.list", "fork.inspector.clear", "fork.review.list", "fork.review.resolve",
+  "fork.profiles.get", "fork.profiles.save", "fork.stream.preview", "fork.stream.reroll",
 ] as const satisfies readonly RpcMethod[];
 
 export const RPC_EVENTS = [
   "status.changed", "config.changed", "chatImageGeneration.changed", "document.changed", "chatData.changed",
   "generation.progress", "generation.finished", "analysis.progress", "analysis.finished", "outfitImage.progress", "outfitImage.finished",
   "log.appended", "notice", "error", "atelier.changed",
+  "fork.settings.changed", "fork.inspector.appended", "fork.review.changed", "fork.profiles.changed",
 ] as const satisfies readonly RpcEventName[];
 
 // Compile-time completeness checks: every method / event is listed exactly in the runtime arrays.

@@ -244,10 +244,10 @@ describe("generation-count panel placement (AM 0.9.91 Uke / Fke)", () => {
     expect(upper["--ii-am-floating-panel-bottom"]).toBe("auto");
     const lower = floatingStyle({ x: 0.5, y: 0.8 });
     expect(lower["--ii-am-floating-panel-top"]).toBe("auto");
-    expect(lower["--ii-am-floating-panel-bottom"]).toBe("calc(100dvh - var(--ii-am-floating-top) + 8px)");
+    expect(lower["--ii-am-floating-panel-bottom"]).toBe("calc(var(--app-scaled-viewport-height, 100dvh) - var(--ii-am-floating-top) + 8px)");
     // No stored position: the default handle sits low, so the panel opens above it.
     expect(floatingStyle(null)["--ii-am-floating-panel-top"]).toBe("auto");
-    expect(floatingStyle(null)["--ii-am-floating-panel-bottom"]).toBe("calc(100dvh - var(--ii-am-floating-top) + 8px)");
+    expect(floatingStyle(null)["--ii-am-floating-panel-bottom"]).toBe("calc(var(--app-scaled-viewport-height, 100dvh) - var(--ii-am-floating-top) + 8px)");
   });
 
   test("menus open above or below the whole panel, from the space around the panel", () => {

@@ -56,11 +56,15 @@ export function createZoomViewer(ctx: SpindleFrontendContext, app: AppController
     root.setAttribute("aria-modal", "true");
     root.setAttribute("aria-label", ZOOM_LABELS.dialog);
     root.tabIndex = -1;
+    // Interface size and title-bar offset as for the overlay frame (overlay.css): font scale applied as a zoom of the
+    // whole viewer, own lengths divided by it, below the host window chrome.
+    const Z = "var(--ii-am-frame-zoom)";
     root.style.cssText = [
-      "position:fixed", "inset:0", "z-index:9995", "display:none", "flex-direction:column", "overflow:hidden",
-      "width:var(--app-scaled-viewport-width,100vw)", "height:var(--app-scaled-viewport-height,100dvh)",
+      "--ii-am-text-scale:1", "--ii-am-frame-zoom:var(--ii-am-zoom,var(--lumiverse-font-scale,1))", `zoom:${Z}`,
+      "position:fixed", `top:calc(var(--app-window-controls-overlay-top,0px) / ${Z})`, "left:0", "z-index:9995", "display:none", "flex-direction:column", "overflow:hidden",
+      `width:calc(var(--app-scaled-viewport-width,100vw) / ${Z})`, `height:calc((var(--app-scaled-viewport-height,100dvh) - var(--app-window-controls-overlay-top,0px)) / ${Z})`,
       "background:var(--color-background)",
-      "padding:env(safe-area-inset-top,0px) env(safe-area-inset-right,0px) calc(env(safe-area-inset-bottom,0px) + var(--ii-am-keyboard-inset,0px)) env(safe-area-inset-left,0px)",
+      `padding:calc(env(safe-area-inset-top,0px) / ${Z}) calc(env(safe-area-inset-right,0px) / ${Z}) calc(env(safe-area-inset-bottom,0px) / ${Z} + var(--ii-am-keyboard-inset,0px)) calc(env(safe-area-inset-left,0px) / ${Z})`,
       "isolation:isolate"
     ].join(";");
     mount = doc.createElement("div");

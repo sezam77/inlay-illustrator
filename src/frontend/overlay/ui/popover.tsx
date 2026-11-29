@@ -2,6 +2,7 @@ import type { ComponentChildren } from "preact";
 import { useEffect, useId, useLayoutEffect, useRef, useState } from "preact/hooks";
 import { cn } from "./cn.js";
 import { Portal, useLayer } from "./layers.js";
+import { measureFixedFrame, toFrameRect } from "../../lib/ui-scale.js";
 
 export type Placement = { top: number; left: number; maxHeight: number; width?: number };
 
@@ -68,9 +69,11 @@ export function Floating({ open, anchor, onClose, align = "start", matchWidth, c
       const anchorElement = anchor.current;
       const element = panel.current;
       if (!anchorElement || !element) return;
-      const view = anchorElement.ownerDocument.defaultView || window;
-      const rect = anchorElement.getBoundingClientRect();
-      setPlacement(placeBelow(rect, { width: element.offsetWidth, height: element.scrollHeight }, { width: view.innerWidth, height: view.innerHeight }, { align, matchWidth }));
+      // Anchor rect and viewport come in rendered px; the panel's inline top/left are layout px of its fixed frame
+      // (Lumiverse UI scale zooms <body>), so convert before placing.
+      const frame = measureFixedFrame(element.parentElement || element.ownerDocument.body);
+      const rect = toFrameRect(anchorElement.getBoundingClientRect(), frame);
+      setPlacement(placeBelow(rect, { width: element.offsetWidth, height: element.scrollHeight }, { width: frame.width, height: frame.height }, { align, matchWidth }));
     };
     update();
     const view = anchor.current?.ownerDocument.defaultView || window;

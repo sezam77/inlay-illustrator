@@ -50,6 +50,7 @@ import type {
   SpindleHost,
 } from "./types.js";
 import { abortError, asArray, asRecord, errorMessage, sleep, str, TtlCache } from "./util.js";
+import type { LlmForkHooks } from "../fork/services.js";
 
 export const DEFAULT_RETRY_COUNT = 5;
 export const MAX_RETRY_COUNT = 10;
@@ -70,6 +71,8 @@ export interface LlmServiceDeps {
   sleep?: (ms: number, signal?: AbortSignal) => Promise<void>;
   /** Test hook for the capability caches' clock. */
   now?: () => number;
+  /** Fork: prompt rules + prompt inspector (src/backend/fork/services.ts). */
+  fork?: LlmForkHooks;
 }
 
 /** A remembered "no vision" / "no JSON mode" is tried again after this long (a provider or model can change). */
@@ -664,12 +667,23 @@ export function createLlmService(deps: LlmServiceDeps): LlmService {
     const capKey = JSON.stringify([connection.provider, model]);
 
     // The messages sent = source (partition or flat) minus the images dropped so far.
-    const flat = request.flatMessages;
+    // Fork: user prompt rules edit the messages before anything else looks at them. A rule may add a system message at
+    // the top (one more message), which moves every cache breakpoint down by one.
+    const appliedRules = new Set<string>();
+    const rewrite = async (list: LlmMessage[], marks: number[] | undefined): Promise<[LlmMessage[], number[] | undefined]> => {
+      if (!deps.fork) return [list, marks];
+      const result = await deps.fork.rewrite(request.purpose, list);
+      for (const id of result.applied) appliedRules.add(id);
+      const shift = result.messages.length - list.length;
+      return [result.messages, marks && shift > 0 ? marks.map((i) => i + shift) : marks];
+    };
+    const flat = request.flatMessages ? (await rewrite(request.flatMessages, undefined))[0] : undefined;
     let partitionFallback = false;
     let source = request.messages;
     let breakpoints = request.cacheBreakpoints;
     const prepared = request.cachePartition === undefined ? null : prefixPreparedMessages(request.cachePartition, model, connection.provider);
     if (prepared) [source, breakpoints] = [prepared.messages, prepared.cacheBreakpoints];
+    [source, breakpoints] = await rewrite(source, breakpoints);
     if (flat && partitionRejected.has(capKey)) [source, breakpoints] = [flat, undefined];
     let textOnly = false;
     const rejectedTypes = new Set<string>();
@@ -759,6 +773,7 @@ export function createLlmService(deps: LlmServiceDeps): LlmService {
         const elapsedMs = Date.now() - attemptStarted;
         // A reply that used most of the timeout is a warning, so it reaches the host console before requests start failing.
         log(elapsedMs >= timeoutMs * SLOW_ANSWER_SHARE ? "warn" : "info", `${request.purpose}: ${answerSummary({ provider: connection.provider, model, elapsedMs, timeoutMs, chars: raw.length, usage, finishReason, jsonMode, attempt, total })}`);
+        deps.fork?.record({ purpose: request.purpose, provider: connection.provider, model, messages, applied: [...appliedRules], response: raw, error: "", durationMs: Date.now() - started, attempts: attempt });
         return { raw, parsed, connectionId: connection.id, model, attempts: attempt, usage, finishReason, jsonMode, imagesDropped, latencyMs: Date.now() - started };
       } catch (error) {
         if (isAbortLike(error) || options.signal?.aborted) throw abortError(options.signal?.reason);
@@ -767,6 +782,7 @@ export function createLlmService(deps: LlmServiceDeps): LlmService {
         const context = classified.code === "ANALYZER_TIMEOUT" ? ` (${connection.provider}/${model}, request ${messageChars(messages).toLocaleString("en-US")} chars, JSON mode ${jsonMode ? "on" : "off"}, attempt ${attempt}/${total})` : "";
         if (attempt >= total || !isRetryableLlmError(classified)) {
           log("error", `${request.purpose}: ${classified.message}${context}`, { code: classified.code, attempts: attempt, model });
+          deps.fork?.record({ purpose: request.purpose, provider: connection.provider, model, messages, applied: [...appliedRules], response: "", error: `${classified.code}: ${classified.message}`, durationMs: Date.now() - started, attempts: attempt });
           (classified as AnalyzerClientError & { attempts?: number }).attempts = attempt;
           throw classified;
         }

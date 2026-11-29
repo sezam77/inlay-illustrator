@@ -13,890 +13,6 @@ var __export = (target, all) => {
     });
 };
 
-// src/backend/analysis/core/analysis-core.ts
-var exports_analysis_core = {};
-__export(exports_analysis_core, {
-  $3: () => $32,
-  $8: () => $8,
-  $Ee: () => $Ee,
-  $F: () => $F,
-  $Ge: () => $Ge,
-  $Qe: () => $Qe,
-  $et: () => $et,
-  $f: () => $f2,
-  $fe: () => $fe,
-  $i: () => $i2,
-  $le: () => $le,
-  $pt: () => $pt2,
-  $rt: () => $rt,
-  $v: () => $v2,
-  $w: () => $w,
-  AEe: () => AEe,
-  AGe: () => AGe,
-  AL: () => AL,
-  AN: () => AN,
-  AYe: () => AYe,
-  Aet: () => Aet,
-  Af: () => Af2,
-  Afe: () => Afe,
-  Ame: () => Ame2,
-  Ao: () => Ao,
-  Att: () => Att,
-  Ax: () => Ax,
-  Ay: () => Ay,
-  B3: () => B32,
-  B8: () => B8,
-  BEe: () => BEe,
-  BF: () => BF,
-  BGe: () => BGe,
-  BO: () => BO2,
-  BQe: () => BQe,
-  BS: () => BS2,
-  BW: () => BW,
-  BZ: () => BZ,
-  Bce: () => Bce,
-  Bge: () => Bge,
-  Ble: () => Ble,
-  Bpt: () => Bpt2,
-  Bqe: () => Bqe2,
-  Brt: () => Brt,
-  Bs: () => Bs,
-  Btt: () => Btt,
-  Bu: () => Bu2,
-  C$: () => C$,
-  C4: () => C42,
-  CE: () => CE,
-  CEe: () => CEe,
-  CF: () => CF,
-  CG: () => CG,
-  CN: () => CN,
-  CT: () => CT,
-  CYe: () => CYe2,
-  CZ: () => CZ2,
-  Cat: () => Cat,
-  Cce: () => Cce,
-  Cfe: () => Cfe,
-  Ch: () => Ch2,
-  Ck: () => Ck,
-  Cle: () => Cle2,
-  Cme: () => Cme,
-  Cn: () => Cn,
-  Cpe: () => Cpe,
-  Crt: () => Crt,
-  Cte: () => Cte,
-  Ctt: () => Ctt,
-  D2e: () => D2e2,
-  DD: () => DD2,
-  DEe: () => DEe,
-  DF: () => DF,
-  DGe: () => DGe,
-  DZ: () => DZ2,
-  Dc: () => Dc2,
-  Det: () => Det,
-  Dfe: () => Dfe,
-  Do: () => Do,
-  Dpt: () => Dpt2,
-  Dqe: () => Dqe2,
-  Dtt: () => Dtt,
-  Du: () => Du2,
-  E0: () => E02,
-  E2: () => E2,
-  E8: () => E82,
-  EEe: () => EEe,
-  EF: () => EF,
-  EG: () => EG,
-  EYe: () => EYe,
-  EZ: () => EZ,
-  Ec: () => Ec2,
-  Ece: () => Ece,
-  Ek: () => Ek,
-  Em: () => Em2,
-  Eme: () => Eme,
-  Epe: () => Epe,
-  Ete: () => Ete,
-  Ett: () => Ett,
-  Ex: () => Ex,
-  F0: () => F0,
-  F2e: () => F2e,
-  F8: () => F8,
-  FEe: () => FEe,
-  FF: () => FF,
-  FGe: () => FGe,
-  FO: () => FO2,
-  FQe: () => FQe,
-  FZ: () => FZ2,
-  Fb: () => Fb2,
-  Fd: () => Fd,
-  Fet: () => Fet,
-  Ffe: () => Ffe,
-  Fle: () => Fle,
-  Fo: () => Fo2,
-  Fp: () => Fp2,
-  Fpt: () => Fpt2,
-  Fqe: () => Fqe2,
-  Fr: () => Fr,
-  Fs: () => Fs,
-  Ftt: () => Ftt2,
-  Fu: () => Fu,
-  G5: () => G5,
-  GA: () => GA,
-  GC: () => GC,
-  GEe: () => GEe,
-  GGe: () => GGe,
-  GO: () => GO,
-  GR: () => GR,
-  GZ: () => GZ,
-  Gce: () => Gce,
-  Get: () => Get,
-  Gf: () => Gf2,
-  Gl: () => Gl,
-  Gpt: () => Gpt2,
-  Gqe: () => Gqe2,
-  Gtt: () => Gtt,
-  Gu: () => Gu,
-  H3: () => H32,
-  H5: () => H5,
-  HA: () => HA,
-  HEe: () => HEe,
-  HF: () => HF,
-  HGe: () => HGe,
-  HQe: () => HQe,
-  HZ: () => HZ,
-  Hc: () => Hc2,
-  Hce: () => Hce,
-  Hle: () => Hle,
-  Hpt: () => Hpt2,
-  Hqe: () => Hqe2,
-  Hrt: () => Hrt,
-  Hs: () => Hs,
-  Htt: () => Htt,
-  IEe: () => IEe,
-  IGe: () => IGe,
-  IL: () => IL,
-  IN: () => IN,
-  IYe: () => IYe,
-  Ic: () => Ic2,
-  Il: () => Il2,
-  Im: () => Im2,
-  Ime: () => Ime,
-  Is: () => Is2,
-  Itt: () => Itt,
-  Ix: () => Ix,
-  J$: () => J$2,
-  JA: () => JA,
-  JEe: () => JEe,
-  JGe: () => JGe,
-  JI: () => JI2,
-  JL: () => JL2,
-  JQ: () => JQ2,
-  JR: () => JR,
-  JYe: () => JYe,
-  JZ: () => JZ,
-  Jce: () => Jce,
-  Jd: () => Jd2,
-  Jet: () => Jet,
-  Jk: () => Jk,
-  Jkt: () => Jkt,
-  Jl: () => Jl2,
-  Js: () => Js2,
-  K0: () => K02,
-  K2e: () => K2e2,
-  K3: () => K32,
-  KEe: () => KEe,
-  KF: () => KF,
-  KGe: () => KGe,
-  KO: () => KO2,
-  KQe: () => KQe,
-  KZ: () => KZ2,
-  Kb: () => Kb,
-  Ket: () => Ket,
-  Kfe: () => Kfe,
-  Kle: () => Kle,
-  Kp: () => Kp2,
-  Kpt: () => Kpt2,
-  Kqe: () => Kqe2,
-  Ku: () => Ku,
-  Kv: () => Kv2,
-  L2e: () => L2e,
-  L5: () => L5,
-  L8: () => L82,
-  LD: () => LD2,
-  LEe: () => LEe,
-  LF: () => LF,
-  LGe: () => LGe,
-  LO: () => LO2,
-  LQe: () => LQe,
-  LZ: () => LZ2,
-  Lb: () => Lb,
-  Let: () => Let,
-  Lfe: () => Lfe,
-  Lo: () => Lo2,
-  Lqe: () => Lqe2,
-  Ltt: () => Ltt,
-  MEe: () => MEe,
-  MF: () => MF,
-  MG: () => MG,
-  MGe: () => MGe,
-  MZ: () => MZ2,
-  Mc: () => Mc2,
-  Mce: () => Mce,
-  Md: () => Md,
-  Met: () => Met,
-  Mfe: () => Mfe,
-  Mle: () => Mle2,
-  Mte: () => Mte,
-  Mtt: () => Mtt,
-  Mv: () => Mv2,
-  N2: () => N2,
-  NAe: () => NAe2,
-  NEe: () => NEe,
-  NF: () => NF,
-  NG: () => NG2,
-  NGe: () => NGe,
-  NS: () => NS,
-  NYe: () => NYe,
-  NZ: () => NZ,
-  Nat: () => Nat,
-  Nb: () => Nb,
-  Nce: () => Nce,
-  Nd: () => Nd,
-  Net: () => Net,
-  Nh: () => Nh2,
-  Ni: () => Ni,
-  Nle: () => Nle2,
-  Nme: () => Nme,
-  Ns: () => Ns2,
-  Nte: () => Nte,
-  Ntt: () => Ntt,
-  O8: () => O82,
-  OEe: () => OEe,
-  OG: () => OG,
-  OT: () => OT,
-  OZ: () => OZ2,
-  Oce: () => Oce,
-  Od: () => Od,
-  Oet: () => Oet2,
-  Ofe: () => Ofe,
-  Ok: () => Ok,
-  Ole: () => Ole2,
-  Ome: () => Ome,
-  Ope: () => Ope,
-  Ort: () => Ort,
-  Ote: () => Ote,
-  Ott: () => Ott,
-  Ox: () => Ox,
-  P$: () => P$,
-  P4: () => P4,
-  PEe: () => PEe,
-  PF: () => PF,
-  PYe: () => PYe,
-  Pb_91: () => Pb_91,
-  Pce: () => Pce2,
-  Pfe: () => Pfe,
-  Ph: () => Ph2,
-  Pk: () => Pk2,
-  Ple: () => Ple2,
-  Ppe: () => Ppe,
-  Ptt: () => Ptt,
-  Pw: () => Pw,
-  Q$: () => Q$,
-  QA: () => QA,
-  QEe: () => QEe2,
-  QGe: () => QGe,
-  QL: () => QL,
-  Qce: () => Qce,
-  Qet: () => Qet,
-  Qk: () => Qk,
-  Qkt: () => Qkt,
-  Ql: () => Ql,
-  Qpe: () => Qpe2,
-  Qpt: () => Qpt2,
-  RAe: () => RAe2,
-  REe: () => REe,
-  RF: () => RF,
-  RG: () => RG2,
-  RGe: () => RGe,
-  RZ: () => RZ2,
-  Rc: () => Rc2,
-  Ret: () => Ret,
-  Rfe: () => Rfe,
-  Rh: () => Rh,
-  Rle: () => Rle2,
-  Rte: () => Rte,
-  SEe: () => SEe,
-  SGe: () => SGe,
-  SL: () => SL,
-  SM: () => SM,
-  SN: () => SN,
-  SYe: () => SYe,
-  Sfe: () => Sfe,
-  Sme: () => Sme,
-  Sn: () => Sn2,
-  Ss: () => Ss,
-  Stt: () => Stt,
-  Sw: () => Sw2,
-  Sx: () => Sx,
-  T2e: () => T2e2,
-  TEe: () => TEe,
-  TF: () => TF,
-  TZ: () => TZ2,
-  Tce: () => Tce,
-  Tet: () => Tet,
-  Tfe: () => Tfe,
-  Ti: () => Ti,
-  Tle: () => Tle2,
-  Tm: () => Tm2,
-  Tqe: () => Tqe2,
-  Tte: () => Tte,
-  Ttt: () => Ttt,
-  Tv: () => Tv2,
-  U5: () => U5,
-  UC: () => UC,
-  UEe: () => UEe,
-  UG: () => UG,
-  UGe: () => UGe,
-  UO: () => UO,
-  UYe: () => UYe,
-  UZ: () => UZ,
-  Uce: () => Uce,
-  Uet: () => Uet,
-  Ul: () => Ul,
-  Un: () => Un,
-  Upt: () => Upt2,
-  Uqe: () => Uqe,
-  Us: () => Us2,
-  Utt: () => Utt,
-  V5: () => V5,
-  VA: () => VA,
-  VC: () => VC,
-  VEe: () => VEe,
-  VF: () => VF,
-  VGe: () => VGe,
-  VL: () => VL2,
-  VX: () => VX2,
-  VYe: () => VYe,
-  VZ: () => VZ,
-  Vb: () => Vb2,
-  Vce: () => Vce,
-  Vet: () => Vet,
-  Vi: () => Vi2,
-  Vm: () => Vm,
-  Vpt: () => Vpt2,
-  Vqe: () => Vqe,
-  W0: () => W02,
-  W1: () => W12,
-  WA: () => WA,
-  WC: () => WC,
-  WEe: () => WEe,
-  WF: () => WF,
-  WGe: () => WGe,
-  WL: () => WL2,
-  WQ: () => WQ2,
-  WYe: () => WYe,
-  WZ: () => WZ,
-  Wce: () => Wce,
-  Wf: () => Wf,
-  Wi: () => Wi2,
-  Wit: () => Wit,
-  Wv: () => Wv2,
-  X5: () => X5,
-  XA: () => XA2,
-  XEe: () => XEe,
-  XF: () => XF,
-  XG: () => XG,
-  XGe: () => XGe,
-  XYe: () => XYe,
-  XZ: () => XZ,
-  Xce: () => Xce,
-  Xet: () => Xet,
-  Xk: () => Xk,
-  Xkt: () => Xkt,
-  Xl: () => Xl,
-  Xpt: () => Xpt2,
-  Xqe: () => Xqe,
-  Xtt: () => Xtt2,
-  Y$: () => Y$2,
-  YA: () => YA,
-  YEe: () => YEe2,
-  YGe: () => YGe,
-  YL: () => YL2,
-  YQ: () => YQ2,
-  YYe: () => YYe,
-  YZ: () => YZ2,
-  Yce: () => Yce,
-  Yd: () => Yd2,
-  Yet: () => Yet,
-  Yf: () => Yf,
-  Yk: () => Yk,
-  ZA: () => ZA,
-  ZEe: () => ZEe2,
-  ZGe: () => ZGe,
-  ZL: () => ZL,
-  ZR: () => ZR,
-  ZZ: () => ZZ2,
-  Zc: () => Zc2,
-  Zce: () => Zce,
-  Zd: () => Zd,
-  Zet: () => Zet,
-  Zk: () => Zk,
-  Zkt: () => Zkt,
-  Zl: () => Zl2,
-  _$: () => _$,
-  _4: () => _42,
-  _Ee: () => _Ee,
-  _F: () => _F2,
-  _L: () => _L,
-  _Ye: () => _Ye,
-  _ce: () => _ce,
-  _fe: () => _fe,
-  _l: () => _l2,
-  _me: () => _me,
-  _qe: () => _qe,
-  _x: () => _x,
-  _y: () => _y,
-  a5: () => a5,
-  aB: () => aB,
-  aC: () => aC,
-  aEe: () => aEe2,
-  aGe: () => aGe2,
-  aJ: () => aJ,
-  aK: () => aK2,
-  aTe: () => aTe,
-  aUe: () => aUe,
-  aZe: () => aZe,
-  a_: () => a_,
-  a_e: () => a_e,
-  aa: () => aa2,
-  ale: () => ale,
-  am: () => am2,
-  ame: () => ame,
-  amt: () => amt2,
-  an: () => an2,
-  aqe: () => aqe,
-  att: () => att,
-  b$: () => b$,
-  bGe: () => bGe,
-  bL: () => bL2,
-  bM: () => bM,
-  bN: () => bN,
-  bRe: () => bRe,
-  bYe: () => bYe,
-  bb: () => bb2,
-  bf: () => bf2,
-  bfe: () => bfe,
-  bgt: () => bgt2,
-  bm: () => bm,
-  bme: () => bme,
-  bpt: () => bpt2,
-  bqe: () => bqe,
-  btt: () => btt,
-  c1e: () => c1e,
-  c2: () => c22,
-  c7: () => c7,
-  cB: () => cB,
-  cD: () => cD2,
-  cE: () => cE2,
-  cEe: () => cEe2,
-  cGe: () => cGe,
-  cJ: () => cJ,
-  cK: () => cK,
-  cOe: () => cOe,
-  cU: () => cU,
-  cg: () => cg,
-  cj: () => cj2,
-  cl: () => cl,
-  cle: () => cle,
-  cm: () => cm,
-  cme: () => cme,
-  cmt: () => cmt2,
-  cn: () => cn2,
-  cqe: () => cqe,
-  ctt: () => ctt,
-  cx: () => cx,
-  d1: () => d1,
-  d2: () => d2,
-  d7: () => d7,
-  dD: () => dD,
-  dEe: () => dEe2,
-  dGe: () => dGe,
-  dJ: () => dJ,
-  dL: () => dL,
-  dMe: () => dMe,
-  dOe: () => dOe,
-  dRe: () => dRe2,
-  dg: () => dg,
-  dh: () => dh2,
-  di: () => di2,
-  dle: () => dle,
-  dm: () => dm,
-  dme: () => dme,
-  dmt: () => dmt2,
-  dqe: () => dqe,
-  dtt: () => dtt,
-  du: () => du,
-  dx: () => dx,
-  dxe: () => dxe2,
-  e1: () => e1,
-  e5: () => e5,
-  eB: () => eB,
-  eK: () => eK2,
-  eTe: () => eTe,
-  eZe: () => eZe,
-  ege: () => ege,
-  ele: () => ele,
-  eme: () => eme2,
-  emt: () => emt,
-  eqe: () => eqe,
-  ett: () => ett,
-  f1: () => f12,
-  fD: () => fD,
-  fGe: () => fGe,
-  fJ: () => fJ,
-  fOe: () => fOe,
-  fRe: () => fRe2,
-  f_e: () => f_e,
-  fb: () => fb2,
-  fi: () => fi2,
-  fle: () => fle,
-  fme: () => fme,
-  fmt: () => fmt2,
-  fqe: () => fqe,
-  fte: () => fte,
-  ftt: () => ftt,
-  fx: () => fx2,
-  fxe: () => fxe,
-  fy: () => fy2,
-  g$: () => g$,
-  gB: () => gB,
-  gD: () => gD,
-  gEe: () => gEe2,
-  gM: () => gM,
-  gN: () => gN2,
-  gYe: () => gYe,
-  g_e: () => g_e,
-  gb: () => gb,
-  gh: () => gh,
-  gme: () => gme,
-  gmt: () => gmt2,
-  gpt: () => gpt2,
-  gqe: () => gqe,
-  gtt: () => gtt,
-  gw: () => gw,
-  h$: () => h$,
-  hE: () => hE,
-  hGe: () => hGe,
-  hM: () => hM,
-  hN: () => hN2,
-  hYe: () => hYe,
-  hf: () => hf,
-  hfe: () => hfe,
-  hgt: () => hgt2,
-  hh: () => hh2,
-  hm: () => hm2,
-  hme: () => hme,
-  hmt: () => hmt2,
-  hpt: () => hpt2,
-  hqe: () => hqe,
-  htt: () => htt,
-  i7: () => i7,
-  iB: () => iB,
-  iEe: () => iEe2,
-  iGe: () => iGe,
-  iK: () => iK,
-  iS: () => iS2,
-  i_: () => i_,
-  i_e: () => i_e,
-  iet: () => iet,
-  ig: () => ig,
-  ige: () => ige,
-  ile: () => ile,
-  ime: () => ime,
-  imt: () => imt2,
-  io: () => io2,
-  ip: () => ip2,
-  iqe: () => iqe,
-  itt: () => itt,
-  ix: () => ix2,
-  ixe: () => ixe2,
-  j$: () => j$,
-  jEe: () => jEe,
-  jF: () => jF2,
-  jL: () => jL2,
-  jYe: () => jYe,
-  j_e: () => j_e2,
-  jce: () => jce,
-  jfe: () => jfe,
-  jk: () => jk2,
-  jqe: () => jqe,
-  k$: () => k$2,
-  kEe: () => kEe2,
-  kGe: () => kGe,
-  kL: () => kL,
-  kN: () => kN,
-  kYe: () => kYe,
-  kh: () => kh2,
-  kk: () => kk,
-  kme: () => kme,
-  ko: () => ko2,
-  ktt: () => ktt,
-  kx: () => kx,
-  l1: () => l1,
-  l1e: () => l1e,
-  l2: () => l2,
-  l2e: () => l2e,
-  l7: () => l7,
-  lB: () => lB,
-  lD: () => lD,
-  lE: () => lE2,
-  lGe: () => lGe,
-  lJ: () => lJ,
-  lOe: () => lOe,
-  lU: () => lU,
-  lc: () => lc,
-  lf: () => lf,
-  lle: () => lle,
-  lme: () => lme,
-  lmt: () => lmt2,
-  lqe: () => lqe,
-  ltt: () => ltt,
-  lx: () => lx,
-  m6: () => m6,
-  mD: () => mD,
-  mEe: () => mEe2,
-  mM: () => mM2,
-  mN: () => mN2,
-  mOe: () => mOe,
-  mRe: () => mRe2,
-  mYe: () => mYe,
-  m_e: () => m_e,
-  mb: () => mb,
-  mc: () => mc,
-  mme: () => mme,
-  mmt: () => mmt2,
-  mo: () => mo,
-  mpt: () => mpt2,
-  mqe: () => mqe,
-  mtt: () => mtt,
-  mw: () => mw,
-  mx: () => mx,
-  n1: () => n1,
-  n5: () => n52,
-  n8: () => n82,
-  nB: () => nB,
-  nC: () => nC2,
-  nGe: () => nGe2,
-  nJ: () => nJ2,
-  nK: () => nK,
-  nTe: () => nTe,
-  nUe: () => nUe,
-  nW: () => nW2,
-  nZe: () => nZe,
-  n_: () => n_,
-  nle: () => nle,
-  nme: () => nme,
-  nmt: () => nmt2,
-  nqe: () => nqe,
-  ntt: () => ntt,
-  nx: () => nx,
-  o1: () => o1,
-  oB: () => oB,
-  oD: () => oD,
-  oGe: () => oGe2,
-  oK: () => oK,
-  oTe: () => oTe,
-  oUe: () => oUe,
-  o_: () => o_,
-  oet: () => oet,
-  ol: () => ol2,
-  ole: () => ole,
-  ome: () => ome,
-  omt: () => omt2,
-  oqe: () => oqe,
-  ott: () => ott,
-  ov: () => ov,
-  ox: () => ox2,
-  oxe: () => oxe2,
-  pD: () => pD,
-  pGe: () => pGe,
-  pJ: () => pJ,
-  pN: () => pN2,
-  pO: () => pO,
-  pOe: () => pOe,
-  pRe: () => pRe2,
-  pY: () => pY2,
-  pYe: () => pYe,
-  pb: () => pb2,
-  pc: () => pc2,
-  pf: () => pf,
-  pi: () => pi,
-  pl: () => pl,
-  pme: () => pme,
-  pmt: () => pmt2,
-  pqe: () => pqe,
-  ptt: () => ptt,
-  pw: () => pw,
-  px: () => px,
-  q5: () => q5,
-  qA: () => qA,
-  qEe: () => qEe,
-  qG: () => qG2,
-  qGe: () => qGe,
-  qO: () => qO,
-  qR: () => qR,
-  qX: () => qX2,
-  qZ: () => qZ,
-  qce: () => qce,
-  qet: () => qet,
-  qpt: () => qpt2,
-  qqe: () => qqe2,
-  qtt: () => qtt,
-  qu: () => qu2,
-  r1: () => r1,
-  r5: () => r52,
-  rB: () => rB,
-  rC: () => rC,
-  rJ: () => rJ2,
-  rTe: () => rTe,
-  rUe: () => rUe,
-  rZe: () => rZe,
-  r_: () => r_2,
-  r_e: () => r_e,
-  rle: () => rle,
-  rme: () => rme,
-  rmt: () => rmt,
-  ro: () => ro,
-  rqe: () => rqe,
-  rtt: () => rtt,
-  s2e: () => s2e2,
-  sB: () => sB,
-  sEe: () => sEe2,
-  sGe: () => sGe,
-  sJ: () => sJ,
-  sK: () => sK,
-  sOe: () => sOe,
-  sU: () => sU,
-  sW: () => sW2,
-  s_e: () => s_e,
-  sg: () => sg,
-  sj: () => sj2,
-  sle: () => sle,
-  sme: () => sme,
-  smt: () => smt2,
-  sn: () => sn2,
-  sqe: () => sqe,
-  stt: () => stt,
-  sx: () => sx,
-  sxe: () => sxe2,
-  t1: () => t1,
-  tB: () => tB,
-  tC: () => tC,
-  tTe: () => tTe,
-  tUe: () => tUe,
-  tZe: () => tZe,
-  t_e: () => t_e,
-  tee: () => tee,
-  tle: () => tle,
-  tmt: () => tmt,
-  tqe: () => tqe,
-  tr: () => tr,
-  ttt: () => ttt,
-  ty: () => ty,
-  u1: () => u1,
-  uGe: () => uGe,
-  uJ: () => uJ,
-  uL: () => uL,
-  uO: () => uO2,
-  uOe: () => uOe,
-  uRe: () => uRe2,
-  uW: () => uW2,
-  u_e: () => u_e,
-  ub: () => ub,
-  ule: () => ule,
-  ume: () => ume,
-  umt: () => umt2,
-  uqe: () => uqe,
-  utt: () => utt,
-  uu: () => uu,
-  uxe: () => uxe2,
-  uy: () => uy2,
-  v$: () => v$,
-  vB: () => vB,
-  vC: () => vC,
-  vGe: () => vGe,
-  vL: () => vL2,
-  vM: () => vM,
-  vV: () => vV2,
-  vYe: () => vYe,
-  vb: () => vb2,
-  vf: () => vf,
-  vfe: () => vfe,
-  vgt: () => vgt,
-  vle: () => vle,
-  vme: () => vme,
-  vpt: () => vpt2,
-  vtt: () => vtt,
-  w$: () => w$,
-  w4: () => w4,
-  wGe: () => wGe,
-  wL: () => wL2,
-  wN: () => wN2,
-  wPe: () => wPe2,
-  wYe: () => wYe,
-  w_: () => w_,
-  wfe: () => wfe,
-  wgt: () => wgt,
-  wh: () => wh2,
-  wme: () => wme,
-  wpt: () => wpt2,
-  wtt: () => wtt,
-  x$: () => x$,
-  xGe: () => xGe,
-  xJ: () => xJ,
-  xL: () => xL2,
-  xM: () => xM2,
-  xN: () => xN,
-  xPe: () => xPe2,
-  xYe: () => xYe,
-  xfe: () => xfe,
-  xgt: () => xgt,
-  xi: () => xi,
-  xme: () => xme,
-  xpt: () => xpt2,
-  xs: () => xs2,
-  xte: () => xte,
-  xtt: () => xtt,
-  xy: () => xy2,
-  y$: () => y$,
-  yEe: () => yEe2,
-  yGe: () => yGe,
-  yL: () => yL2,
-  yM: () => yM,
-  yN: () => yN,
-  yPe: () => yPe2,
-  yV: () => yV2,
-  yYe: () => yYe,
-  yfe: () => yfe,
-  ygt: () => ygt,
-  yme: () => yme,
-  ypt: () => ypt2,
-  yqe: () => yqe,
-  ytt: () => ytt,
-  zAe: () => zAe2,
-  zEe: () => zEe,
-  zF: () => zF,
-  zG: () => zG,
-  zN: () => zN2,
-  zS: () => zS,
-  zYe: () => zYe,
-  zce: () => zce,
-  zle: () => zle2,
-  zme: () => zme,
-  zpe: () => zpe,
-  zte: () => zte,
-  ztt: () => ztt,
-  zx: () => zx
-});
-
 // src/shared/contract/common.ts
 function isPlainObject(value) {
   if (!value || typeof value !== "object" || Array.isArray(value))
@@ -1622,7 +738,7 @@ function normalizeBasePromptGroups(value, options = {}) {
 function orderOtherTags(groups, items, fieldOf, valueOf) {
   if (!groups.otherOrder?.length)
     return [...items];
-  const rank = new Map(groups.otherOrder.map((v, i) => [v, i]));
+  const rank = new Map(groups.otherOrder.map((v, i2) => [v, i2]));
   const others = items.filter((item) => OTHER_ORDER_FIELD_SET.has(fieldOf(item))).sort((a, b) => (rank.get(valueOf(a)) ?? Infinity) - (rank.get(valueOf(b)) ?? Infinity));
   let i = 0;
   return items.map((item) => OTHER_ORDER_FIELD_SET.has(fieldOf(item)) ? others[i++] : item);
@@ -2304,8 +1420,8 @@ function normalizeCharacterPrompt(value, characterId = "") {
   const framing = jsonClone(base.outfitPartFramingWeights);
   for (const part of OUTFIT_PARTS) {
     const w = asRecord(weights[part]);
-    for (const [frame, value] of Object.entries(w)) {
-      const n = Number(value);
+    for (const [frame, value2] of Object.entries(w)) {
+      const n = Number(value2);
       if (Number.isFinite(n))
         framing[part][frame] = n;
     }
@@ -4729,8 +3845,8 @@ function normalizeDirectionSetting(value, kind) {
     const target = sceneId ? presets.find((p) => p.id === r.selectedPresetId && p.scenePresetId === sceneId) ?? presets.find((p) => p.scenePresetId === sceneId) : undefined;
     if (sceneId && overrides)
       presets = presets.map((p) => p.id === target?.id ? { ...p, controlOverrides: overrides } : p);
-    const selected = legacyArtistCg ? "scene-default" : sceneId ? target?.id : typeof r.selectedPresetId === "string" && presets.some((p) => p.id === r.selectedPresetId) ? r.selectedPresetId : presets[0].id;
-    return selectDirectionPreset({ presets }, selected);
+    const selected2 = legacyArtistCg ? "scene-default" : sceneId ? target?.id : typeof r.selectedPresetId === "string" && presets.some((p) => p.id === r.selectedPresetId) ? r.selectedPresetId : presets[0].id;
+    return selectDirectionPreset({ presets }, selected2);
   }
   const list = builtIns.map((p) => p.scenePresetId === sceneId && overrides ? { ...p, controlOverrides: overrides } : p);
   const selected = kind === "scene" && sceneId ? `scene-${sceneId}` : list[0]?.id;
@@ -5703,7 +4819,17 @@ var RPC_METHODS = [
   "atelier.instructions.importLegacyDirections",
   "atelier.execution.set",
   "atelier.execution.setMode",
-  "atelier.repair"
+  "atelier.repair",
+  "fork.settings.get",
+  "fork.settings.set",
+  "fork.inspector.list",
+  "fork.inspector.clear",
+  "fork.review.list",
+  "fork.review.resolve",
+  "fork.profiles.get",
+  "fork.profiles.save",
+  "fork.stream.preview",
+  "fork.stream.reroll"
 ];
 var RPC_EVENTS = [
   "status.changed",
@@ -5720,7 +4846,11 @@ var RPC_EVENTS = [
   "log.appended",
   "notice",
   "error",
-  "atelier.changed"
+  "atelier.changed",
+  "fork.settings.changed",
+  "fork.inspector.appended",
+  "fork.review.changed",
+  "fork.profiles.changed"
 ];
 var METHOD_SET = new Set(RPC_METHODS);
 var EVENT_SET = new Set(RPC_EVENTS);
@@ -6087,6 +5217,214 @@ function normalizeAtelierStore(raw, now = new Date(0).toISOString()) {
   return { document: document2, issues };
 }
 var ANALYSIS_RECORD_MAX_BYTES = 512 * 1024;
+// src/shared/contract/fork.ts
+var FORK_SETTINGS_PATH = "config/fork.json";
+var FORK_PROFILES_DIR = "fork/profiles/";
+var STREAM_PLACEHOLDER = "[[INLAY_IMAGE_RULES]]";
+var BLANK_CHARS = "\\s\\u2800\\u3164\\u115f\\u1160\\uffa0\\u200b-\\u200d\\u2060";
+var EDGE_BLANKS = new RegExp(`^[${BLANK_CHARS}]+|[${BLANK_CHARS}]+$`, "gu");
+function trimBlank(value) {
+  return value.replace(EDGE_BLANKS, "");
+}
+function blankToSpace(value) {
+  if (!value.includes("⠀"))
+    return value;
+  return value.replace(/⠀/gu, " ").replace(/[ \t]{2,}/gu, " ").replace(/ +,/gu, ",").trim();
+}
+var LEGACY_STREAM_INSTRUCTION = `[Illustration directives]
+You can place illustrations inside your reply. An image model renders them; the reader only ever sees the finished picture, never these tags.
+
+1. Character profiles. At the very start of your reply, for every character who will appear in an illustration and is NOT in the known list below, write one hidden profile:
+<inlay-char name="Name">appearance tags</inlay-char>
+Appearance tags are Danbooru-style and comma-separated, permanent look only: gender/count tag (1girl, 1boy), hair, eyes, skin, body, default outfit. No pose, expression, action or scene.
+Known characters (already stored, do not describe again): {{known_characters}}
+
+2. Illustrations. At a moment worth showing, on its own line, write:
+{[Name1, Name2] count tags, rating, scene tags}
+- Inside [ ]: names of the profiled characters visible in the picture, comma-separated. Use [] when no character is visible.
+- Then Danbooru-style tags: first the count tags (1girl, 2girls, 1boy, solo, ...), then exactly one rating tag from: {{rating_tags}}, then the scene: pose, expression, action, clothing state, framing/camera, location, lighting.
+- Never repeat appearance tags; they are inserted automatically.
+- At most {{max_images}} illustrations per reply. Never mention profiles, tags or illustrations in the story text.`;
+var LEGACY_STREAM_INSTRUCTION_V2 = `[Illustration directives]
+You can place illustrations inside your reply. An anime image model that understands Danbooru tags renders them; the reader only sees the finished picture, never these tags.
+
+Point of view: every illustration shows what {{user}} sees, through {{user}}'s own eyes. {{user}} is the camera, not a character: never write a profile for {{user}}, never put {{user}} inside [ ], never describe {{user}}'s looks. If part of {{user}}'s body is in frame, tag only that part (pov hands, holding hands, ...).
+
+1. Character profiles. At the very start of your reply, for every character who will appear in an illustration and is NOT in the known list below, write one hidden profile:
+<inlay-char name="Name">appearance tags</inlay-char>
+Appearance tags: Danbooru tags, comma-separated, permanent look only, 8 to 15 tags.
+- First the count tag: 1girl, 1boy or 1other.
+- A character from an existing anime, game, manga or other franchise: next their exact Danbooru character tag and copyright tag, e.g. "ichika (blue archive), blue archive", then the few traits that identify them and their usual outfit.
+- An original character: hair colour, length and style, eye colour, distinctive features (halo, horns, wings, ...), body type, usual outfit.
+- No pose, expression, action, place or anything else that belongs to a scene.
+Known characters (already stored, do not describe again): {{known_characters}}
+
+2. Illustrations. At a moment worth showing, on its own line, write:
+{[Name1, Name2] count tags, rating, scene tags}
+- Inside [ ]: the profiled characters visible in the picture, comma-separated. Use [] when no character is visible (scenery).
+- First the count tags of the visible characters (1girl, 2girls, 1boy, solo, ...). {{user}} is never counted.
+- Then exactly one rating tag from: {{rating_tags}}.
+- Then the scene, as Danbooru tags, in this order:
+  a. camera: pov, framing (close-up, upper body, cowboy shot, full body, wide shot), angle (from above, from below, dutch angle) when it matters;
+  b. background: indoors or outdoors, the exact place (classroom, cafe, alley, bedroom, city street, ...), at least four concrete things in it (brick wall, window, desk, trees, crowd, neon lights, ...), time of day, weather, lighting (sunlight, backlighting, dim lighting, sunset, ...);
+  c. each visible character's expression, gaze, pose and action (smile, blush, looking at viewer, sitting, holding phone, reaching towards viewer, ...), and clothing changes.
+- Tags only: no names and no sentences anywhere in the tags. Write "sleeve grab", not "she grabs my sleeve". Never repeat appearance tags; they are inserted automatically.
+- At most {{max_images}} illustrations per reply. Never mention profiles, tags or illustrations in the story text.`;
+var DEFAULT_STREAM_INSTRUCTION = `[Illustration directives]
+You can place illustrations inside your reply. An anime image model that understands Danbooru tags renders them; the reader only sees the finished picture, never these tags.
+
+Point of view: every illustration shows what {{user}} sees, through {{user}}'s own eyes. {{user}} is the camera, not a character: never write a profile for {{user}}, never put {{user}} inside [ ], never describe {{user}}'s looks. If part of {{user}}'s body is in frame, tag only that part (pov hands, holding hands, ...).
+
+1. Character profiles. At the very start of your reply, for every character who will appear in an illustration and is NOT in the known list below, write one hidden profile:
+<inlay-char name="Name" tag="character tag">appearance tags</inlay-char>
+- tag: only for a character from an existing anime, game, manga or other franchise: their Danbooru character tag, lowercase, normally the name followed by the franchise in parentheses, e.g. tag="ichika (blue archive)". Leave tag out for original characters.
+- Appearance tags: Danbooru tags, comma-separated, permanent look only, 8 to 15 tags. First the count tag (1girl, 1boy or 1other), then hair colour, length and style, eye colour, distinctive features (halo, horns, wings, ...), body type, usual outfit.
+- No pose, expression, action, place or anything else that belongs to a scene.
+Known characters (already stored, do not describe again): {{known_characters}}
+
+2. Illustrations. At a moment worth showing, on its own line, write:
+{[Name1, Name2] count tags, rating, scene tags}
+- Inside [ ]: the profiled characters visible in the picture, comma-separated. Use [] when no character is visible (scenery).
+- First the count tags of the visible characters (1girl, 2girls, 1boy, solo, ...). {{user}} is never counted.
+- Then exactly one rating tag from: {{rating_tags}}.
+- Then the scene, as Danbooru tags, in this order:
+  a. camera: pov, framing (close-up, upper body, cowboy shot, full body, wide shot), angle (from above, from below, dutch angle) when it matters;
+  b. background: indoors or outdoors, the exact place (classroom, cafe, alley, bedroom, city street, ...), at least four concrete things in it (brick wall, window, desk, trees, crowd, neon lights, ...), time of day, weather, lighting (sunlight, backlighting, dim lighting, sunset, ...);
+  c. each visible character's expression, gaze, pose and action (smile, blush, looking at viewer, sitting, holding phone, reaching towards viewer, ...), and clothing changes.
+- Tags only: no names and no sentences anywhere in the tags. Write "sleeve grab", not "she grabs my sleeve". Never repeat appearance or character tags; they are inserted automatically.
+- At most {{max_images}} illustrations per reply. Never mention profiles, tags or illustrations in the story text.`;
+var DEFAULT_COMPOSE_TEMPLATE = "{quality}, {rating}, {before}, {character_tags}, {artist}, {appearance}, {after}. {description}";
+var LEGACY_COMPOSE_TEMPLATE = "{quality}, {before}, {rating}, {artist}, {characters}, {after}";
+function defaultStreamingSettings() {
+  return {
+    enabled: false,
+    injection: "depth",
+    depth: 1,
+    instruction: DEFAULT_STREAM_INSTRUCTION,
+    knownWithTags: false,
+    ratingTags: "general, sensitive, questionable, explicit, sfw, nsfw, safe",
+    composeTemplate: DEFAULT_COMPOSE_TEMPLATE,
+    characterTemplate: "{tag}, {tags}",
+    artistTags: "",
+    qualityTags: "",
+    negativePrompt: "",
+    escapeParentheses: true,
+    width: 832,
+    height: 1216,
+    connectionId: "",
+    maxImagesPerReply: 3,
+    keepTagsInHistory: true,
+    reviewPrompts: false,
+    disableAnalyzerAuto: true
+  };
+}
+function defaultForkSettings() {
+  return { version: 1, inspectorEnabled: true, reviewImagePrompts: false, blankToSpace: true, promptRules: [], streaming: defaultStreamingSettings() };
+}
+var RULE_MODES = ["append", "prepend", "replace", "find-replace"];
+var INJECTIONS = ["depth", "system-start", "placeholder-only"];
+function rec2(value) {
+  return value && typeof value === "object" && !Array.isArray(value) ? value : {};
+}
+function text3(value, fallback = "") {
+  return typeof value === "string" ? value : fallback;
+}
+function bool2(value, fallback) {
+  return typeof value === "boolean" ? value : fallback;
+}
+function int(value, fallback, min, max) {
+  const n = Math.round(Number(value));
+  return Number.isFinite(n) ? Math.min(max, Math.max(min, n)) : fallback;
+}
+function normalizePromptRule(value, index = 0) {
+  const r = rec2(value);
+  const mode = RULE_MODES.includes(r.mode) ? r.mode : "append";
+  return {
+    id: text3(r.id) || `rule-${index + 1}-${Math.random().toString(36).slice(2, 8)}`,
+    enabled: bool2(r.enabled, true),
+    purpose: text3(r.purpose).trim() || "*",
+    mode,
+    find: text3(r.find),
+    text: text3(r.text),
+    note: text3(r.note)
+  };
+}
+function isLegacyInstruction(value) {
+  const v = value.replace(/\r\n?/gu, `
+`).trim();
+  return v === LEGACY_STREAM_INSTRUCTION || v === LEGACY_STREAM_INSTRUCTION_V2;
+}
+function normalizeStreamingSettings(value) {
+  const d = defaultStreamingSettings();
+  const s = rec2(value);
+  return {
+    enabled: bool2(s.enabled, d.enabled),
+    injection: INJECTIONS.includes(s.injection) ? s.injection : d.injection,
+    depth: int(s.depth, d.depth, 0, 50),
+    instruction: !text3(s.instruction).trim() || isLegacyInstruction(text3(s.instruction)) ? d.instruction : text3(s.instruction),
+    knownWithTags: bool2(s.knownWithTags, d.knownWithTags),
+    ratingTags: typeof s.ratingTags === "string" ? s.ratingTags : d.ratingTags,
+    composeTemplate: text3(s.composeTemplate).trim() && text3(s.composeTemplate).trim() !== LEGACY_COMPOSE_TEMPLATE ? text3(s.composeTemplate) : d.composeTemplate,
+    characterTemplate: text3(s.characterTemplate).trim() && text3(s.characterTemplate).trim() !== "{tags}" ? text3(s.characterTemplate) : d.characterTemplate,
+    artistTags: text3(s.artistTags),
+    qualityTags: text3(s.qualityTags),
+    negativePrompt: text3(s.negativePrompt),
+    escapeParentheses: bool2(s.escapeParentheses, d.escapeParentheses),
+    width: int(s.width, d.width, 64, 4096),
+    height: int(s.height, d.height, 64, 4096),
+    connectionId: text3(s.connectionId),
+    maxImagesPerReply: int(s.maxImagesPerReply, d.maxImagesPerReply, 1, 12),
+    keepTagsInHistory: bool2(s.keepTagsInHistory, d.keepTagsInHistory),
+    reviewPrompts: bool2(s.reviewPrompts, d.reviewPrompts),
+    disableAnalyzerAuto: bool2(s.disableAnalyzerAuto, d.disableAnalyzerAuto)
+  };
+}
+function normalizeForkSettings(value) {
+  const d = defaultForkSettings();
+  const s = rec2(value);
+  return {
+    version: 1,
+    inspectorEnabled: bool2(s.inspectorEnabled, d.inspectorEnabled),
+    reviewImagePrompts: bool2(s.reviewImagePrompts, d.reviewImagePrompts),
+    blankToSpace: bool2(s.blankToSpace, d.blankToSpace),
+    promptRules: Array.isArray(s.promptRules) ? s.promptRules.slice(0, 50).map(normalizePromptRule) : [],
+    streaming: normalizeStreamingSettings(s.streaming)
+  };
+}
+function normalizeStreamProfile(value) {
+  const r = rec2(value);
+  const name = text3(r.name).trim();
+  if (!name)
+    return null;
+  return {
+    name,
+    aliases: Array.isArray(r.aliases) ? r.aliases.map((a) => text3(a).trim()).filter(Boolean).slice(0, 20) : [],
+    tag: text3(r.tag).trim(),
+    tags: text3(r.tags).trim(),
+    source: r.source === "user" ? "user" : "llm",
+    updatedAt: text3(r.updatedAt) || new Date(0).toISOString()
+  };
+}
+function normalizeStreamProfiles(value) {
+  const list = Array.isArray(value) ? value : Array.isArray(rec2(value).profiles) ? rec2(value).profiles : [];
+  const out = [];
+  const seen = new Set;
+  for (const item of list) {
+    const p = normalizeStreamProfile(item);
+    if (!p)
+      continue;
+    const key = p.name.toLowerCase();
+    if (seen.has(key))
+      continue;
+    seen.add(key);
+    out.push(p);
+  }
+  return out.slice(0, 500);
+}
+function profileScopeKey(characterId, chatId) {
+  const raw = characterId ? characterId : chatId ? `chat-${chatId}` : "global";
+  return raw.replace(/[^A-Za-z0-9_.-]/gu, "_").slice(0, 120) || "global";
+}
 // src/backend/rpc/errors.ts
 class RpcFailure extends Error {
   error;
@@ -6149,10 +5487,10 @@ class AnalysisJobs {
       try {
         outcome = await run(ctx);
       } catch (error) {
-        const rpc = toRpcError(error);
-        outcome = isAbortLike(error) || controller.signal.aborted && rpc.code !== "storage-error" && rpc.detailCode !== "storage-error" ? { status: "cancelled", message: "Analysis cancelled." } : { status: "error", message: rpc.message, ...rpc.messageKo ? { messageKo: rpc.messageKo } : {}, error: rpc };
+        const rpc2 = toRpcError(error);
+        outcome = isAbortLike(error) || controller.signal.aborted && rpc2.code !== "storage-error" && rpc2.detailCode !== "storage-error" ? { status: "cancelled", message: "Analysis cancelled." } : { status: "error", message: rpc2.message, ...rpc2.messageKo ? { messageKo: rpc2.messageKo } : {}, error: rpc2 };
         if (outcome.status === "error")
-          this.services.log.append("error", "analysis", `${kind} failed: ${rpc.message}`, rpc);
+          this.services.log.append("error", "analysis", `${kind} failed: ${rpc2.message}`, rpc2);
       } finally {
         this.jobs.delete(jobId);
       }
@@ -9275,6 +8613,10 @@ function M0(e) {
     ...n === null ? { resolution: null } : a ? { resolution: { ...n } } : {},
     ...typeof t.aiCoordinates == "boolean" ? { aiCoordinates: t.aiCoordinates } : {}
   };
+}
+function WV(e) {
+  const t = M0(e.runtime.analysisExecution);
+  return !t || !Object.hasOwn(t, "resolution") || typeof t.aiCoordinates != "boolean";
 }
 function wAe(e, t) {
   const r = M0(e.runtime.analysisExecution);
@@ -12553,7 +11895,7 @@ function compileNovelAIV5Catalog(e) {
   const t = normalizeAndValidateNovelAIV5RawConfig(e);
   if (!t.valid)
     throw new NovelAIV5RawValidationError(t.diagnostics);
-  const r = t.value, { stages: n, modifierLibrary: a } = r, o = r.catalogMetadata?.expressionChannels ?? [], i = [
+  const r = t.value, n = r.stages, a = r.modifierLibrary, o = r.catalogMetadata?.expressionChannels ?? [], i = [
     ...o,
     ...a.naturalLanguage.filter((M) => ["scene.text.location", "actor.text.pose", "actor.text.dialogue"].includes(M.id) && !o.some((q) => q.id === M.id)).flatMap((M) => di(M.id) ? [{ id: M.id, ...$f[M.id], ...bV(M.id), instruction: M.instruction, order: M.order }] : [])
   ], s = n.interaction.definitions, c = [...t.diagnostics], l = Ei(n.frame_placement.sizes.map((M) => [
@@ -12912,7 +12254,7 @@ function BCe(e = false) {
 function compileV5ContentOverlay(e, t = NOVELAI_V5_RAW_CONFIG, r = false) {
   const n = BCe(r), a = () => Object.freeze({ valid: false, diagnostics: n.finalize() });
   e = oL(e);
-  const o = oL(t), { stages: i, modifierLibrary: s } = o;
+  const o = oL(t), i = o.stages, s = o.modifierLibrary;
   s.continuity ??= { policies: [], optionLifetimeOverrides: [], counters: [], derived: [] };
   const c = s.closed, { append: l } = n;
   e.interactions !== undefined && l(i.interaction.definitions, e.interactions, "raw.stages.interaction.definitions", "content.interactions"), e.definitions !== undefined && l(c, e.definitions, "raw.modifierLibrary.closed", "content.definitions");
@@ -17845,7 +17187,7 @@ function buildV5AnalyzerRequestCore(e, t = {}) {
   }
   const s = Object.freeze(o.filter((ge) => ge.kind !== "protagonist" || ge.candidateKey === i)), c = new Set(a.map(({ candidateKey: ge }) => ge)), l = Object.freeze(s.filter(({ candidateKey: ge }) => !c.has(ge))), d = Object.freeze(s.filter(({ candidateKey: ge }) => c.has(ge))), u = new Set(s.map(({ candidateKey: ge }) => ge)), m = new Map(s.map((ge) => [ge.candidateKey, new Set(ge.forms?.map(({ formRef: Ve }) => Ve) ?? [])])), p = a3e(e.context.slotHints, u), h = l3e(e.context.outfitCatalog, u, m), b = d3e(e.context.generatedOutfitCandidates, u, m);
   u3e(h, b);
-  const v = f3e(e.context.outfitContinuity, u, m), x = i3e(e.context.naturalLanguageContinuity, u), w = e.context.freeOutfitGenerationEnabled ?? (h?.some(({ allowCreation: ge }) => ge) === true || b?.some(({ allowCreation: ge }) => ge) === true), k = e.context.responseEnvelopeMode ?? "array", I = tOe(t.systemExecution, i, e.projection), A = rOe(nre(e.projection, V2e(t.scenePresetId, t.systemExecution ? { ...t.scenePresetControlOverrides, "comic.speech-bubble": true } : t.scenePresetControlOverrides)), I), O = oOe(e.projection, A, I), { stages: S, projection: _ } = O, C = (ge) => Gs(ge, !!e.projection.interactionDetails?.groups.includes(ge)), P = (ge, Ve) => {
+  const v = f3e(e.context.outfitContinuity, u, m), x = i3e(e.context.naturalLanguageContinuity, u), w = e.context.freeOutfitGenerationEnabled ?? (h?.some(({ allowCreation: ge }) => ge) === true || b?.some(({ allowCreation: ge }) => ge) === true), k = e.context.responseEnvelopeMode ?? "array", I = tOe(t.systemExecution, i, e.projection), A = rOe(nre(e.projection, V2e(t.scenePresetId, t.systemExecution ? { ...t.scenePresetControlOverrides, "comic.speech-bubble": true } : t.scenePresetControlOverrides)), I), O = oOe(e.projection, A, I), S = O.stages, _ = O.projection, C = (ge) => Gs(ge, !!e.projection.interactionDetails?.groups.includes(ge)), P = (ge, Ve) => {
     const We = Pm(I, Ve, ge, !Ve);
     return We !== undefined ? !We : !(Ve ? e.context.referenceExclusions?.actors[Ve] : e.context.referenceExclusions?.scene)?.some((Xe) => Gv(Xe.path, ge.path) && (Xe.group === undefined || Xe.group === ge.group) && (Xe.option === undefined || Xe.option === ge.option));
   }, z = v?.flatMap((ge) => {
@@ -24073,6 +23415,27 @@ function kbe(e) {
   const a = r ? n.length + Object.keys(t.content.analysis.imageRatio.items).length : 0;
   return { json: compileAtelierPresetJsonOrThrow(JSON.stringify(t)).json, names: n, count: a };
 }
+function Kst(e, t) {
+  return e.revision === t.revision && e.activeId === t.activeId && e.documents.length === t.documents.length && e.documents.every((r, n) => {
+    const a = t.documents[n];
+    return r.id === a.id && r.name === a.name && r.json === a.json;
+  });
+}
+function Ibe(e, t) {
+  return {
+    expectedRevision: e.revision,
+    actualRevision: t.revision,
+    fields: [
+      e.revision !== t.revision ? "revision" : "",
+      e.activeId !== t.activeId ? "activeId" : "",
+      e.documents.map((r) => r.id).join("\x00") !== t.documents.map((r) => r.id).join("\x00") ? "documentOrder" : ""
+    ].filter(Boolean),
+    documents: [...new Set([...e.documents, ...t.documents].map((r) => r.id))].flatMap((r) => {
+      const n = e.documents.find((i) => i.id === r), a = t.documents.find((i) => i.id === r), o = n ? a ? [n.name !== a.name ? "name" : "", n.json !== a.json ? "json" : ""].filter(Boolean) : ["removed"] : ["added"];
+      return o.length ? [{ id: r, fields: o }] : [];
+    })
+  };
+}
 var xH = class extends Error {
 };
 function Sbe(e) {
@@ -26180,7 +25543,7 @@ function createGenerationBatchExecutor(e, t, r) {
                 t.assertActivePhase(a, "saving", "resumed-image-saved"), l.pendingGeneratedImages.delete(w.sourceImageToken), m.push(A), t.setPhase(a, "generating", "resumed-image-saved", { imageIndex: I, imageCount: S });
                 continue;
               }
-              const P = w.providerRef.providerId, k = "direct-workflow", { seed: C, seedFixed: j } = v, O = b ? { ...w.promptPlan, sizeId: b.id, width: b.width, height: b.height } : w.promptPlan, N = w.createNovelAIConfig(C), R = b ? { ...N, width: b.width, height: b.height } : N, D = P === "comfy-ui" ? resolveComfyWorkflowProfile(l.comfyUI?.workflowProfileId) : null, B = P === "comfy-ui" ? l.outfitReference?.(w.actors) ?? null : null, G = P === "comfy-ui" ? l.characterReference?.(w.actors) ?? null : null, T = P === "novelai" ? l.references?.(w.actors) ?? [] : [B, G].filter((H) => H !== null), F = P === "novelai" && l.novelAIImageToImage ? {
+              const P = w.providerRef.providerId, k = "direct-workflow", C = v.seed, j = v.seedFixed, O = b ? { ...w.promptPlan, sizeId: b.id, width: b.width, height: b.height } : w.promptPlan, N = w.createNovelAIConfig(C), R = b ? { ...N, width: b.width, height: b.height } : N, D = P === "comfy-ui" ? resolveComfyWorkflowProfile(l.comfyUI?.workflowProfileId) : null, B = P === "comfy-ui" ? l.outfitReference?.(w.actors) ?? null : null, G = P === "comfy-ui" ? l.characterReference?.(w.actors) ?? null : null, T = P === "novelai" ? l.references?.(w.actors) ?? [] : [B, G].filter((H) => H !== null), F = P === "novelai" && l.novelAIImageToImage ? {
                 image: await l.novelAIImageToImage(),
                 strength: l.novelAIImageToImageStrength ?? nj.strength,
                 noise: l.novelAIImageToImageNoise ?? nj.noise
@@ -30269,7 +29632,7 @@ function kj(e, t = "") {
     reference: a.reference,
     outfits: a.outfits,
     defaultOutfitId: a.defaultOutfitId ?? a.default_outfit_id
-  }), s = i.forms.find((g) => g.id === i.defaultFormId) ?? i.forms[0], c = [...s.outfits], l = fr(s.defaultOutfitId), d = c.some((g) => fr(g.id) === l) ? l : fr(c[0]?.id), { gender: u, basePromptGroups: m } = s, p = Mc(m, u) || (r ? uxt : "");
+  }), s = i.forms.find((g) => g.id === i.defaultFormId) ?? i.forms[0], c = [...s.outfits], l = fr(s.defaultOutfitId), d = c.some((g) => fr(g.id) === l) ? l : fr(c[0]?.id), u = s.gender, m = s.basePromptGroups, p = Mc(m, u) || (r ? uxt : "");
   return {
     key: r ? `persona::${r}` : "",
     prompt: p,
@@ -30834,8 +30197,8 @@ function buildIllustrationSlots(e) {
 }
 
 // src/engine/compose/weights.ts
-function applyNonArtistWeightToRequest2(body, config) {
-  return applyNonArtistWeightToRequest(body, config);
+function applyNonArtistWeightToRequest2(body, config2) {
+  return applyNonArtistWeightToRequest(body, config2);
 }
 
 // src/engine/compose/rating.ts
@@ -30851,6 +30214,888 @@ function stripPromptTags(prompt, tags = RATING_TAGS2) {
 }
 
 // src/backend/analysis/core/analysis-core.ts
+var exports_analysis_core = {};
+__export(exports_analysis_core, {
+  $3: () => $32,
+  $8: () => $8,
+  $Ee: () => $Ee,
+  $F: () => $F,
+  $Ge: () => $Ge,
+  $Qe: () => $Qe,
+  $et: () => $et,
+  $f: () => $f2,
+  $fe: () => $fe,
+  $i: () => $i2,
+  $le: () => $le,
+  $pt: () => $pt2,
+  $rt: () => $rt,
+  $v: () => $v2,
+  $w: () => $w,
+  AEe: () => AEe,
+  AGe: () => AGe,
+  AL: () => AL,
+  AN: () => AN,
+  AYe: () => AYe,
+  Aet: () => Aet,
+  Af: () => Af2,
+  Afe: () => Afe,
+  Ame: () => Ame2,
+  Ao: () => Ao,
+  Att: () => Att,
+  Ax: () => Ax,
+  Ay: () => Ay,
+  B3: () => B32,
+  B8: () => B8,
+  BEe: () => BEe,
+  BF: () => BF,
+  BGe: () => BGe,
+  BO: () => BO2,
+  BQe: () => BQe,
+  BS: () => BS2,
+  BW: () => BW,
+  BZ: () => BZ,
+  Bce: () => Bce,
+  Bge: () => Bge,
+  Ble: () => Ble,
+  Bpt: () => Bpt2,
+  Bqe: () => Bqe2,
+  Brt: () => Brt,
+  Bs: () => Bs,
+  Btt: () => Btt,
+  Bu: () => Bu2,
+  C$: () => C$,
+  C4: () => C42,
+  CE: () => CE,
+  CEe: () => CEe,
+  CF: () => CF,
+  CG: () => CG,
+  CN: () => CN,
+  CT: () => CT,
+  CYe: () => CYe2,
+  CZ: () => CZ2,
+  Cat: () => Cat,
+  Cce: () => Cce,
+  Cfe: () => Cfe,
+  Ch: () => Ch2,
+  Ck: () => Ck,
+  Cle: () => Cle2,
+  Cme: () => Cme,
+  Cn: () => Cn,
+  Cpe: () => Cpe,
+  Crt: () => Crt,
+  Cte: () => Cte,
+  Ctt: () => Ctt,
+  D2e: () => D2e2,
+  DD: () => DD2,
+  DEe: () => DEe,
+  DF: () => DF,
+  DGe: () => DGe,
+  DZ: () => DZ2,
+  Dc: () => Dc2,
+  Det: () => Det,
+  Dfe: () => Dfe,
+  Do: () => Do,
+  Dpt: () => Dpt2,
+  Dqe: () => Dqe2,
+  Dtt: () => Dtt,
+  Du: () => Du2,
+  E0: () => E02,
+  E2: () => E2,
+  E8: () => E82,
+  EEe: () => EEe,
+  EF: () => EF,
+  EG: () => EG,
+  EYe: () => EYe,
+  EZ: () => EZ,
+  Ec: () => Ec2,
+  Ece: () => Ece,
+  Ek: () => Ek,
+  Em: () => Em2,
+  Eme: () => Eme,
+  Epe: () => Epe,
+  Ete: () => Ete,
+  Ett: () => Ett,
+  Ex: () => Ex,
+  F0: () => F0,
+  F2e: () => F2e,
+  F8: () => F8,
+  FEe: () => FEe,
+  FF: () => FF,
+  FGe: () => FGe,
+  FO: () => FO2,
+  FQe: () => FQe,
+  FZ: () => FZ2,
+  Fb: () => Fb2,
+  Fd: () => Fd,
+  Fet: () => Fet,
+  Ffe: () => Ffe,
+  Fle: () => Fle,
+  Fo: () => Fo2,
+  Fp: () => Fp2,
+  Fpt: () => Fpt2,
+  Fqe: () => Fqe2,
+  Fr: () => Fr,
+  Fs: () => Fs,
+  Ftt: () => Ftt2,
+  Fu: () => Fu,
+  G5: () => G5,
+  GA: () => GA,
+  GC: () => GC,
+  GEe: () => GEe,
+  GGe: () => GGe,
+  GO: () => GO,
+  GR: () => GR,
+  GZ: () => GZ,
+  Gce: () => Gce,
+  Get: () => Get,
+  Gf: () => Gf2,
+  Gl: () => Gl,
+  Gpt: () => Gpt2,
+  Gqe: () => Gqe2,
+  Gtt: () => Gtt,
+  Gu: () => Gu,
+  H3: () => H32,
+  H5: () => H5,
+  HA: () => HA,
+  HEe: () => HEe,
+  HF: () => HF,
+  HGe: () => HGe,
+  HQe: () => HQe,
+  HZ: () => HZ,
+  Hc: () => Hc2,
+  Hce: () => Hce,
+  Hle: () => Hle,
+  Hpt: () => Hpt2,
+  Hqe: () => Hqe2,
+  Hrt: () => Hrt,
+  Hs: () => Hs,
+  Htt: () => Htt,
+  IEe: () => IEe,
+  IGe: () => IGe,
+  IL: () => IL,
+  IN: () => IN,
+  IYe: () => IYe,
+  Ic: () => Ic2,
+  Il: () => Il2,
+  Im: () => Im2,
+  Ime: () => Ime,
+  Is: () => Is2,
+  Itt: () => Itt,
+  Ix: () => Ix,
+  J$: () => J$2,
+  JA: () => JA,
+  JEe: () => JEe,
+  JGe: () => JGe,
+  JI: () => JI2,
+  JL: () => JL2,
+  JQ: () => JQ2,
+  JR: () => JR,
+  JYe: () => JYe,
+  JZ: () => JZ,
+  Jce: () => Jce,
+  Jd: () => Jd2,
+  Jet: () => Jet,
+  Jk: () => Jk,
+  Jkt: () => Jkt,
+  Jl: () => Jl2,
+  Js: () => Js2,
+  K0: () => K02,
+  K2e: () => K2e2,
+  K3: () => K32,
+  KEe: () => KEe,
+  KF: () => KF,
+  KGe: () => KGe,
+  KO: () => KO2,
+  KQe: () => KQe,
+  KZ: () => KZ2,
+  Kb: () => Kb,
+  Ket: () => Ket,
+  Kfe: () => Kfe,
+  Kle: () => Kle,
+  Kp: () => Kp2,
+  Kpt: () => Kpt2,
+  Kqe: () => Kqe2,
+  Ku: () => Ku,
+  Kv: () => Kv2,
+  L2e: () => L2e,
+  L5: () => L5,
+  L8: () => L82,
+  LD: () => LD2,
+  LEe: () => LEe,
+  LF: () => LF,
+  LGe: () => LGe,
+  LO: () => LO2,
+  LQe: () => LQe,
+  LZ: () => LZ2,
+  Lb: () => Lb,
+  Let: () => Let,
+  Lfe: () => Lfe,
+  Lo: () => Lo2,
+  Lqe: () => Lqe2,
+  Ltt: () => Ltt,
+  MEe: () => MEe,
+  MF: () => MF,
+  MG: () => MG,
+  MGe: () => MGe,
+  MZ: () => MZ2,
+  Mc: () => Mc2,
+  Mce: () => Mce,
+  Md: () => Md,
+  Met: () => Met,
+  Mfe: () => Mfe,
+  Mle: () => Mle2,
+  Mte: () => Mte,
+  Mtt: () => Mtt,
+  Mv: () => Mv2,
+  N2: () => N2,
+  NAe: () => NAe2,
+  NEe: () => NEe,
+  NF: () => NF,
+  NG: () => NG2,
+  NGe: () => NGe,
+  NS: () => NS,
+  NYe: () => NYe,
+  NZ: () => NZ,
+  Nat: () => Nat,
+  Nb: () => Nb,
+  Nce: () => Nce,
+  Nd: () => Nd,
+  Net: () => Net,
+  Nh: () => Nh2,
+  Ni: () => Ni,
+  Nle: () => Nle2,
+  Nme: () => Nme,
+  Ns: () => Ns2,
+  Nte: () => Nte,
+  Ntt: () => Ntt,
+  O8: () => O82,
+  OEe: () => OEe,
+  OG: () => OG,
+  OT: () => OT,
+  OZ: () => OZ2,
+  Oce: () => Oce,
+  Od: () => Od,
+  Oet: () => Oet2,
+  Ofe: () => Ofe,
+  Ok: () => Ok,
+  Ole: () => Ole2,
+  Ome: () => Ome,
+  Ope: () => Ope,
+  Ort: () => Ort,
+  Ote: () => Ote,
+  Ott: () => Ott,
+  Ox: () => Ox,
+  P$: () => P$,
+  P4: () => P4,
+  PEe: () => PEe,
+  PF: () => PF,
+  PYe: () => PYe,
+  Pb_91: () => Pb_91,
+  Pce: () => Pce2,
+  Pfe: () => Pfe,
+  Ph: () => Ph2,
+  Pk: () => Pk2,
+  Ple: () => Ple2,
+  Ppe: () => Ppe,
+  Ptt: () => Ptt,
+  Pw: () => Pw,
+  Q$: () => Q$,
+  QA: () => QA,
+  QEe: () => QEe2,
+  QGe: () => QGe,
+  QL: () => QL,
+  Qce: () => Qce,
+  Qet: () => Qet,
+  Qk: () => Qk,
+  Qkt: () => Qkt,
+  Ql: () => Ql,
+  Qpe: () => Qpe2,
+  Qpt: () => Qpt2,
+  RAe: () => RAe2,
+  REe: () => REe,
+  RF: () => RF,
+  RG: () => RG2,
+  RGe: () => RGe,
+  RZ: () => RZ2,
+  Rc: () => Rc2,
+  Ret: () => Ret,
+  Rfe: () => Rfe,
+  Rh: () => Rh,
+  Rle: () => Rle2,
+  Rte: () => Rte,
+  SEe: () => SEe,
+  SGe: () => SGe,
+  SL: () => SL,
+  SM: () => SM,
+  SN: () => SN,
+  SYe: () => SYe,
+  Sfe: () => Sfe,
+  Sme: () => Sme,
+  Sn: () => Sn2,
+  Ss: () => Ss,
+  Stt: () => Stt,
+  Sw: () => Sw2,
+  Sx: () => Sx,
+  T2e: () => T2e2,
+  TEe: () => TEe,
+  TF: () => TF,
+  TZ: () => TZ2,
+  Tce: () => Tce,
+  Tet: () => Tet,
+  Tfe: () => Tfe,
+  Ti: () => Ti,
+  Tle: () => Tle2,
+  Tm: () => Tm2,
+  Tqe: () => Tqe2,
+  Tte: () => Tte,
+  Ttt: () => Ttt,
+  Tv: () => Tv2,
+  U5: () => U5,
+  UC: () => UC,
+  UEe: () => UEe,
+  UG: () => UG,
+  UGe: () => UGe,
+  UO: () => UO,
+  UYe: () => UYe,
+  UZ: () => UZ,
+  Uce: () => Uce,
+  Uet: () => Uet,
+  Ul: () => Ul,
+  Un: () => Un,
+  Upt: () => Upt2,
+  Uqe: () => Uqe,
+  Us: () => Us2,
+  Utt: () => Utt,
+  V5: () => V5,
+  VA: () => VA,
+  VC: () => VC,
+  VEe: () => VEe,
+  VF: () => VF,
+  VGe: () => VGe,
+  VL: () => VL2,
+  VX: () => VX2,
+  VYe: () => VYe,
+  VZ: () => VZ,
+  Vb: () => Vb2,
+  Vce: () => Vce,
+  Vet: () => Vet,
+  Vi: () => Vi2,
+  Vm: () => Vm,
+  Vpt: () => Vpt2,
+  Vqe: () => Vqe,
+  W0: () => W02,
+  W1: () => W12,
+  WA: () => WA,
+  WC: () => WC,
+  WEe: () => WEe,
+  WF: () => WF,
+  WGe: () => WGe,
+  WL: () => WL2,
+  WQ: () => WQ2,
+  WYe: () => WYe,
+  WZ: () => WZ,
+  Wce: () => Wce,
+  Wf: () => Wf,
+  Wi: () => Wi2,
+  Wit: () => Wit,
+  Wv: () => Wv2,
+  X5: () => X5,
+  XA: () => XA2,
+  XEe: () => XEe,
+  XF: () => XF,
+  XG: () => XG,
+  XGe: () => XGe,
+  XYe: () => XYe,
+  XZ: () => XZ,
+  Xce: () => Xce,
+  Xet: () => Xet,
+  Xk: () => Xk,
+  Xkt: () => Xkt,
+  Xl: () => Xl,
+  Xpt: () => Xpt2,
+  Xqe: () => Xqe,
+  Xtt: () => Xtt2,
+  Y$: () => Y$2,
+  YA: () => YA,
+  YEe: () => YEe2,
+  YGe: () => YGe,
+  YL: () => YL2,
+  YQ: () => YQ2,
+  YYe: () => YYe,
+  YZ: () => YZ2,
+  Yce: () => Yce,
+  Yd: () => Yd2,
+  Yet: () => Yet,
+  Yf: () => Yf,
+  Yk: () => Yk,
+  ZA: () => ZA,
+  ZEe: () => ZEe2,
+  ZGe: () => ZGe,
+  ZL: () => ZL,
+  ZR: () => ZR,
+  ZZ: () => ZZ2,
+  Zc: () => Zc2,
+  Zce: () => Zce,
+  Zd: () => Zd,
+  Zet: () => Zet,
+  Zk: () => Zk,
+  Zkt: () => Zkt,
+  Zl: () => Zl2,
+  _$: () => _$,
+  _4: () => _42,
+  _Ee: () => _Ee,
+  _F: () => _F2,
+  _L: () => _L,
+  _Ye: () => _Ye,
+  _ce: () => _ce,
+  _fe: () => _fe,
+  _l: () => _l2,
+  _me: () => _me,
+  _qe: () => _qe,
+  _x: () => _x,
+  _y: () => _y,
+  a5: () => a5,
+  aB: () => aB,
+  aC: () => aC,
+  aEe: () => aEe2,
+  aGe: () => aGe2,
+  aJ: () => aJ,
+  aK: () => aK2,
+  aTe: () => aTe,
+  aUe: () => aUe,
+  aZe: () => aZe,
+  a_: () => a_,
+  a_e: () => a_e,
+  aa: () => aa2,
+  ale: () => ale,
+  am: () => am2,
+  ame: () => ame,
+  amt: () => amt2,
+  an: () => an2,
+  aqe: () => aqe,
+  att: () => att,
+  b$: () => b$,
+  bGe: () => bGe,
+  bL: () => bL2,
+  bM: () => bM,
+  bN: () => bN,
+  bRe: () => bRe,
+  bYe: () => bYe,
+  bb: () => bb2,
+  bf: () => bf2,
+  bfe: () => bfe,
+  bgt: () => bgt2,
+  bm: () => bm,
+  bme: () => bme,
+  bpt: () => bpt2,
+  bqe: () => bqe,
+  btt: () => btt,
+  c1e: () => c1e,
+  c2: () => c22,
+  c7: () => c7,
+  cB: () => cB,
+  cD: () => cD2,
+  cE: () => cE2,
+  cEe: () => cEe2,
+  cGe: () => cGe,
+  cJ: () => cJ,
+  cK: () => cK,
+  cOe: () => cOe,
+  cU: () => cU,
+  cg: () => cg,
+  cj: () => cj2,
+  cl: () => cl,
+  cle: () => cle,
+  cm: () => cm,
+  cme: () => cme,
+  cmt: () => cmt2,
+  cn: () => cn2,
+  cqe: () => cqe,
+  ctt: () => ctt,
+  cx: () => cx,
+  d1: () => d1,
+  d2: () => d2,
+  d7: () => d7,
+  dD: () => dD,
+  dEe: () => dEe2,
+  dGe: () => dGe,
+  dJ: () => dJ,
+  dL: () => dL,
+  dMe: () => dMe,
+  dOe: () => dOe,
+  dRe: () => dRe2,
+  dg: () => dg,
+  dh: () => dh2,
+  di: () => di2,
+  dle: () => dle,
+  dm: () => dm,
+  dme: () => dme,
+  dmt: () => dmt2,
+  dqe: () => dqe,
+  dtt: () => dtt,
+  du: () => du,
+  dx: () => dx,
+  dxe: () => dxe2,
+  e1: () => e1,
+  e5: () => e5,
+  eB: () => eB,
+  eK: () => eK2,
+  eTe: () => eTe,
+  eZe: () => eZe,
+  ege: () => ege,
+  ele: () => ele,
+  eme: () => eme2,
+  emt: () => emt,
+  eqe: () => eqe,
+  ett: () => ett,
+  f1: () => f12,
+  fD: () => fD,
+  fGe: () => fGe,
+  fJ: () => fJ,
+  fOe: () => fOe,
+  fRe: () => fRe2,
+  f_e: () => f_e,
+  fb: () => fb2,
+  fi: () => fi2,
+  fle: () => fle,
+  fme: () => fme,
+  fmt: () => fmt2,
+  fqe: () => fqe,
+  fte: () => fte,
+  ftt: () => ftt,
+  fx: () => fx2,
+  fxe: () => fxe,
+  fy: () => fy2,
+  g$: () => g$,
+  gB: () => gB,
+  gD: () => gD,
+  gEe: () => gEe2,
+  gM: () => gM,
+  gN: () => gN2,
+  gYe: () => gYe,
+  g_e: () => g_e,
+  gb: () => gb,
+  gh: () => gh,
+  gme: () => gme,
+  gmt: () => gmt2,
+  gpt: () => gpt2,
+  gqe: () => gqe,
+  gtt: () => gtt,
+  gw: () => gw,
+  h$: () => h$,
+  hE: () => hE,
+  hGe: () => hGe,
+  hM: () => hM,
+  hN: () => hN2,
+  hYe: () => hYe,
+  hf: () => hf,
+  hfe: () => hfe,
+  hgt: () => hgt2,
+  hh: () => hh2,
+  hm: () => hm2,
+  hme: () => hme,
+  hmt: () => hmt2,
+  hpt: () => hpt2,
+  hqe: () => hqe,
+  htt: () => htt,
+  i7: () => i7,
+  iB: () => iB,
+  iEe: () => iEe2,
+  iGe: () => iGe,
+  iK: () => iK,
+  iS: () => iS2,
+  i_: () => i_,
+  i_e: () => i_e,
+  iet: () => iet,
+  ig: () => ig,
+  ige: () => ige,
+  ile: () => ile,
+  ime: () => ime,
+  imt: () => imt2,
+  io: () => io2,
+  ip: () => ip2,
+  iqe: () => iqe,
+  itt: () => itt,
+  ix: () => ix2,
+  ixe: () => ixe2,
+  j$: () => j$,
+  jEe: () => jEe,
+  jF: () => jF2,
+  jL: () => jL2,
+  jYe: () => jYe,
+  j_e: () => j_e2,
+  jce: () => jce,
+  jfe: () => jfe,
+  jk: () => jk2,
+  jqe: () => jqe,
+  k$: () => k$2,
+  kEe: () => kEe2,
+  kGe: () => kGe,
+  kL: () => kL,
+  kN: () => kN,
+  kYe: () => kYe,
+  kh: () => kh2,
+  kk: () => kk,
+  kme: () => kme,
+  ko: () => ko2,
+  ktt: () => ktt,
+  kx: () => kx,
+  l1: () => l1,
+  l1e: () => l1e,
+  l2: () => l2,
+  l2e: () => l2e,
+  l7: () => l7,
+  lB: () => lB,
+  lD: () => lD,
+  lE: () => lE2,
+  lGe: () => lGe,
+  lJ: () => lJ,
+  lOe: () => lOe,
+  lU: () => lU,
+  lc: () => lc,
+  lf: () => lf,
+  lle: () => lle,
+  lme: () => lme,
+  lmt: () => lmt2,
+  lqe: () => lqe,
+  ltt: () => ltt,
+  lx: () => lx,
+  m6: () => m6,
+  mD: () => mD,
+  mEe: () => mEe2,
+  mM: () => mM2,
+  mN: () => mN2,
+  mOe: () => mOe,
+  mRe: () => mRe2,
+  mYe: () => mYe,
+  m_e: () => m_e,
+  mb: () => mb,
+  mc: () => mc,
+  mme: () => mme,
+  mmt: () => mmt2,
+  mo: () => mo,
+  mpt: () => mpt2,
+  mqe: () => mqe,
+  mtt: () => mtt,
+  mw: () => mw,
+  mx: () => mx,
+  n1: () => n1,
+  n5: () => n52,
+  n8: () => n82,
+  nB: () => nB,
+  nC: () => nC2,
+  nGe: () => nGe2,
+  nJ: () => nJ2,
+  nK: () => nK,
+  nTe: () => nTe,
+  nUe: () => nUe,
+  nW: () => nW2,
+  nZe: () => nZe,
+  n_: () => n_,
+  nle: () => nle,
+  nme: () => nme,
+  nmt: () => nmt2,
+  nqe: () => nqe,
+  ntt: () => ntt,
+  nx: () => nx,
+  o1: () => o1,
+  oB: () => oB,
+  oD: () => oD,
+  oGe: () => oGe2,
+  oK: () => oK,
+  oTe: () => oTe,
+  oUe: () => oUe,
+  o_: () => o_,
+  oet: () => oet,
+  ol: () => ol2,
+  ole: () => ole,
+  ome: () => ome,
+  omt: () => omt2,
+  oqe: () => oqe,
+  ott: () => ott,
+  ov: () => ov,
+  ox: () => ox2,
+  oxe: () => oxe2,
+  pD: () => pD,
+  pGe: () => pGe,
+  pJ: () => pJ,
+  pN: () => pN2,
+  pO: () => pO,
+  pOe: () => pOe,
+  pRe: () => pRe2,
+  pY: () => pY2,
+  pYe: () => pYe,
+  pb: () => pb2,
+  pc: () => pc2,
+  pf: () => pf,
+  pi: () => pi,
+  pl: () => pl,
+  pme: () => pme,
+  pmt: () => pmt2,
+  pqe: () => pqe,
+  ptt: () => ptt,
+  pw: () => pw,
+  px: () => px,
+  q5: () => q5,
+  qA: () => qA,
+  qEe: () => qEe,
+  qG: () => qG2,
+  qGe: () => qGe,
+  qO: () => qO,
+  qR: () => qR,
+  qX: () => qX2,
+  qZ: () => qZ,
+  qce: () => qce,
+  qet: () => qet,
+  qpt: () => qpt2,
+  qqe: () => qqe2,
+  qtt: () => qtt,
+  qu: () => qu2,
+  r1: () => r1,
+  r5: () => r52,
+  rB: () => rB,
+  rC: () => rC,
+  rJ: () => rJ2,
+  rTe: () => rTe,
+  rUe: () => rUe,
+  rZe: () => rZe,
+  r_: () => r_2,
+  r_e: () => r_e,
+  rle: () => rle,
+  rme: () => rme,
+  rmt: () => rmt,
+  ro: () => ro,
+  rqe: () => rqe,
+  rtt: () => rtt,
+  s2e: () => s2e2,
+  sB: () => sB,
+  sEe: () => sEe2,
+  sGe: () => sGe,
+  sJ: () => sJ,
+  sK: () => sK,
+  sOe: () => sOe,
+  sU: () => sU,
+  sW: () => sW2,
+  s_e: () => s_e,
+  sg: () => sg,
+  sj: () => sj2,
+  sle: () => sle,
+  sme: () => sme,
+  smt: () => smt2,
+  sn: () => sn2,
+  sqe: () => sqe,
+  stt: () => stt,
+  sx: () => sx,
+  sxe: () => sxe2,
+  t1: () => t1,
+  tB: () => tB,
+  tC: () => tC,
+  tTe: () => tTe,
+  tUe: () => tUe,
+  tZe: () => tZe,
+  t_e: () => t_e,
+  tee: () => tee,
+  tle: () => tle,
+  tmt: () => tmt,
+  tqe: () => tqe,
+  tr: () => tr,
+  ttt: () => ttt,
+  ty: () => ty,
+  u1: () => u1,
+  uGe: () => uGe,
+  uJ: () => uJ,
+  uL: () => uL,
+  uO: () => uO2,
+  uOe: () => uOe,
+  uRe: () => uRe2,
+  uW: () => uW2,
+  u_e: () => u_e,
+  ub: () => ub,
+  ule: () => ule,
+  ume: () => ume,
+  umt: () => umt2,
+  uqe: () => uqe,
+  utt: () => utt,
+  uu: () => uu,
+  uxe: () => uxe2,
+  uy: () => uy2,
+  v$: () => v$,
+  vB: () => vB,
+  vC: () => vC,
+  vGe: () => vGe,
+  vL: () => vL2,
+  vM: () => vM,
+  vV: () => vV2,
+  vYe: () => vYe,
+  vb: () => vb2,
+  vf: () => vf,
+  vfe: () => vfe,
+  vgt: () => vgt,
+  vle: () => vle,
+  vme: () => vme,
+  vpt: () => vpt2,
+  vtt: () => vtt,
+  w$: () => w$,
+  w4: () => w4,
+  wGe: () => wGe,
+  wL: () => wL2,
+  wN: () => wN2,
+  wPe: () => wPe2,
+  wYe: () => wYe,
+  w_: () => w_,
+  wfe: () => wfe,
+  wgt: () => wgt,
+  wh: () => wh2,
+  wme: () => wme,
+  wpt: () => wpt2,
+  wtt: () => wtt,
+  x$: () => x$,
+  xGe: () => xGe,
+  xJ: () => xJ,
+  xL: () => xL2,
+  xM: () => xM2,
+  xN: () => xN,
+  xPe: () => xPe2,
+  xYe: () => xYe,
+  xfe: () => xfe,
+  xgt: () => xgt,
+  xi: () => xi,
+  xme: () => xme,
+  xpt: () => xpt2,
+  xs: () => xs2,
+  xte: () => xte,
+  xtt: () => xtt,
+  xy: () => xy2,
+  y$: () => y$,
+  yEe: () => yEe2,
+  yGe: () => yGe,
+  yL: () => yL2,
+  yM: () => yM,
+  yN: () => yN,
+  yPe: () => yPe2,
+  yV: () => yV2,
+  yYe: () => yYe,
+  yfe: () => yfe,
+  ygt: () => ygt,
+  yme: () => yme,
+  ypt: () => ypt2,
+  yqe: () => yqe,
+  ytt: () => ytt,
+  zAe: () => zAe2,
+  zEe: () => zEe,
+  zF: () => zF,
+  zG: () => zG,
+  zN: () => zN2,
+  zS: () => zS,
+  zYe: () => zYe,
+  zce: () => zce,
+  zle: () => zle2,
+  zme: () => zme,
+  zpe: () => zpe,
+  zte: () => zte,
+  ztt: () => ztt,
+  zx: () => zx
+});
 var K32 = "For identity.character_tag only, you may use model knowledge to return at most one known existing Danbooru character tag when the designated evidence or scene context clearly identifies that character. Preserve an explicit metadata character tag when applicable. Omit the tag when uncertain, ambiguous, or newly invented. Never fabricate a tag by translating a name, substitute a merely similar character or the character being cosplayed, or return a standalone copyright, artist, or style tag.";
 var $32 = `${K32} This permission does not authorize inferring unobserved appearance, clothing, gender, or form differences during evidence analysis; a character tag alone is not physical appearance evidence.`;
 var Mv2 = {
@@ -32721,7 +32966,7 @@ var pJ = function(e, t, r, n) {
       var ge = new Hs(Math.max(se * 2, me));
       ge.set(r), r = ge;
     }
-  }, d = t.f || 0, u = t.p || 0, m = t.b || 0, { l: p, d: g, m: b, n: v } = t, x = a * 8;
+  }, d = t.f || 0, u = t.p || 0, m = t.b || 0, p = t.l, g = t.d, b = t.m, v = t.n, x = a * 8;
   do {
     if (!p) {
       d = Ku(e, u, 1);
@@ -43487,8 +43732,8 @@ function diffAmConfig(before, after, characterId) {
       diff.global.push(key);
   }
   const ba = before.animaArtists?.selection?.bySourceId?.[characterId];
-  const aa = after.animaArtists?.selection?.bySourceId?.[characterId];
-  if (!same(ba, aa))
+  const aa3 = after.animaArtists?.selection?.bySourceId?.[characterId];
+  if (!same(ba, aa3))
     diff.animaArtist = true;
   for (const key of new Set([...Object.keys(before), ...Object.keys(after)])) {
     if (key === "characterPrompt" || key === "animaArtists")
@@ -43515,18 +43760,18 @@ async function persistAmConfigChange(services, characterId, before, after, optio
     }, { reason: options.reason ?? "analysis", ...options.expectedUpdatedAt ? { expectedUpdatedAt: options.expectedUpdatedAt } : {} });
   }
   if (diff.global.length) {
-    await services.storage.updateConfig((config) => {
-      const cp = { ...config.characterPrompt };
+    await services.storage.updateConfig((config2) => {
+      const cp = { ...config2.characterPrompt };
       for (const field of diff.global)
         patchField(cp, field, before.characterPrompt[field], after.characterPrompt[field]);
-      return { ...config, characterPrompt: cp };
+      return { ...config2, characterPrompt: cp };
     });
   }
   if (diff.metadata) {
     const b = before.characterPrompt.assetMetadataAvailability ?? {};
     const a = after.characterPrompt.assetMetadataAvailability ?? {};
-    await services.storage.updateJson(metadataCachePath(characterId), {}, (current) => {
-      const holder = { m: isPlainObject(current) ? current : {} };
+    await services.storage.updateJson(metadataCachePath(characterId), {}, (current2) => {
+      const holder = { m: isPlainObject(current2) ? current2 : {} };
       patchField(holder, "m", b, a);
       return holder.m;
     });
@@ -43626,11 +43871,11 @@ function createAmPriorityAssets(store, getSource) {
   const Gt = amFn("tr");
   const Pi = amFn("Ni");
   const Bn = amFn("Un");
-  const uw = amFn("dx");
+  const uw2 = amFn("dx");
   const t9e = amFn("ZGe");
   const kK = amFn("FF");
-  const MZ = (asset) => amFn("fi")(asset) !== "original";
-  const GR = amFn("CN");
+  const MZ3 = (asset) => amFn("fi")(asset) !== "original";
+  const GR2 = amFn("CN");
   const matching = amFn("pGe")(store);
   let matchingRevision = 0;
   let metadataRevision = 0;
@@ -43669,7 +43914,7 @@ function createAmPriorityAssets(store, getSource) {
     return { source, index: cached.index };
   };
   const availability = (asset, kind) => {
-    if (kind !== "original" && MZ(asset))
+    if (kind !== "original" && MZ3(asset))
       return { hasMetadata: true, metadataState: "with" };
     const record = amFn("Vm")(store.getCurrentSnapshot().characterPrompt.assetMetadataAvailability).get(Gt(asset));
     if (record?.checkedAt)
@@ -43695,7 +43940,7 @@ function createAmPriorityAssets(store, getSource) {
     const member = found.source.members.find((m) => m.key === Bn(d.memberKey)) ?? found.source.members[0];
     if (!member)
       return null;
-    const promptKey = Bn(d.candidateProfileKey) || Bn(d.promptKey) || uw(member, member.lorebooks[0]?.id ?? "");
+    const promptKey = Bn(d.candidateProfileKey) || Bn(d.promptKey) || uw2(member, member.lorebooks[0]?.id ?? "");
     const filter = d.filter === "metadata" ? "all" : Bn(d.filter) || "all";
     const metadataOnly = d.metadataOnly === true || d.filter === "metadata";
     return { ...found, member, promptKey, filter, metadataOnly };
@@ -43739,8 +43984,8 @@ function createAmPriorityAssets(store, getSource) {
       const found = indexFor(Bn(sourceId));
       const member = found?.source.members.find((m) => m.key === memberKey);
       if (!found || !member) {
-        const have = new Set(list.map((a) => GR(a.name)));
-        return { assets: list, assetNames, unresolvedAssetNames: extraNames.filter((n) => !have.has(GR(n))) };
+        const have = new Set(list.map((a) => GR2(a.name)));
+        return { assets: list, assetNames, unresolvedAssetNames: extraNames.filter((n) => !have.has(GR2(n))) };
       }
       const resolved = new Map;
       const resolvedNames = new Set;
@@ -43751,20 +43996,20 @@ function createAmPriorityAssets(store, getSource) {
         const key = Gt(target);
         if (key)
           resolved.set(key, target);
-        const nm = GR(target.name);
-        if (nm)
-          resolvedNames.add(nm);
+        const nm2 = GR2(target.name);
+        if (nm2)
+          resolvedNames.add(nm2);
       }
       const unresolved = [];
       for (const name of extraNames) {
-        if (resolvedNames.has(GR(name)))
+        if (resolvedNames.has(GR2(name)))
           continue;
         const hits = [...found.index.findEntryIndicesByNames(memberKey, [name])].map((x) => found.index.getEntry(x)?.asset).filter(Boolean);
         if (hits.length) {
           const key = Gt(hits[0]);
           if (key && !resolved.has(key))
             resolved.set(key, hits[0]);
-          resolvedNames.add(GR(name));
+          resolvedNames.add(GR2(name));
         } else
           unresolved.push(name);
       }
@@ -43827,8 +44072,8 @@ async function readAssetBytes(services, asset) {
     const data = await services.storage.readBinary(asset.key.slice(STORAGE_ASSET_PREFIX.length));
     if (!data)
       throw new RpcFailure({ code: "not-found", message: `Image not found: ${asset.name || asset.key}`, messageKo: `이미지를 읽지 못했습니다: ${asset.name || asset.key}` });
-    const ext = (asset.extension || asset.key.split(".").pop() || "png").toLowerCase();
-    return { data, mimeType: ext === "jpg" || ext === "jpeg" ? "image/jpeg" : ext === "webp" ? "image/webp" : ext === "avif" ? "image/avif" : "image/png" };
+    const ext2 = (asset.extension || asset.key.split(".").pop() || "png").toLowerCase();
+    return { data, mimeType: ext2 === "jpg" || ext2 === "jpeg" ? "image/jpeg" : ext2 === "webp" ? "image/webp" : ext2 === "avif" ? "image/avif" : "image/png" };
   }
   const bytes = await services.imageBytes.getAsset(asset);
   return { data: base64ToBytes(bytes.data), mimeType: bytes.mimeType };
@@ -43949,11 +44194,11 @@ var PERSONA_OUTFIT_HISTORY_PATH = "config/persona-outfit-images.json";
 var historyKey = (target, formId, outfitId) => `${target.kind === "character" ? target.promptKey : target.personaId}|${formId}|${outfitId ?? ""}`;
 var historyPath = (target) => target.kind === "character" ? CHARACTER_OUTFIT_HISTORY_PATH(target.characterId) : PERSONA_OUTFIT_HISTORY_PATH;
 var emptyHistory = () => ({ version: 1, targets: {} });
-function buildOutfitPrompt(config, ctx, draft) {
-  const provider = config.runtime.generationProvider;
-  const charx = AM.xi(config, ctx.sourceId);
+function buildOutfitPrompt(config2, ctx, draft) {
+  const provider = config2.runtime.generationProvider;
+  const charx = AM.xi(config2, ctx.sourceId);
   const anima = AM.Vi(provider) === true;
-  const artist = AM.Sx(config, { sourceId: ctx.sourceId, promptKey: ctx.persona ? `persona:${ctx.promptKey}` : ctx.promptKey });
+  const artist = AM.Sx(config2, { sourceId: ctx.sourceId, promptKey: ctx.persona ? `persona:${ctx.promptKey}` : ctx.promptKey });
   const parts = { head: draft.head, top: draft.top, bottom: draft.bottom, legs: draft.legs, feet: draft.feet, humanlike: ctx.humanlike };
   const gender = ctx.gender === "male" ? "1boy" : ctx.gender === "female" ? "1girl" : "";
   const pose = ctx.humanlike === false ? AM.rC.freeform : AM.rC.humanlike;
@@ -43962,18 +44207,18 @@ function buildOutfitPrompt(config, ctx, draft) {
   let mainPrompt;
   if (ctx.persona) {
     mainPrompt = draft.nsfw ? AM.OT(["nsfw", ctx.mainPrompt]) : ctx.mainPrompt;
-    positivePrompt = AM.OT([artist.prompt, gender, ...pose, anima ? "" : charx.fixedPositivePrompt, mainPrompt, AM.Qkt(config, parts)]);
+    positivePrompt = AM.OT([artist.prompt, gender, ...pose, anima ? "" : charx.fixedPositivePrompt, mainPrompt, AM.Qkt(config2, parts)]);
     if (!positivePrompt)
       fail2("bad-request", "No prompt available for persona outfit generation.", { messageKo: "페르소나 의상 생성에 사용할 프롬프트가 없습니다." });
     negativePrompt = AM.OT([anima ? "" : charx.negativePrompt, anima ? "" : artist.negativePrompt, ctx.formNegativePrompt]);
   } else {
     mainPrompt = AM.Wit(ctx.mainPrompt, draft.nsfw === true);
-    positivePrompt = AM.sU([artist.prompt, gender, ...pose, anima ? "" : charx.fixedPositivePrompt, mainPrompt, AM.Jkt(config, parts)]);
+    positivePrompt = AM.sU([artist.prompt, gender, ...pose, anima ? "" : charx.fixedPositivePrompt, mainPrompt, AM.Jkt(config2, parts)]);
     if (!positivePrompt)
       fail2("bad-request", "No prompt available for outfit generation.", { messageKo: "의상 생성에 사용할 프롬프트가 없습니다." });
     negativePrompt = anima ? "" : AM.sU([charx.negativePrompt, artist.negativePrompt]);
   }
-  const referenceAllowed = AM.Du(provider, config.novelai.characterReferenceEnabled, config.runtime.comfyuiCharacterReferenceEnabled) === true;
+  const referenceAllowed = AM.Du(provider, config2.novelai.characterReferenceEnabled, config2.runtime.comfyuiCharacterReferenceEnabled) === true;
   return {
     positivePrompt,
     negativePrompt,
@@ -43988,13 +44233,13 @@ function buildOutfitPrompt(config, ctx, draft) {
     nonArtistConfig: { nonArtistPromptWeight: artist.nonArtistPromptWeight, nonArtistPromptWeightArtist: { id: artist.id, name: artist.name, positive: artist.prompt, negative: artist.negativePrompt } }
   };
 }
-function providerPromptFor(config, plan) {
+function providerPromptFor(config2, plan) {
   const provider = plan.provider;
   const prompt = AM.XG(AM.UG({
     provider,
     plan: { globalPositive: plan.positivePrompt.trim(), bodyAction: "", negativePrompt: plan.negativePrompt, characters: [] },
-    novelAIModel: config.novelai.naiModel,
-    comfyUIProfile: provider === "comfy-ui" ? AM.CG(config.runtime.comfyuiWorkflowProfileId) : null,
+    novelAIModel: config2.novelai.naiModel,
+    comfyUIProfile: provider === "comfy-ui" ? AM.CG(config2.runtime.comfyuiWorkflowProfileId) : null,
     outfitReferenceEnabled: false,
     animaPositivePrefix: plan.charx.animaPositivePrompt,
     animaNegativePrefix: plan.charx.animaNegativePrompt
@@ -44005,18 +44250,18 @@ function draftGender(draft) {
   return draft.gender === "female" || draft.gender === "male" || draft.gender === "unknown" ? draft.gender : undefined;
 }
 function draftReferenceSettings(draft) {
-  const num = (v) => typeof v === "number" && Number.isFinite(v) ? v : undefined;
+  const num2 = (v) => typeof v === "number" && Number.isFinite(v) ? v : undefined;
   const type = draft.referenceType === "character" || draft.referenceType === "style" || draft.referenceType === "character&style" ? draft.referenceType : undefined;
-  const strength = num(draft.referenceStrength);
-  const fidelity = num(draft.referenceFidelity);
+  const strength = num2(draft.referenceStrength);
+  const fidelity = num2(draft.referenceFidelity);
   return { ...type ? { type } : {}, ...strength !== undefined ? { strength } : {}, ...fidelity !== undefined ? { fidelity } : {} };
 }
-async function resolveTargetContext(services, config, target, formId, draft) {
+async function resolveTargetContext(services, config2, target, formId, draft) {
   if (target.kind === "character") {
-    const cp = config.characterPrompt;
-    const collection = resolveCharacterForms(cp, target.promptKey);
-    const form = collection.forms.find((f) => f.id === formId);
-    if (!form)
+    const cp = config2.characterPrompt;
+    const collection2 = resolveCharacterForms(cp, target.promptKey);
+    const form2 = collection2.forms.find((f) => f.id === formId);
+    if (!form2)
       fail2("not-found", "The target form no longer exists.", { messageKo: "대상 폼 또는 의상이 변경되어 생성 결과를 폐기했습니다." });
     let characterName = target.promptKey;
     try {
@@ -44030,19 +44275,19 @@ async function resolveTargetContext(services, config, target, formId, draft) {
       sourceId: target.characterId,
       promptKey: target.promptKey,
       characterName,
-      collection,
-      formId: form.id,
-      gender: draftGender(draft) ?? form.gender,
-      humanlike: form.humanlike !== false,
-      mainPrompt: compileMainPrompt(form.basePromptGroups, draftGender(draft) ?? form.gender),
-      formNegativePrompt: form.negativePrompt,
-      reference: draft.useCharacterReference && form.reference?.defaultAsset ? AM.cn(form.reference.defaultAsset) : null,
+      collection: collection2,
+      formId: form2.id,
+      gender: draftGender(draft) ?? form2.gender,
+      humanlike: form2.humanlike !== false,
+      mainPrompt: compileMainPrompt(form2.basePromptGroups, draftGender(draft) ?? form2.gender),
+      formNegativePrompt: form2.negativePrompt,
+      reference: draft.useCharacterReference && form2.reference?.defaultAsset ? AM.cn(form2.reference.defaultAsset) : null,
       persona: false
     };
   }
   const sourceId = target.characterId || (await services.sources.getActiveChat().catch(() => null))?.characterId || "";
-  const settings = config.characterPrompt.personaSettings;
-  const collection = resolvePersonaForms(settings, config.characterPrompt.personaGender, target.personaId);
+  const settings = config2.characterPrompt.personaSettings;
+  const collection = resolvePersonaForms(settings, config2.characterPrompt.personaGender, target.personaId);
   const form = collection.forms.find((f) => f.id === formId);
   if (!form)
     fail2("not-found", "The target form no longer exists.");
@@ -44071,17 +44316,17 @@ async function referenceBytes(services, asset) {
 async function prepareConfig(services, characterId) {
   const imageTarget = await services.images.resolveTarget();
   const parts = characterId ? await loadAmConfigParts(services, characterId) : { global: await services.storage.loadConfig(), document: createEmptyCharacterDocument(""), metadata: {} };
-  const config = buildAmConfig(parts);
-  config.runtime = { ...config.runtime, generationProvider: imageTarget.generationProvider };
-  config.novelai = { ...config.novelai, naiModel: imageTarget.model };
+  const config2 = buildAmConfig(parts);
+  config2.runtime = { ...config2.runtime, generationProvider: imageTarget.generationProvider };
+  config2.novelai = { ...config2.novelai, naiModel: imageTarget.model };
   if (!AM.dm(imageTarget.generationProvider))
     fail2("unsupported", "The selected provider does not support outfit image generation.");
-  return { config, imageTarget };
+  return { config: config2, imageTarget };
 }
 async function requestFromContext(services, characterId, prepared, context, draft, referenceSettings = {}) {
-  const { config, imageTarget } = prepared;
-  const plan = buildOutfitPrompt(config, context, draft);
-  const prompt = providerPromptFor(config, plan);
+  const { config: config2, imageTarget } = prepared;
+  const plan = buildOutfitPrompt(config2, context, draft);
+  const prompt = providerPromptFor(config2, plan);
   const useReference = !!(plan.referenceAllowed && draft.useCharacterReference && context.reference);
   const seed = draft.seedFixed ? String(draft.seed ?? "").trim() : "";
   const request = {
@@ -44093,7 +44338,7 @@ async function requestFromContext(services, characterId, prepared, context, draf
     seed,
     ...characterId ? { ownerCharacterId: characterId } : {}
   };
-  const clamp01 = (v, fallback) => Number.isFinite(Number(v)) ? Math.max(0, Math.min(1, Number(v))) : fallback;
+  const clamp012 = (v, fallback) => Number.isFinite(Number(v)) ? Math.max(0, Math.min(1, Number(v))) : fallback;
   if (imageTarget.generationProvider === "novelai") {
     const body = {
       input: request.prompt,
@@ -44130,9 +44375,9 @@ async function requestFromContext(services, characterId, prepared, context, draf
         characterReferences: [
           {
             ...await referenceBytes(services, context.reference),
-            type: referenceSettings.type ?? config.novelai.characterReferenceType ?? "character",
-            strength: clamp01(referenceSettings.strength ?? config.novelai.characterReferenceStrength, 0.6),
-            fidelity: clamp01(referenceSettings.fidelity ?? config.novelai.characterReferenceFidelity, 1)
+            type: referenceSettings.type ?? config2.novelai.characterReferenceType ?? "character",
+            strength: clamp012(referenceSettings.strength ?? config2.novelai.characterReferenceStrength, 0.6),
+            fidelity: clamp012(referenceSettings.fidelity ?? config2.novelai.characterReferenceFidelity, 1)
           }
         ]
       } : {}
@@ -44223,8 +44468,8 @@ function createOutfitImageController(services) {
   const progress = (jobId, p) => services.events.emit("outfitImage.progress", { jobId, progress: p });
   const appendHistory = async (target, formId, outfitId, result) => {
     const key = historyKey(target, formId, outfitId);
-    await services.storage.updateJson(historyPath(target), emptyHistory(), (current) => {
-      const file = current && typeof current === "object" && current.targets ? current : emptyHistory();
+    await services.storage.updateJson(historyPath(target), emptyHistory(), (current2) => {
+      const file = current2 && typeof current2 === "object" && current2.targets ? current2 : emptyHistory();
       return { version: 1, targets: { ...file.targets, [key]: [result, ...file.targets[key] ?? []].slice(0, OUTFIT_HISTORY_LIMIT) } };
     });
   };
@@ -44261,10 +44506,10 @@ function createOutfitImageController(services) {
           await appendHistory(params.target, params.formId, params.outfitId, result);
           services.events.emit("outfitImage.finished", { jobId, result });
         } catch (error) {
-          const rpc = isAbortLike(error) || controller.signal.aborted ? { code: "cancelled", message: "Outfit image generation was cancelled." } : toRpcError(error);
-          if (rpc.code !== "cancelled")
-            services.log.append("error", "outfit-image", `Outfit image generation failed: ${rpc.message}`, rpc);
-          services.events.emit("outfitImage.finished", { jobId, error: rpc });
+          const rpc2 = isAbortLike(error) || controller.signal.aborted ? { code: "cancelled", message: "Outfit image generation was cancelled." } : toRpcError(error);
+          if (rpc2.code !== "cancelled")
+            services.log.append("error", "outfit-image", `Outfit image generation failed: ${rpc2.message}`, rpc2);
+          services.events.emit("outfitImage.finished", { jobId, error: rpc2 });
         } finally {
           jobs.delete(jobId);
         }
@@ -44313,21 +44558,21 @@ function createOutfitImageController(services) {
       if (params.target.kind === "character") {
         const { characterId, promptKey } = params.target;
         const base = await services.storage.loadCharacterDocument(characterId);
-        let saved = null;
+        let saved2 = null;
         await services.storage.updateCharacterDocument(characterId, (doc) => {
-          const current = resolveCharacterForms(doc.characterPrompt, promptKey);
-          saved = apply(current);
-          return { ...doc, characterPrompt: { ...doc.characterPrompt, characterForms: { ...doc.characterPrompt.characterForms, [promptKey]: saved } } };
+          const current2 = resolveCharacterForms(doc.characterPrompt, promptKey);
+          saved2 = apply(current2);
+          return { ...doc, characterPrompt: { ...doc.characterPrompt, characterForms: { ...doc.characterPrompt.characterForms, [promptKey]: saved2 } } };
         }, { expectedUpdatedAt: base.updatedAt, reason: "outfit-image" });
-        return { collection: saved };
+        return { collection: saved2 };
       }
       const personaId = params.target.personaId;
       let saved = null;
-      await services.storage.updateConfig((config) => {
-        const settings = config.characterPrompt.personaSettings;
-        saved = apply(resolvePersonaForms(settings, config.characterPrompt.personaGender, personaId));
+      await services.storage.updateConfig((config2) => {
+        const settings = config2.characterPrompt.personaSettings;
+        saved = apply(resolvePersonaForms(settings, config2.characterPrompt.personaGender, personaId));
         const profile = { ...settings.profiles[personaId] ?? {}, forms: saved };
-        return { ...config, characterPrompt: { ...config.characterPrompt, personaSettings: { ...settings, profiles: { ...settings.profiles, [personaId]: profile } } } };
+        return { ...config2, characterPrompt: { ...config2.characterPrompt, personaSettings: { ...settings, profiles: { ...settings.profiles, [personaId]: profile } } } };
       });
       return { collection: saved };
     },
@@ -44410,14 +44655,14 @@ var RULES = [
   [/이미지 대체 메타 분석/gu, "Image fallback metadata analysis"],
   [/메타데이터 fallback/gu, "Metadata fallback"],
   [/텍스트 fallback/gu, "Text fallback"],
-  [/(텍스트|메타데이터|이미지) AI 배치/gu, (_m, k) => `${mode(k)[0].toUpperCase()}${mode(k).slice(1)} AI batch`],
-  [/프롬프트 (메타데이터|이미지|텍스트) AI 분석 배치/gu, (_m, k) => `Prompt ${mode(k)} AI analysis batch`],
-  [/프롬프트 (메타데이터|이미지|텍스트) AI 분석 준비 중/gu, (_m, k) => `Preparing prompt ${mode(k)} AI analysis`],
-  [/프롬프트 (메타데이터|이미지|텍스트) AI 분석 중/gu, (_m, k) => `Prompt ${mode(k)} AI analysis`],
-  [/프롬프트 (메타데이터|이미지|텍스트) 분석 완료/gu, (_m, k) => `Prompt ${mode(k)} analysis complete`],
-  [/프롬프트 (메타데이터|이미지|텍스트) 분석 일부 완료/gu, (_m, k) => `Prompt ${mode(k)} analysis partly complete`],
-  [/프롬프트 (메타데이터|이미지|텍스트) 분석 입력을 준비하지 못했습니다\./gu, (_m, k) => `Could not prepare the prompt ${mode(k)} analysis input.`],
-  [/프롬프트 (메타데이터|이미지|텍스트) 분석 준비 중/gu, (_m, k) => `Preparing prompt ${mode(k)} analysis`],
+  [/(텍스트|메타데이터|이미지) AI 배치/gu, (_m2, k) => `${mode(k)[0].toUpperCase()}${mode(k).slice(1)} AI batch`],
+  [/프롬프트 (메타데이터|이미지|텍스트) AI 분석 배치/gu, (_m2, k) => `Prompt ${mode(k)} AI analysis batch`],
+  [/프롬프트 (메타데이터|이미지|텍스트) AI 분석 준비 중/gu, (_m2, k) => `Preparing prompt ${mode(k)} AI analysis`],
+  [/프롬프트 (메타데이터|이미지|텍스트) AI 분석 중/gu, (_m2, k) => `Prompt ${mode(k)} AI analysis`],
+  [/프롬프트 (메타데이터|이미지|텍스트) 분석 완료/gu, (_m2, k) => `Prompt ${mode(k)} analysis complete`],
+  [/프롬프트 (메타데이터|이미지|텍스트) 분석 일부 완료/gu, (_m2, k) => `Prompt ${mode(k)} analysis partly complete`],
+  [/프롬프트 (메타데이터|이미지|텍스트) 분석 입력을 준비하지 못했습니다\./gu, (_m2, k) => `Could not prepare the prompt ${mode(k)} analysis input.`],
+  [/프롬프트 (메타데이터|이미지|텍스트) 분석 준비 중/gu, (_m2, k) => `Preparing prompt ${mode(k)} analysis`],
   [/레퍼런스 분석 실패/gu, "Reference analysis failed"],
   [/레퍼런스 분석 완료/gu, "Reference analysis complete"],
   [/레퍼런스 분석 준비 중/gu, "Preparing reference analysis"],
@@ -44475,27 +44720,27 @@ var RULES = [
   [/ 배치 (\d+):/gu, " batch $1:"],
   [/폼 (\d+)/gu, "Form $1"],
   [/기본 의상/gu, "Default outfit"],
-  [/(메타데이터|이미지|텍스트)/gu, (_m, k) => mode(k)],
+  [/(메타데이터|이미지|텍스트)/gu, (_m2, k) => mode(k)],
   [/준비 중/gu, "preparing"],
   [/완료/gu, "complete"],
   [/실패/gu, "failed"],
   [/취소됨/gu, "cancelled"]
 ];
-function translateAmText(text) {
-  if (!text || !HANGUL.test(text))
-    return text;
-  let out = text;
+function translateAmText(text4) {
+  if (!text4 || !HANGUL.test(text4))
+    return text4;
+  let out = text4;
   for (const [re, rep] of RULES)
     out = out.replace(re, rep);
   return out;
 }
-function amLabel(text) {
-  const label = translateAmText(text);
-  return label === text ? { label } : { label, labelKo: text };
+function amLabel(text4) {
+  const label = translateAmText(text4);
+  return label === text4 ? { label } : { label, labelKo: text4 };
 }
-function amMessage(text) {
-  const message = translateAmText(text);
-  return message === text ? { message } : { message, messageKo: text };
+function amMessage(text4) {
+  const message = translateAmText(text4);
+  return message === text4 ? { message } : { message, messageKo: text4 };
 }
 
 // src/backend/analysis/charx-regex.ts
@@ -44517,8 +44762,8 @@ async function loadCharacterScripts(services, characterId) {
       services.log.append("warn", "charx-regex", `Regex scripts API unavailable, using the character card scripts: ${error instanceof Error ? error.message : String(error)}`);
     }
   }
-  const character = await services.sources.getCharacter(characterId);
-  const scripts = character.extensions.regex_scripts;
+  const character2 = await services.sources.getCharacter(characterId);
+  const scripts = character2.extensions.regex_scripts;
   return (Array.isArray(scripts) ? scripts : []).filter((s) => s && s.disabled !== true).map((s) => {
     const r = splitRegexLiteral(String(s.findRegex ?? s.find_regex ?? s.in ?? ""), String(s.flags ?? ""));
     const placement = Array.isArray(s.placement) ? s.placement : [];
@@ -44527,18 +44772,18 @@ async function loadCharacterScripts(services, characterId) {
   });
 }
 async function charxRegexCharacter(services, characterId) {
-  const character = await services.sources.getCharacter(characterId);
-  return { chaId: characterId, name: character.name, type: "character", customscript: await loadCharacterScripts(services, characterId) };
+  const character2 = await services.sources.getCharacter(characterId);
+  return { chaId: characterId, name: character2.name, type: "character", customscript: await loadCharacterScripts(services, characterId) };
 }
 async function runCharxRegex(ctx, params) {
   const session = await openAnalysisSession(ctx.services, ctx.characterId, { reason: "charx-regex" });
-  const character = await charxRegexCharacter(ctx.services, ctx.characterId).catch((error) => {
+  const character2 = await charxRegexCharacter(ctx.services, ctx.characterId).catch((error) => {
     session.dispose();
     throw error;
   });
   const controller = AM.Ort({
-    data: { getCurrentCharacter: async () => character },
-    sourceCatalog: { ...session.sourceCatalog, getCachedCharacter: () => ({ character }) },
+    data: { getCurrentCharacter: async () => character2 },
+    sourceCatalog: { ...session.sourceCatalog, getCachedCharacter: () => ({ character: character2 }) },
     analyzer: createAmAnalyzer(ctx.services, {
       purpose: "charx-regex",
       onRetry: (info) => ctx.progress({ label: `Retrying (${info.attempt}/${info.total})`, labelKo: "재시도", retry: { attempt: info.attempt, total: info.total }, retryCount: `${info.attempt}/${info.total}` })
@@ -44555,7 +44800,7 @@ async function runCharxRegex(ctx, params) {
   ctx.signal.addEventListener("abort", onAbort, { once: true });
   try {
     ctx.signal.throwIfAborted();
-    await controller.analyzeRegex({ scope: "current-character", currentCharacter: character, force: params.force === true });
+    await controller.analyzeRegex({ scope: "current-character", currentCharacter: character2, force: params.force === true });
     await session.store.flushSave();
     const snap = controller.getSnapshot();
     const stored = AM.f1(session.store.getCurrentSnapshot().characterPrompt.charxAssetRegexAnalysis?.[ctx.characterId]);
@@ -44594,12 +44839,12 @@ async function setCharxRegexDetectors(services, characterId, detectors) {
     }
     return { scriptIndex: source === "script" ? Number(d.scriptIndex) : -1, in: pattern, source, flags, ...d.scriptName ? { scriptName: String(d.scriptName) } : {} };
   });
-  const { config } = await mutateAmConfig(services, characterId, (c) => {
-    const current = AM.f1(c.characterPrompt.charxAssetRegexAnalysis?.[characterId]);
-    const next = { ...current, status: list.length ? "done" : "not_applicable", analyzedAt: new Date().toISOString(), detectors: list, error: "" };
+  const { config: config2 } = await mutateAmConfig(services, characterId, (c) => {
+    const current2 = AM.f1(c.characterPrompt.charxAssetRegexAnalysis?.[characterId]);
+    const next = { ...current2, status: list.length ? "done" : "not_applicable", analyzedAt: new Date().toISOString(), detectors: list, error: "" };
     return { ...c, characterPrompt: { ...c.characterPrompt, charxAssetRegexAnalysis: { ...c.characterPrompt.charxAssetRegexAnalysis ?? {}, [characterId]: next } } };
   }, { reason: "charx-regex" });
-  return { analysis: config.characterPrompt.charxAssetRegexAnalysis[characterId] };
+  return { analysis: config2.characterPrompt.charxAssetRegexAnalysis[characterId] };
 }
 
 // src/backend/pipeline/outfit-garments.ts
@@ -44609,18 +44854,18 @@ function unweight(chunk) {
   const m = WEIGHTED.exec(chunk);
   return (m ? m[1] : chunk).trim();
 }
-function partChunks(text) {
-  return text.split(",").map((c) => c.trim()).filter(Boolean);
+function partChunks(text4) {
+  return text4.split(",").map((c) => c.trim()).filter(Boolean);
 }
 var ABSENCE = /^(?:bare[ -]?legs?|legs? bare|bare (?:thighs?|knees?|calf|calves|shins?|ankles?|toes|soles?)|bare[ -]?feet|feet bare|bare[ -]?foot(?:ed)?|barefoot(?:ed)?|shoeless|sockless|no (?:shoes|socks|legwear|footwear|stockings|tights|pantyhose|headwear|hat|leg ?wear|foot ?wear)|without (?:shoes|socks|legwear|footwear)|none|nothing|n\/a|-)$/i;
 function isAbsenceChunk(chunk) {
   return ABSENCE.test(unweight(chunk));
 }
-function withoutAbsence(text) {
-  return partChunks(text).filter((c) => !isAbsenceChunk(c)).join(", ");
+function withoutAbsence(text4) {
+  return partChunks(text4).filter((c) => !isAbsenceChunk(c)).join(", ");
 }
-function isAbsencePart(text) {
-  return !withoutAbsence(text ?? "");
+function isAbsencePart(text4) {
+  return !withoutAbsence(text4 ?? "");
 }
 var LEGWEAR = [
   ["thighhighs", String.raw`thigh[- ]?highs|thigh[- ]?high (?:socks|stockings)|over[- ]?the[- ]?knee (?:socks|stockings)|overknee socks`],
@@ -44699,11 +44944,11 @@ var SCAN = {
 };
 var COLOR_RE = new RegExp(String.raw`\b(${COLOR_WORDS.join("|")})\b`, "gi");
 var LEADING_FILLER = /^(?:(?:her|his|their|the|a|pair of|pairs of|and|,)\s+)+/i;
-function garmentsIn(text, slot) {
+function garmentsIn(text4, slot) {
   const { re, table } = SCAN[slot];
   const out = [];
   re.lastIndex = 0;
-  for (let m = re.exec(text);m; m = re.exec(text)) {
+  for (let m = re.exec(text4);m; m = re.exec(text4)) {
     let phrase = m[0];
     let start = m.index;
     const filler = LEADING_FILLER.exec(phrase);
@@ -44785,8 +45030,8 @@ function garmentsConflict(registered, mention) {
 }
 function registeredGarments(partText, slot) {
   return partChunks(partText ?? "").filter((c) => !isAbsenceChunk(c)).flatMap((chunk) => {
-    const text = unweight(chunk);
-    return garmentsIn(text, slot).map((g) => ({ ...g, chunk: text }));
+    const text4 = unweight(chunk);
+    return garmentsIn(text4, slot).map((g) => ({ ...g, chunk: text4 }));
   });
 }
 function legwearCoversFeet(partText) {
@@ -44855,12 +45100,12 @@ function normalize(raw) {
   const obj = (v) => v && typeof v === "object" && !Array.isArray(v) ? v : {};
   return { ...emptySidecar(), records: obj(r.records), drafts: obj(r.drafts) };
 }
-async function readSidecar(storage, chatId) {
-  return normalize(await storage.readJson(sidecarPath(chatId), emptySidecar()));
+async function readSidecar(storage2, chatId) {
+  return normalize(await storage2.readJson(sidecarPath(chatId), emptySidecar()));
 }
-async function updateSidecar(storage, chatId, mutate, tree) {
-  return storage.updateJson(sidecarPath(chatId), emptySidecar(), (current) => {
-    const next = normalize(current);
+async function updateSidecar(storage2, chatId, mutate, tree) {
+  return storage2.updateJson(sidecarPath(chatId), emptySidecar(), (current2) => {
+    const next = normalize(current2);
     mutate(next);
     return tree ? pruneSidecar(next, tree) : next;
   });
@@ -44877,11 +45122,11 @@ function pruneSidecar(raw, tree) {
 }
 
 // src/backend/analysis/outfit-evidence.ts
-var rec2 = (v) => v && typeof v === "object" && !Array.isArray(v) ? v : {};
+var rec3 = (v) => v && typeof v === "object" && !Array.isArray(v) ? v : {};
 var arr = (v) => Array.isArray(v) ? v : [];
 var CLOTHING = /\b(?:wear(?:s|ing)?|wore|dressed|clothes|clothing|attire|outfit|uniform|skirt|shirt|blouse|dress|jacket|coat|blazer|sweater|cardigan|hoodie|vest|pants|trousers|shorts|jeans|socks?|stockings?|tights|pantyhose|thigh-?highs?|knee-?highs?|leggings|leg ?warmers|shoes?|boots?|loafers?|sneakers?|heels|sandals?|slippers?|uwabaki|footwear|legwear|gloves?|hat|cap|beret|ribbons?|neckerchief|necktie|tie|scarf|apron|kimono|yukata|bikini|swimsuit|leotard|bodysuit|armor|robe|gown|collar|choker|hairband|headband)\b/i;
-function clothingSentences(text, max = 1200) {
-  const plain = text.replace(/<[^>]*>/g, " ").replace(/\{\{[^}]*\}\}/g, " ").replace(/[ \t]+/g, " ");
+function clothingSentences(text4, max = 1200) {
+  const plain = text4.replace(/<[^>]*>/g, " ").replace(/\{\{[^}]*\}\}/g, " ").replace(/[ \t]+/g, " ");
   const out = [];
   let total = 0;
   for (const raw of plain.split(/(?<=[.!?])\s+|\n+/)) {
@@ -44921,11 +45166,11 @@ function cleanPart(part, value) {
 }
 function responseOutfits(parsed) {
   const out = [];
-  arr(rec2(parsed).characters).forEach((c, ci) => {
-    const character = rec2(c);
-    const id = typeof character.analysis_id === "string" ? character.analysis_id : `#${ci}`;
-    arr(character.outfits).forEach((o, oi) => out.push({ id, key: `${id}\x00-\x00${oi}`, outfit: rec2(o) }));
-    arr(character.observations).forEach((obs, bi) => arr(rec2(obs).outfits).forEach((o, oi) => out.push({ id, key: `${id}\x00${bi}\x00${oi}`, outfit: rec2(o) })));
+  arr(rec3(parsed).characters).forEach((c, ci) => {
+    const character2 = rec3(c);
+    const id = typeof character2.analysis_id === "string" ? character2.analysis_id : `#${ci}`;
+    arr(character2.outfits).forEach((o, oi) => out.push({ id, key: `${id}\x00-\x00${oi}`, outfit: rec3(o) }));
+    arr(character2.observations).forEach((obs, bi) => arr(rec3(obs).outfits).forEach((o, oi) => out.push({ id, key: `${id}\x00${bi}\x00${oi}`, outfit: rec3(o) })));
   });
   return out;
 }
@@ -44969,7 +45214,7 @@ function completeFromTextAnswer(imageOnly, withText, ids) {
 function addTextEvidence(payload, loreFor) {
   const ids = [];
   arr(payload.characters).forEach((c, ci) => {
-    const r = rec2(c);
+    const r = rec3(c);
     if (r.evidence_mode !== "image" && r.evidence_mode !== "metadata")
       return;
     if (!Array.isArray(r.output_sections) || !r.output_sections.includes("outfit"))
@@ -44990,12 +45235,12 @@ function withTextEvidence(messages, loreFor) {
       return m;
     let changed = false;
     const content = m.content.map((part) => {
-      const p = rec2(part);
+      const p = rec3(part);
       if (p.type !== "text" || typeof p.text !== "string" || !p.text.startsWith("{"))
         return part;
       let payload;
       try {
-        payload = rec2(JSON.parse(p.text));
+        payload = rec3(JSON.parse(p.text));
       } catch {
         return part;
       }
@@ -45016,9 +45261,9 @@ ${TEXT_CLOTHING_ADDENDUM}` } : m) };
 }
 function withOutfitEvidence(client, loreFor, onApplied) {
   return {
-    async complete(config, messages, options = {}) {
-      const kind = rec2(options.diagnostic).analysisKind;
-      const result = await client.complete(config, messages, options);
+    async complete(config2, messages, options = {}) {
+      const kind = rec3(options.diagnostic).analysisKind;
+      const result = await client.complete(config2, messages, options);
       if (kind !== "character-prompt" && kind !== "reference-image")
         return result;
       const strippedParts = stripAbsenceFromAnalysis(result.parsed);
@@ -45027,7 +45272,7 @@ function withOutfitEvidence(client, loreFor, onApplied) {
       const gaps = evidence && responseOutfits(result.parsed).some((o) => evidence.ids.has(o.id) && completable(o.outfit).length > 0);
       if (evidence && gaps) {
         try {
-          const withText = await client.complete(config, evidence.messages, options);
+          const withText = await client.complete(config2, evidence.messages, options);
           stripAbsenceFromAnalysis(withText.parsed);
           completedParts = completeFromTextAnswer(result.parsed, withText.parsed, evidence.ids);
         } catch {}
@@ -45064,14 +45309,14 @@ function imageUrlIndex(images) {
   };
 }
 function projectRoster(source, document2, options = {}) {
-  const Hs = amFn("Is");
+  const Hs2 = amFn("Is");
   const cp = document2.characterPrompt;
   const customs = new Map(document2.customCharacters.map((c) => [c.id, c]));
   const rows = [];
   const seen = new Set;
   for (const member of source.members) {
     for (const lore of member.lorebooks) {
-      const promptKey = Hs(member, lore);
+      const promptKey = Hs2(member, lore);
       if (!promptKey || seen.has(promptKey))
         continue;
       seen.add(promptKey);
@@ -45136,7 +45381,7 @@ function summarizeAssetMetadata(raw) {
 async function loadWorkspaceSnapshot(services, characterId, options = {}) {
   if (options.reload)
     services.sources.invalidate(characterId);
-  const [character, parts, images] = await Promise.all([
+  const [character2, parts, images] = await Promise.all([
     services.sources.getCharacter(characterId),
     loadAmConfigParts(services, characterId),
     services.sources.listCharacterImages(characterId).catch(() => [])
@@ -45165,7 +45410,7 @@ async function loadWorkspaceSnapshot(services, characterId, options = {}) {
   });
   return {
     characterId,
-    characterName: character.name,
+    characterName: character2.name,
     document: document2,
     roster,
     sources,
@@ -45233,7 +45478,7 @@ async function setRecognitionKeys(services, characterId, promptKey, keys) {
     await updateCustomCharacterEntry(services, characterId, custom.id, { title: custom.title, recognitionKeys: keys, appearanceDescription: custom.appearanceDescription });
     return;
   }
-  await mutateAmConfig(services, characterId, (config) => amFn("Hce")(config, { id: characterId }, promptKey, keys), { reason: "recognition-keys" });
+  await mutateAmConfig(services, characterId, (config2) => amFn("Hce")(config2, { id: characterId }, promptKey, keys), { reason: "recognition-keys" });
 }
 function stripFlags(c) {
   return { id: c.id, title: c.title, recognitionKeys: [...c.recognitionKeys], appearanceDescription: c.appearanceDescription, ...c.origin === "ai-auto" ? { origin: "ai-auto" } : {} };
@@ -45336,11 +45581,11 @@ function currentForms(document2, promptKey) {
 async function saveForms(services, characterId, promptKey, collection, baseRevision) {
   let saved = null;
   await services.storage.updateCharacterDocument(characterId, (doc) => {
-    const current = currentForms(doc, promptKey);
-    if (formCollectionRevision(current) !== baseRevision) {
-      fail2("conflict", "The appearance forms were changed elsewhere. Reload and apply your edit again.", { detailCode: "FORM_COLLECTION_CHANGED", details: { promptKey, revision: formCollectionRevision(current) } });
+    const current2 = currentForms(doc, promptKey);
+    if (formCollectionRevision(current2) !== baseRevision) {
+      fail2("conflict", "The appearance forms were changed elsewhere. Reload and apply your edit again.", { detailCode: "FORM_COLLECTION_CHANGED", details: { promptKey, revision: formCollectionRevision(current2) } });
     }
-    saved = normalizeFormCollection(collection, { fallbackGender: current.forms[0]?.gender });
+    saved = normalizeFormCollection(collection, { fallbackGender: current2.forms[0]?.gender });
     const cp = { ...doc.characterPrompt, characterForms: { ...doc.characterPrompt.characterForms, [promptKey]: saved } };
     for (const map of LEGACY_PROMPT_MAPS) {
       if (cp[map] && Object.hasOwn(cp[map], promptKey)) {
@@ -45407,10 +45652,10 @@ function namedAssets(images) {
   return out.sort((a, b) => a.stem.localeCompare(b.stem));
 }
 async function loadRoster(services, characterId) {
-  const [character, parts] = await Promise.all([services.sources.getCharacter(characterId), loadAmConfigParts(services, characterId)]);
+  const [character2, parts] = await Promise.all([services.sources.getCharacter(characterId), loadAmConfigParts(services, characterId)]);
   const rawSource = await services.sources.buildSource(characterId, parts.document);
   const source = amFn("r5")(rawSource, parts.document.customCharacters, "all") ?? rawSource;
-  return { name: character.name, roster: projectRoster(source, parts.document) };
+  return { name: character2.name, roster: projectRoster(source, parts.document) };
 }
 var validAutoPickState = (raw) => raw && raw.version === 1 && Array.isArray(raw.groups) ? raw : emptyAutoPickState();
 async function readAutoPickState(services, characterId) {
@@ -45569,8 +45814,8 @@ var EMOTION_TIER = new Map;
 (VOCAB.emotion?.tiers ?? []).forEach((tier, i) => tier.forEach((w) => EMOTION_TIER.has(norm(w)) || EMOTION_TIER.set(norm(w), i)));
 var FALLBACK_TIER = VOCAB.emotion?.fallbackTier ?? 5;
 function representativeScore(stem, fields, nudeGroup) {
-  const text = norm([fields.expression, fields.pose, fields.state].filter(Boolean).join(" ") || stem.replace(fields.character ?? "", " ").replace(fields.outfit ?? "", " "));
-  const words = text.split(" ").filter(Boolean);
+  const text4 = norm([fields.expression, fields.pose, fields.state].filter(Boolean).join(" ") || stem.replace(fields.character ?? "", " ").replace(fields.outfit ?? "", " "));
+  const words = text4.split(" ").filter(Boolean);
   const known = (p) => TAGS.has(p) || EMOTION_TIER.has(p) || MARKERS.has(p);
   const phrases = [];
   for (let i = 0;i < words.length; i += 1) {
@@ -45668,10 +45913,10 @@ async function runPlan(ctx, delays = RETRY_DELAYS_MS) {
   if (!result.scheme.regex || result.scheme.coverage < 0.3) {
     return { status: "no-evidence", message: `Could not read the asset naming scheme (${Math.round(result.scheme.coverage * 100)}% of names matched).` };
   }
-  const state = await updateAutoPickState(ctx.services, ctx.characterId, async (current) => ({
+  const state = await updateAutoPickState(ctx.services, ctx.characterId, async (current2) => ({
     version: 1,
     scheme: result.scheme,
-    groups: await withLiveOutfits(ctx.services, ctx.characterId, groupAssets(assets, result, roster, current)),
+    groups: await withLiveOutfits(ctx.services, ctx.characterId, groupAssets(assets, result, roster, current2)),
     unmatched: sampleNames(result.unmatched, 30),
     updatedAt: ""
   }));
@@ -45796,7 +46041,7 @@ async function runTag(ctx, sheets, delays = RETRY_DELAYS_MS) {
         updates.set(t.groupId, parseTile(a, t.candidate));
     }
     tagged += updates.size;
-    state = await updateAutoPickState(ctx.services, ctx.characterId, (current) => ({ ...current, groups: current.groups.map((g) => updates.has(g.id) ? { ...g, tags: updates.get(g.id) } : g) }));
+    state = await updateAutoPickState(ctx.services, ctx.characterId, (current2) => ({ ...current2, groups: current2.groups.map((g) => updates.has(g.id) ? { ...g, tags: updates.get(g.id) } : g) }));
   }
   const message = `Tagged ${tagged} outfit group(s) from ${sheets.length} contact sheet(s)${failed ? `; ${failed} sheet(s) failed` : ""}.`;
   ctx.progress({ label: message, done: sheets.length, total: sheets.length, fraction: 1 });
@@ -45863,9 +46108,9 @@ async function applyAutoPick(services, params) {
     }
     return { ...doc, characterPrompt: { ...doc.characterPrompt, characterForms: forms } };
   }, { expectedUpdatedAt: base.updatedAt, reason: "outfit-autopick" });
-  const next = await updateAutoPickState(services, characterId, async (current) => ({
-    ...current,
-    groups: await withLiveOutfits(services, characterId, current.groups.map((g) => applied.has(g.id) ? { ...g, appliedOutfitId: applied.get(g.id) } : g))
+  const next = await updateAutoPickState(services, characterId, async (current2) => ({
+    ...current2,
+    groups: await withLiveOutfits(services, characterId, current2.groups.map((g) => applied.has(g.id) ? { ...g, appliedOutfitId: applied.get(g.id) } : g))
   }));
   services.log.append("info", "outfit-autopick", `Added ${added} outfit(s) with reference images; ${skipped} already present or skipped.`);
   return { added, skipped, state: next };
@@ -46118,7 +46363,7 @@ async function runReclassification(ctx, params) {
     config: session.store,
     analyzer: analyzer(ctx, "prompt-reclassification"),
     blocked: () => false,
-    drafts: { flush() {}, projectPending: (config) => config },
+    drafts: { flush() {}, projectPending: (config2) => config2 },
     adapter,
     context: () => ({ sourceId: ctx.characterId, targets: keys.map((promptKey) => ({ promptKey })), generation: 0, available: keys.length > 0 })
   }));
@@ -46190,8 +46435,8 @@ function sharedArtistsChannel(userId) {
   const key = (userId ?? "").trim().toLowerCase();
   return `${SHARED_ARTISTS_CHANNEL}.${key && CHANNEL_SEGMENT.test(key) ? key : OWNER_CHANNEL}`;
 }
-function sharedArtistsValue(config) {
-  const novelai = listNovelAIArtists(config.characterPrompt.artistPrompts).filter((artist) => artist.id !== NO_ARTIST_ID).map((artist) => ({
+function sharedArtistsValue(config2) {
+  const novelai = listNovelAIArtists(config2.characterPrompt.artistPrompts).filter((artist) => artist.id !== NO_ARTIST_ID).map((artist) => ({
     id: artist.id,
     title: artist.displayTitle || artist.title,
     prompt: artist.prompt,
@@ -46200,8 +46445,8 @@ function sharedArtistsValue(config) {
     builtIn: !artist.userDefined
   }));
   const ids = new Set(novelai.map((artist) => artist.id));
-  const defaultArtistId = ids.has(config.characterPrompt.defaultArtistId) ? config.characterPrompt.defaultArtistId : NO_ARTIST_ID;
-  const anima = config.animaArtists.entries.map((entry) => ({ id: entry.id, title: entry.title, text: entry.text }));
+  const defaultArtistId = ids.has(config2.characterPrompt.defaultArtistId) ? config2.characterPrompt.defaultArtistId : NO_ARTIST_ID;
+  const anima = config2.animaArtists.entries.map((entry) => ({ id: entry.id, title: entry.title, text: entry.text }));
   return { version: SHARED_ARTISTS_VERSION, defaultArtistId, novelai, anima };
 }
 function shareArtists(host, userId, loadConfig) {
@@ -46232,21 +46477,21 @@ function sharedProfilesChannel(userId) {
 function wantedEndpoint(readerExtensionId, userId) {
   return `${readerExtensionId}.inlay.wanted.${sharedArtistsChannel(userId).slice("artists.".length)}`;
 }
-var text3 = (v, max) => typeof v === "string" ? v.replace(/\s+/g, " ").trim().slice(0, max) : "";
+var text4 = (v, max) => typeof v === "string" ? v.replace(/\s+/g, " ").trim().slice(0, max) : "";
 function parseProfileRequest(raw) {
   const o = raw && typeof raw === "object" ? raw : null;
   if (!o || o.version !== 1)
     return null;
-  const characterId = text3(o.characterId, 80);
+  const characterId = text4(o.characterId, 80);
   if (!/^[A-Za-z0-9][A-Za-z0-9_-]*$/u.test(characterId))
     return null;
   const people = (Array.isArray(o.people) ? o.people : []).map((p) => {
     const x = p && typeof p === "object" ? p : null;
-    const name = text3(x?.name, 80);
+    const name = text4(x?.name, 80);
     if (!name)
       return null;
-    const aliases = (Array.isArray(x?.aliases) ? x.aliases : []).map((a) => text3(a, 80)).filter(Boolean).slice(0, 6);
-    const description = text3(x?.description, 1500);
+    const aliases = (Array.isArray(x?.aliases) ? x.aliases : []).map((a) => text4(a, 80)).filter(Boolean).slice(0, 6);
+    const description = text4(x?.description, 1500);
     return { name, ...aliases.length ? { aliases } : {}, ...description ? { description } : {} };
   }).filter((p) => !!p).slice(0, MAX_PEOPLE);
   return people.length ? { version: 1, characterId: characterId.toLowerCase(), people } : null;
@@ -46259,8 +46504,8 @@ function staleRequestMade(custom, roster, people) {
       return [];
     const wrote = person.description.trim();
     return custom.filter((c) => {
-      const has = (c.appearanceDescription ?? "").trim();
-      return norm2(c.title) === norm2(person.name) && !!has && wrote.startsWith(has);
+      const has2 = (c.appearanceDescription ?? "").trim();
+      return norm2(c.title) === norm2(person.name) && !!has2 && wrote.startsWith(has2);
     });
   });
 }
@@ -46322,9 +46567,9 @@ function shareProfiles(services, analysis) {
     let snap = await loadWorkspaceSnapshot(services, characterId);
     if (!running) {
       const stale = staleRequestMade((await services.storage.loadCharacterDocument(characterId)).customCharacters, snap.roster, req.people);
-      for (const made of stale) {
-        await removeCustomCharacterEntry(services, characterId, made.id);
-        services.log.append("info", "profiles", `${made.title}: using their lorebook entry instead of a profile made without it`, { characterId });
+      for (const made2 of stale) {
+        await removeCustomCharacterEntry(services, characterId, made2.id);
+        services.log.append("info", "profiles", `${made2.title}: using their lorebook entry instead of a profile made without it`, { characterId });
       }
       if (stale.length)
         snap = await loadWorkspaceSnapshot(services, characterId);
@@ -46684,29 +46929,29 @@ function messageUiState(doc, input) {
 function buildAnalyzerContextInputs2(input) {
   return buildAnalyzerContextInputs(input);
 }
-function resolveSourceGenerationSettings2(config, sourceId, overrides) {
-  return overrides === undefined ? resolveSourceGenerationSettings(config, sourceId) : resolveSourceGenerationSettings(config, sourceId, overrides);
+function resolveSourceGenerationSettings2(config2, sourceId, overrides) {
+  return overrides === undefined ? resolveSourceGenerationSettings(config2, sourceId) : resolveSourceGenerationSettings(config2, sourceId, overrides);
 }
-function resolveSourceFixedRating(config, sourceId) {
-  return resolveFixedRating(resolveSourceGenerationSettings2(config, sourceId));
+function resolveSourceFixedRating(config2, sourceId) {
+  return resolveFixedRating(resolveSourceGenerationSettings2(config2, sourceId));
 }
-function isFreeOutfitGenerationEnabled(config, sourceId) {
-  return NE(config, sourceId);
+function isFreeOutfitGenerationEnabled(config2, sourceId) {
+  return NE(config2, sourceId);
 }
-function resolveNovelAIRunConfig2(config, options = {}) {
-  return resolveNovelAIRunConfig(config, options);
+function resolveNovelAIRunConfig2(config2, options = {}) {
+  return resolveNovelAIRunConfig(config2, options);
 }
 function toPlannerImageToken(token) {
   return Txt(token);
 }
-function withCustomCharacterMembers(source, customCharacters, mode = "active") {
-  return r5(source, customCharacters, mode);
+function withCustomCharacterMembers(source, customCharacters, mode2 = "active") {
+  return r5(source, customCharacters, mode2);
 }
 function resolvePresetScope(provider, comfyuiOutfitReferenceEnabled) {
   return qAe(provider, comfyuiOutfitReferenceEnabled);
 }
-function resolveOutfitCreationMode(config) {
-  return gyt(config);
+function resolveOutfitCreationMode(config2) {
+  return gyt(config2);
 }
 async function resolveIdentityEvidence(input) {
   return await Axt({ yieldBudgetMs: 8, ...input });
@@ -46762,38 +47007,56 @@ function previousGlobalModifierRefs(visualContinuity) {
 }
 // src/engine/v5/atelier.ts
 var call = (fn, ...args) => fn(...args);
+function diffDefaultChanges(base, next) {
+  return call(FP, base, next);
+}
+function applyDefaultChanges(base, changes) {
+  return call(tm, base, changes);
+}
 function pendingDefaultChangePaths(base, changes, prefix = "") {
   return call(Nv, base, changes, prefix);
+}
+function rebaseDefaultChanges(base, next, previous) {
+  return call(Rv, base, next, previous);
+}
+function dropDefaultChangePath(changes, path) {
+  return call(KP, changes, path);
 }
 function createBuiltInLibrary() {
   return call(createDefaultAnalysisDocument);
 }
-function resolveStoredLibrary(config) {
-  return call(resolveStoredAnalysisDocument, config);
+function resolveStoredLibrary(config2) {
+  return call(resolveStoredAnalysisDocument, config2);
 }
-function resolveLibrary(config, presetId) {
-  return call(resolveAnalysisDocument, config, presetId);
+function resolveLibrary(config2, presetId) {
+  return call(resolveAnalysisDocument, config2, presetId);
 }
-function readActivePresetRules(config, presetId) {
-  return presetId === undefined ? call(readAtelierDirectingRules, config) : call(vS_91, config, presetId);
+function readActivePresetRules(config2, presetId) {
+  return presetId === undefined ? call(readAtelierDirectingRules, config2) : call(vS_91, config2, presetId);
 }
 function overlayPresetRules(library, rules) {
   return call(mergeDirectingRules, library, rules);
 }
-function commitLibrary(config, library, presetId, restoreId) {
-  return call(hS, config, library, presetId, restoreId);
+function commitLibrary(config2, library, presetId, restoreId) {
+  return call(hS, config2, library, presetId, restoreId);
 }
-function validateLibraryEdit(current, next) {
-  call(jAe, current, next);
+function validateLibraryEdit(current2, next) {
+  call(jAe, current2, next);
 }
 function assertLibraryRules(library, catalog, selected) {
   call(assertDirectingRules, library, catalog, selected);
+}
+function normalizeLibraryOutputModes(library, mode2) {
+  return call(JV, library, mode2);
 }
 function pendingInheritedDefaults(library) {
   return call(EAe, library);
 }
 function copySceneItem(item, fromId, toId) {
   return call(OAe, item, fromId, toId);
+}
+function reidSceneItem(item, fromId, toId) {
+  return call(HV, item, fromId, toId);
 }
 function restoreBuiltInSceneItem(item, id) {
   return call(pAe, item, id);
@@ -46820,13 +47083,16 @@ function writeGuidelineField(item, field, value) {
 function normalizeCustomSizes(sizes) {
   return call(ql, sizes);
 }
-function legacyBundleItemKey(analysis, kind, itemId, title) {
-  const items = (analysis[kind]?.items ?? []).filter((i) => i.id === itemId);
-  const single = { ...analysis, scene: { selected: "", items: [] }, imageRatio: { selected: "", items: [] }, [kind]: { selected: itemId, items } };
+function legacyBundleItemKey(analysis, kind, itemId2, title) {
+  const items = (analysis[kind]?.items ?? []).filter((i) => i.id === itemId2);
+  const single = { ...analysis, scene: { selected: "", items: [] }, imageRatio: { selected: "", items: [] }, [kind]: { selected: itemId2, items } };
   return call(ZV, call(createDefaultAnalysisDocument), single, title)[kind];
 }
-function resolveFreeGenerationLibrary(config) {
-  return call(Dv, config);
+var FREE_GENERATION_KINDS2 = nm;
+var FREE_GENERATION_DEFAULT_INSTRUCTIONS = Kf;
+var FREE_GENERATION_DEFAULT_DESIGN = $P;
+function resolveFreeGenerationLibrary(config2) {
+  return call(Dv, config2);
 }
 function validateFreeGeneration(value) {
   call(BP, value);
@@ -46834,8 +47100,17 @@ function validateFreeGeneration(value) {
 function storedFreeGenerationLibrary(library) {
   return call(YX, library);
 }
+function normalizeFreeGenerationBundle(value) {
+  return call(HP, value);
+}
 function mergeFreeGenerationBundle(library, bundle, documentName, newId) {
   return newId ? call(p2e, library, bundle, documentName, newId) : call(p2e, library, bundle, documentName);
+}
+function selectedFreeGenerationInstructions(config2) {
+  return call(d2e, config2);
+}
+function selectedFreeGenerationDesign(config2) {
+  return call(u2e, config2);
 }
 function normalizeImportedPreset(json) {
   return call(kbe, json);
@@ -46845,6 +47120,15 @@ function presetJsonForCopy(json) {
 }
 function exportPresetDocument(json, library, title, selection, freeGeneration) {
   return call($st, json, library, title, selection, freeGeneration);
+}
+function defaultExportSelection(library, freeGeneration) {
+  return call(S8, library, freeGeneration);
+}
+function expandExportSelection(library, selection) {
+  return call(A8, library, selection);
+}
+function bundleGuidelines(library, selection, freeGeneration) {
+  return selection === undefined ? call(QV, library) : call(QV, library, selection, freeGeneration);
 }
 function mergeGuidelineBundle(library, bundle, documentName, newId) {
   return newId ? call(PAe, library, bundle, documentName, newId) : call(PAe, library, bundle, documentName);
@@ -46859,33 +47143,99 @@ function stripAnalysisVersions(analysis) {
   return call(stripAnalysisDocumentVersions, analysis);
 }
 var BUILTIN_ATELIER_DOCUMENTS = BUILTIN_ATELIER_PRESETS;
+function readAtelierCatalog(config2) {
+  return call(Gb, config2);
+}
+function sameAtelierCatalog(a, b) {
+  return call(Kst, a, b);
+}
+function atelierCatalogConflict(expected, actual) {
+  return call(Ibe, expected, actual);
+}
 function assertAtelierCatalogCommit(base, next) {
   call(Bst, undefined, base, next);
 }
 function compilePresetOrThrow(json) {
   return call(compileAtelierPresetJsonOrThrow, json);
 }
-function executionOrLegacy(config, directions) {
-  return call(wAe, config, directions);
+function normalizeExecution(value) {
+  return call(M0, value);
 }
-function selectOutputMode(config, mode) {
-  return call(gAe, config, mode);
+function executionNeedsSeed(config2) {
+  return call(WV, config2);
 }
-function directionMenu(config) {
-  return call(hAe, config);
+function executionOrLegacy(config2, directions) {
+  return call(wAe, config2, directions);
+}
+function selectOutputMode(config2, mode2) {
+  return call(gAe, config2, mode2);
+}
+function selectDirection(config2, id) {
+  return call(qV, config2, id);
+}
+function directionMenu(config2) {
+  return call(hAe, config2);
 }
 function buildSelectionSummary(decision, actorLabels = []) {
   return call(fye, decision, actorLabels);
 }
 
 // src/engine/v5/catalog.ts
+var V5_COMPILER_VERSION = NOVELAI_V5_COMPILER_VERSION;
+var V5_RAW_CONFIG = NOVELAI_V5_RAW_CONFIG;
 var V5_NORMALIZED_RAW_CONFIG = NOVELAI_V5_NORMALIZED_RAW_CONFIG;
+var NovelAIV5RawValidationError2 = NovelAIV5RawValidationError;
 function isV5RawValidationError(error) {
   return error instanceof NovelAIV5RawValidationError;
 }
+function validateV5RawConfig(raw, ignoreUnknownFields = false) {
+  return normalizeAndValidateNovelAIV5RawConfig(raw, ignoreUnknownFields);
+}
+function normalizeV5RawConfig(raw) {
+  return normalizeNovelAIV5RawConfig(raw);
+}
+function assertV5RawConfig(raw) {
+  const result = validateV5RawConfig(raw);
+  if (!result.valid)
+    throw new NovelAIV5RawValidationError2(result.diagnostics);
+}
+function compileV5Catalog(raw) {
+  return compileNovelAIV5Catalog(raw);
+}
+function getDefaultV5Catalog() {
+  return getDefaultNovelAIV5Catalog();
+}
+function getDefaultV5CatalogHashes() {
+  return getDefaultV5Catalog().hashes;
+}
+function getV5CatalogFingerprint(catalog = getDefaultV5Catalog()) {
+  return computeCatalogFingerprint(catalog);
+}
+function canonicalizeV5(value) {
+  return canonicalizeV5Value(value);
+}
+function canonicalV5Json(value) {
+  return canonicalJsonStringify(value);
+}
+function fnv1a64V5(value) {
+  return fnv1a64Hash(value);
+}
+var BUILTIN_ATELIER_PRESETS2 = BUILTIN_ATELIER_PRESETS;
 var DEFAULT_ATELIER_PRESET_DOCUMENT2 = DEFAULT_ATELIER_PRESET_DOCUMENT;
+function parseAtelierPreset(json) {
+  return parseAtelierPresetJson(json);
+}
 function compileAtelierPreset(json) {
   return compileAtelierPresetJson(json);
+}
+function compileAtelierPresetOrThrow(json) {
+  return compileAtelierPresetJsonOrThrow(json);
+}
+function selectActiveAtelierPresetJson(presetCatalog) {
+  return selectActiveAtelierPreset(presetCatalog ?? {});
+}
+function compileActiveAtelierPresetCatalog(presetCatalog) {
+  return compileActiveAtelierPreset(selectActiveAtelierPresetJson(presetCatalog));
 }
 
 // src/backend/services/atelier-messages.ts
@@ -46962,35 +47312,35 @@ var PATTERNS = [
   [/^content\.analysis\.(.+): 분석 설정 형식 또는 참조가 올바르지 않습니다\.$/su, (m) => `content.analysis.${m[1]}: the analysis settings format or a reference is invalid.`],
   [/^(.+) 활성 전환: (.*)$/su, (m) => `${m[1]} activation: ${translateAtelierText(m[2])}`]
 ];
-function kindLabel(ko) {
-  return ko === "인물 자유생성" ? "character free-generation" : ko === "의상생성" ? "outfit free-generation" : ko;
+function kindLabel(ko3) {
+  return ko3 === "인물 자유생성" ? "character free-generation" : ko3 === "의상생성" ? "outfit free-generation" : ko3;
 }
-function translateAtelierText(ko) {
-  const exact = EXACT[ko];
+function translateAtelierText(ko3) {
+  const exact = EXACT[ko3];
   if (exact)
     return exact;
   for (const [re, fn] of PATTERNS) {
-    const m = re.exec(ko);
+    const m = re.exec(ko3);
     if (m)
       return fn(m);
   }
-  const lines = ko.split(`
+  const lines = ko3.split(`
 `);
   if (lines.length > 1)
     return lines.map(translateAtelierText).join(`
 `);
-  const colon = /^([^:\s][^:]*): (.+)$/su.exec(ko);
+  const colon = /^([^:\s][^:]*): (.+)$/su.exec(ko3);
   if (colon) {
     const tail = translateAtelierText(colon[2]);
     if (tail !== colon[2])
       return `${colon[1]}: ${tail}`;
   }
-  return ko;
+  return ko3;
 }
 function atelierMessage(error) {
-  const ko = error instanceof Error ? error.message : String(error);
-  const message = translateAtelierText(ko);
-  return message === ko ? { message } : { message, messageKo: ko };
+  const ko3 = error instanceof Error ? error.message : String(error);
+  const message = translateAtelierText(ko3);
+  return message === ko3 ? { message } : { message, messageKo: ko3 };
 }
 
 // src/backend/services/util.ts
@@ -47140,7 +47490,7 @@ function jsonClone2(value) {
 }
 
 // src/backend/services/atelier.ts
-var rec3 = (v) => v && typeof v === "object" && !Array.isArray(v) ? v : {};
+var rec4 = (v) => v && typeof v === "object" && !Array.isArray(v) ? v : {};
 var same2 = (a, b) => JSON.stringify(a) === JSON.stringify(b);
 var PATH = STORAGE_PATHS.atelier;
 var ATELIER_NAMES = Object.freeze({
@@ -47190,15 +47540,15 @@ function compileCached(json) {
 }
 function diagnosticsOf(list) {
   return list.map((d) => {
-    const r = rec3(d);
-    const ko = String(r.message ?? "");
-    const message = translateAtelierText(ko);
+    const r = rec4(d);
+    const ko3 = String(r.message ?? "");
+    const message = translateAtelierText(ko3);
     return {
       code: String(r.code ?? "invalid-value"),
       severity: r.severity === "warning" || r.severity === "info" ? r.severity : "error",
       sourcePath: String(r.sourcePath ?? ""),
       message,
-      ...message !== ko ? { messageKo: ko } : {},
+      ...message !== ko3 ? { messageKo: ko3 } : {},
       ...typeof r.relatedSourcePath === "string" ? { relatedSourcePath: r.relatedSourcePath } : {}
     };
   });
@@ -47219,19 +47569,19 @@ function attempt(fn, extra) {
     validationFailure(error, extra);
   }
 }
-function fieldConflict(kind, id, field, expected, actual, ko) {
-  const { message, messageKo } = atelierMessage(new Error(ko));
+function fieldConflict(kind, id, field, expected, actual, ko3) {
+  const { message, messageKo } = atelierMessage(new Error(ko3));
   fail2("conflict", message, { ...messageKo ? { messageKo } : {}, detailCode: "atelier-field-conflict", retryable: false, details: { kind, id, field, expected, actual } });
 }
-function notFound(ko) {
-  const { message, messageKo } = atelierMessage(new Error(ko));
+function notFound(ko3) {
+  const { message, messageKo } = atelierMessage(new Error(ko3));
   fail2("not-found", message, { ...messageKo ? { messageKo } : {}, detailCode: "atelier-validation" });
 }
-function amOf(store, config) {
+function amOf(store, config2) {
   return {
-    novelai: { v5UserDirections: jsonClone2(config.novelai.v5UserDirections) },
+    novelai: { v5UserDirections: jsonClone2(config2.novelai.v5UserDirections) },
     runtime: {
-      customImageSizes: jsonClone2(config.runtime.customImageSizes ?? []),
+      customImageSizes: jsonClone2(config2.runtime.customImageSizes ?? []),
       ...store.instructionChanges !== undefined ? { instructionChanges: jsonClone2(store.instructionChanges) } : {},
       ...store.freeGenerationLibrary !== undefined ? { freeGenerationLibrary: jsonClone2(store.freeGenerationLibrary) } : {},
       ...store.freeGenerationInstructions !== undefined ? { freeGenerationInstructions: jsonClone2(store.freeGenerationInstructions) } : {},
@@ -47240,11 +47590,11 @@ function amOf(store, config) {
     presetCatalog: { atelier: jsonClone2(store.catalog) }
   };
 }
-var runtimeOf = (am) => rec3(am.runtime);
-var catalogOf = (am) => rec3(am.presetCatalog).atelier;
-function storeFrom(am, previous) {
-  const rt = runtimeOf(am);
-  const next = { ...previous, catalog: jsonClone2(catalogOf(am)) };
+var runtimeOf = (am3) => rec4(am3.runtime);
+var catalogOf = (am3) => rec4(am3.presetCatalog).atelier;
+function storeFrom(am3, previous) {
+  const rt = runtimeOf(am3);
+  const next = { ...previous, catalog: jsonClone2(catalogOf(am3)) };
   delete next.instructionChanges;
   delete next.freeGenerationLibrary;
   if (rt.instructionChanges !== undefined)
@@ -47256,15 +47606,15 @@ function storeFrom(am, previous) {
     next.execution = execution;
   return next;
 }
-function executionOf(store, config) {
+function executionOf(store, config2) {
   if (store.execution)
     return store.execution;
-  const legacy = executionOrLegacy({ runtime: {} }, config.novelai.v5UserDirections);
+  const legacy = executionOrLegacy({ runtime: {} }, config2.novelai.v5UserDirections);
   return normalizeAtelierExecution(legacy) ?? { mode: "default", controls: {} };
 }
 var isInstructionKind = (kind) => kind === "scene" || kind === "imageRatio";
 var isFreeKind = (kind) => FREE_GENERATION_KINDS.includes(kind);
-var norm3 = (text) => typeof text === "string" ? text.replace(/\r\n?/gu, `
+var norm3 = (text5) => typeof text5 === "string" ? text5.replace(/\r\n?/gu, `
 `).trim() : "";
 function changedLegacyPresets(directions) {
   const out = { scene: new Set, imageRatio: new Set };
@@ -47286,8 +47636,8 @@ function changedLegacyPresets(directions) {
   }
   return out;
 }
-function importLegacyDirectionsInto(am, config, select, newId) {
-  const directions = config.novelai.v5UserDirections;
+function importLegacyDirectionsInto(am3, config2, select, newId) {
+  const directions = config2.novelai.v5UserDirections;
   const changed = changedLegacyPresets(directions);
   const named = jsonClone2(directions);
   for (const kind of ["scene", "imageRatio"])
@@ -47295,28 +47645,28 @@ function importLegacyDirectionsInto(am, config, select, newId) {
       if (LEGACY_PRESET_NAMES[p.id])
         p.name = LEGACY_PRESET_NAMES[p.id];
   const title = ATELIER_NAMES.legacyTitle;
-  const library = resolveLibrary(am);
+  const library = resolveLibrary(am3);
   const created = { scene: [], imageRatio: [] };
   let next = jsonClone2(library);
   const keyToId = new Map;
   if (changed.scene.size || changed.imageRatio.size) {
-    const analysis = legacyDirectionsAnalysis(named, config.runtime.customImageSizes ?? []);
+    const analysis = legacyDirectionsAnalysis(named, config2.runtime.customImageSizes ?? []);
     for (const kind of ["scene", "imageRatio"]) {
-      const list = rec3(analysis[kind]);
-      const items = (Array.isArray(list.items) ? list.items : []).filter((i) => changed[kind].has(String(rec3(i).id)));
+      const list = rec4(analysis[kind]);
+      const items = (Array.isArray(list.items) ? list.items : []).filter((i) => changed[kind].has(String(rec4(i).id)));
       list.items = items;
-      if (!items.some((i) => rec3(i).id === list.selected))
-        list.selected = String(rec3(items[0]).id ?? "");
+      if (!items.some((i) => rec4(i).id === list.selected))
+        list.selected = String(rec4(items[0]).id ?? "");
     }
     const keyed = normalizeImportedPreset(JSON.stringify({ format: PRESET_FORMAT, title, content: { analysis } }));
-    const bundle = rec3(rec3(JSON.parse(keyed.json).content).analysis);
+    const bundle = rec4(rec4(JSON.parse(keyed.json).content).analysis);
     const ids = [];
     next = mergeGuidelineBundle(next, bundle, title, () => {
       const id = newId();
       ids.push(id);
       return id;
     });
-    const keys = [...Object.keys(rec3(rec3(bundle.scene).items)), ...Object.keys(rec3(rec3(bundle.imageRatio).items))];
+    const keys = [...Object.keys(rec4(rec4(bundle.scene).items)), ...Object.keys(rec4(rec4(bundle.imageRatio).items))];
     keys.forEach((key, i) => ids[i] && keyToId.set(key, ids[i]));
     for (const kind of ["scene", "imageRatio"])
       created[kind] = Object.keys(next[kind].items).filter((id) => !(id in library[kind].items));
@@ -47341,54 +47691,54 @@ function importLegacyDirectionsInto(am, config, select, newId) {
   if (!created.scene.length && !created.imageRatio.length && same2(next.scene.selected, library.scene.selected) && same2(next.imageRatio.selected, library.imageRatio.selected))
     return null;
   validateLibraryEdit(library, next);
-  return { am: commitLibrary(am, next, catalogOf(am).activeId), created };
+  return { am: commitLibrary(am3, next, catalogOf(am3).activeId), created };
 }
 var isCorruptJson = (error) => error instanceof RpcFailure && error.error.detailCode === "STORAGE_CORRUPT_JSON";
 function createAtelierService(deps) {
-  const { storage } = deps;
+  const { storage: storage2 } = deps;
   const now = deps.now ?? (() => new Date);
   const newId = deps.newId ?? (() => crypto.randomUUID());
   const log = (level, message, details) => deps.log?.append(level, "atelier", message, details);
   async function read() {
-    const raw = await storage.readJson(PATH, null).catch((error) => {
+    const raw = await storage2.readJson(PATH, null).catch((error) => {
       if (isCorruptJson(error))
         return null;
       throw error;
     });
     if (raw === null || raw === undefined)
-      return serialize(storage, () => readLocked());
+      return serialize(storage2, () => readLocked());
     return normalizeLoaded(raw);
   }
   async function resetCorrupt() {
     const stamp = now().toISOString().replace(/:/gu, "-");
-    const bytes = await storage.readBinary(PATH);
+    const bytes = await storage2.readBinary(PATH);
     if (bytes)
-      await storage.writeBinary(STORAGE_PATHS.legacyAtelier(stamp), bytes);
+      await storage2.writeBinary(STORAGE_PATHS.legacyAtelier(stamp), bytes);
     const at = now().toISOString();
     const store = { ...createDefaultAtelierStore(at), migrations: { legacyDirections: { at, scene: [], imageRatio: [] } } };
-    await storage.writeJson(PATH, store);
+    await storage2.writeJson(PATH, store);
     log("warn", `config/atelier.json could not be read (not valid JSON); the built-in store was restored and the original kept in ${STORAGE_PATHS.legacyAtelier(stamp)}.`);
     return { store, issues: [], tooNew: false };
   }
   function normalizeLoaded(raw) {
     const { document: document2, issues } = normalizeAtelierStore(raw, now().toISOString());
-    const version = Number(rec3(raw).version);
+    const version = Number(rec4(raw).version);
     return { store: document2, issues, tooNew: Number.isFinite(version) && version > ATELIER_VERSION };
   }
   async function readLocked() {
     let raw;
     try {
-      raw = await storage.readJson(PATH, null);
+      raw = await storage2.readJson(PATH, null);
     } catch (error) {
       if (isCorruptJson(error))
         return resetCorrupt();
       throw error;
     }
     if (raw === null || raw === undefined) {
-      const config = await storage.loadConfig();
+      const config2 = await storage2.loadConfig();
       let store = createDefaultAtelierStore(now().toISOString());
       try {
-        const migrated = importLegacyDirectionsInto(amOf(store, config), config, true, newId);
+        const migrated = importLegacyDirectionsInto(amOf(store, config2), config2, true, newId);
         if (migrated) {
           store = { ...storeFrom(migrated.am, store), migrations: { legacyDirections: { at: now().toISOString(), ...migrated.created } } };
           log("info", `Imported the previous directing guidelines into the Atelier (${migrated.created.scene.length} directing, ${migrated.created.imageRatio.length} ratio).`);
@@ -47396,14 +47746,14 @@ function createAtelierService(deps) {
       } catch (error) {
         log("warn", "Could not import the previous directing guidelines into the Atelier.", atelierMessage(error).message);
       }
-      await storage.writeJson(PATH, store);
+      await storage2.writeJson(PATH, store);
       return { store, issues: [], tooNew: false };
     }
     const loaded = normalizeLoaded(raw);
     if (!loaded.tooNew && loaded.issues.some((i) => i.code === "catalog-invalid" || i.code === "wrong-schema")) {
       const stamp = now().toISOString().replace(/:/gu, "-");
-      await storage.writeJson(STORAGE_PATHS.legacyAtelier(stamp), raw);
-      await storage.writeJson(PATH, loaded.store);
+      await storage2.writeJson(STORAGE_PATHS.legacyAtelier(stamp), raw);
+      await storage2.writeJson(PATH, loaded.store);
       log("warn", `config/atelier.json had an invalid preset list; the built-in list was restored and the original kept in ${STORAGE_PATHS.legacyAtelier(stamp)}.`, loaded.issues);
     }
     return loaded;
@@ -47412,12 +47762,12 @@ function createAtelierService(deps) {
     deps.events?.emit("atelier.changed", event);
   }
   async function write(reason, fn) {
-    const config = await storage.loadConfig();
-    const { store, result } = await serialize(storage, async () => {
+    const config2 = await storage2.loadConfig();
+    const { store, result } = await serialize(storage2, async () => {
       const loaded = await readLocked();
       if (loaded.tooNew)
         fail2("storage-error", "config/atelier.json was written by a newer version of Inlay Illustrator and cannot be changed by this version.", { detailCode: "STORAGE_FILE_TOO_NEW" });
-      const out = await fn({ store: loaded.store, config, issues: loaded.issues });
+      const out = await fn({ store: loaded.store, config: config2, issues: loaded.issues });
       if (!out.store || same2(out.store, loaded.store))
         return { store: loaded.store, result: out.result, changed: false };
       const next = { ...out.store, schema: ATELIER_SCHEMA, version: ATELIER_VERSION, storeRevision: loaded.store.storeRevision + 1, updatedAt: now().toISOString() };
@@ -47425,14 +47775,14 @@ function createAtelierService(deps) {
       if (next.catalog.documents.length > ATELIER_MAX_DOCUMENTS || bytes > ATELIER_MAX_TOTAL_BYTES) {
         fail2("bad-request", `Too many presets: the Atelier keeps at most ${ATELIER_MAX_DOCUMENTS} documents and ${ATELIER_MAX_TOTAL_BYTES / 1024 / 1024} MiB of preset JSON.`, { detailCode: "atelier-limit", retryable: false });
       }
-      await storage.writeJson(PATH, next);
+      await storage2.writeJson(PATH, next);
       return { store: next, result: out.result, changed: true };
     }).then((r) => {
       if (r.changed)
         emit({ revision: r.store.catalog.revision, storeRevision: r.store.storeRevision, reason });
       return r;
     });
-    return { state: stateOf(store, config, []), result };
+    return { state: stateOf(store, config2, []), result };
   }
   function requireReadable(issues, part) {
     const code = part === "library" ? "library-invalid" : "free-generation-invalid";
@@ -47446,8 +47796,8 @@ function createAtelierService(deps) {
     const { message, messageKo } = atelierMessage(new Error("프리셋의 저장 기준이 달라졌습니다. 초안을 보관한 뒤 최신 값을 불러오세요."));
     fail2("conflict", message, { ...messageKo ? { messageKo } : {}, detailCode: "atelier-conflict", retryable: false, details });
   }
-  function stateOf(store, config, issues) {
-    const am = amOf(store, config);
+  function stateOf(store, config2, issues) {
+    const am3 = amOf(store, config2);
     const readFailures = issues.filter((i) => i.code !== "catalog-invalid" && i.code !== "wrong-schema").map((i) => ({ code: i.code, message: i.message }));
     const documents = store.catalog.documents.map((doc) => {
       const compiledDoc = compileCached(doc.json);
@@ -47463,7 +47813,7 @@ function createAtelierService(deps) {
     let library;
     let pendingDefaults = [];
     try {
-      library = resolveLibrary(am);
+      library = resolveLibrary(am3);
       pendingDefaults = [...pendingDefaultChangePaths(createBuiltInLibrary(), store.instructionChanges), ...pendingInheritedDefaults(library)];
     } catch (error) {
       library = createBuiltInLibrary();
@@ -47472,7 +47822,7 @@ function createAtelierService(deps) {
     }
     let freeGeneration;
     try {
-      freeGeneration = resolveFreeGenerationLibrary(am);
+      freeGeneration = resolveFreeGenerationLibrary(am3);
     } catch (error) {
       freeGeneration = resolveFreeGenerationLibrary({ runtime: {} });
       if (!readFailures.some((f) => f.code === "free-generation-invalid"))
@@ -47480,7 +47830,7 @@ function createAtelierService(deps) {
     }
     const owned = (() => {
       try {
-        return readActivePresetRules(am)?.rules ?? {};
+        return readActivePresetRules(am3)?.rules ?? {};
       } catch {
         return {};
       }
@@ -47491,20 +47841,20 @@ function createAtelierService(deps) {
     for (const doc of store.catalog.documents) {
       let rules = {};
       try {
-        rules = readActivePresetRules(am, doc.id)?.rules ?? {};
+        rules = readActivePresetRules(am3, doc.id)?.rules ?? {};
       } catch {}
       try {
-        presetLibraries[doc.id] = { library: resolveLibrary(am, doc.id), ownedRuleIds: ruleIds(rules) };
+        presetLibraries[doc.id] = { library: resolveLibrary(am3, doc.id), ownedRuleIds: ruleIds(rules) };
       } catch (error) {
         presetLibraries[doc.id] = { ownedRuleIds: ruleIds(rules), error: atelierMessage(error).message };
       }
     }
-    const execution = executionOf(store, config);
+    const execution = executionOf(store, config2);
     const selected = library.scene.items[library.scene.selected];
-    const mode = sceneOutputMode(selected) === "comic" ? "comic" : execution.mode === "comic" ? "default" : execution.mode;
+    const mode2 = sceneOutputMode(selected) === "comic" ? "comic" : execution.mode === "comic" ? "default" : execution.mode;
     let directionMenu2;
     try {
-      directionMenu2 = directionMenu({ ...am, runtime: { ...runtimeOf(am), analysisExecution: { ...execution } } });
+      directionMenu2 = directionMenu({ ...am3, runtime: { ...runtimeOf(am3), analysisExecution: { ...execution } } });
     } catch {
       directionMenu2 = { selected: library.scene.selected, options: [] };
     }
@@ -47516,15 +47866,15 @@ function createAtelierService(deps) {
       ownedRuleIds,
       presetLibraries,
       freeGeneration,
-      execution: { mode, controls: execution.controls },
+      execution: { mode: mode2, controls: execution.controls },
       pendingDefaults,
       directionMenu: directionMenu2,
       ...readFailures.length ? { readFailures } : {},
       ...store.migrations ? { migrations: store.migrations } : {}
     };
   }
-  function commitCatalog(am, next) {
-    const base = catalogOf(am);
+  function commitCatalog(am3, next) {
+    const base = catalogOf(am3);
     attempt(() => assertAtelierCatalogCommit(base, next));
     const documents = next.documents.map((doc) => {
       if (base.documents.some((d) => d.id === doc.id && d.json === doc.json))
@@ -47534,7 +47884,7 @@ function createAtelierService(deps) {
         return same2(JSON.parse(json), JSON.parse(doc.json)) ? doc : { ...doc, json };
       }
       const parsed = JSON.parse(doc.json);
-      const analysis = rec3(parsed.content).analysis;
+      const analysis = rec4(parsed.content).analysis;
       if (analysis === undefined)
         return doc;
       const stripped = stripAnalysisVersions(analysis);
@@ -47544,22 +47894,22 @@ function createAtelierService(deps) {
       return { ...doc, json: JSON.stringify(parsed) };
     });
     const catalog = { ...next, documents, revision: base.revision + 1 };
-    const withCatalog = { ...am, presetCatalog: { ...rec3(am.presetCatalog), atelier: catalog } };
-    const before = { library: resolveStoredLibrary(am), free: resolveFreeGenerationLibrary(am) };
+    const withCatalog = { ...am3, presetCatalog: { ...rec4(am3.presetCatalog), atelier: catalog } };
+    const before = { library: resolveStoredLibrary(am3), free: resolveFreeGenerationLibrary(am3) };
     let library = jsonClone2(overlayPresetRules(before.library, readActivePresetRules(withCatalog)?.rules));
-    let free = resolveFreeGenerationLibrary(am);
+    let free = resolveFreeGenerationLibrary(am3);
     for (const doc of documents) {
       if (base.documents.some((d) => d.id === doc.id))
         continue;
-      const bundle = rec3(rec3(JSON.parse(doc.json)).content).analysis;
+      const bundle = rec4(rec4(JSON.parse(doc.json)).content).analysis;
       if (!bundle)
         continue;
       library = attempt(() => mergeGuidelineBundle(library, bundle, doc.name, newId));
-      const fg = rec3(bundle).freeGeneration;
+      const fg = rec4(bundle).freeGeneration;
       if (fg)
         free = attempt(() => mergeFreeGenerationBundle(free, fg, doc.name, newId));
     }
-    const committed = attempt(() => commitLibrary({ ...am, runtime: { ...runtimeOf(am), freeGenerationLibrary: storedFreeGenerationLibrary(free) }, presetCatalog: { ...rec3(am.presetCatalog), atelier: catalog } }, library));
+    const committed = attempt(() => commitLibrary({ ...am3, runtime: { ...runtimeOf(am3), freeGenerationLibrary: storedFreeGenerationLibrary(free) }, presetCatalog: { ...rec4(am3.presetCatalog), atelier: catalog } }, library));
     if (catalog.activeId !== base.activeId) {
       const active = catalog.documents.find((d) => d.id === catalog.activeId);
       attempt(() => {
@@ -47576,15 +47926,15 @@ function createAtelierService(deps) {
     };
     return { am: committed, merged };
   }
-  const ownerOf = (am, presetId) => presetId ?? catalogOf(am).activeId;
-  function commitLibraryEdit(am, mutate, options = {}) {
+  const ownerOf = (am3, presetId) => presetId ?? catalogOf(am3).activeId;
+  function commitLibraryEdit(am3, mutate, options = {}) {
     return attempt(() => {
-      const owner = ownerOf(am, options.presetId);
-      const current = resolveLibrary(am, owner);
-      const draft = jsonClone2(current);
+      const owner = ownerOf(am3, options.presetId);
+      const current2 = resolveLibrary(am3, owner);
+      const draft = jsonClone2(current2);
       const next = mutate(draft) ?? draft;
-      validateLibraryEdit(current, next);
-      const committed = commitLibrary(am, next, owner, options.restoreId);
+      validateLibraryEdit(current2, next);
+      const committed = commitLibrary(am3, next, owner, options.restoreId);
       if (options.checkPreset) {
         const active = catalogOf(committed).documents.find((d) => d.id === catalogOf(committed).activeId);
         if (!active)
@@ -47594,50 +47944,50 @@ function createAtelierService(deps) {
       return committed;
     });
   }
-  function commitFree(am, mutate) {
+  function commitFree(am3, mutate) {
     return attempt(() => {
-      const library = resolveFreeGenerationLibrary(am);
+      const library = resolveFreeGenerationLibrary(am3);
       mutate(library);
       validateFreeGeneration(library);
-      return { ...am, runtime: { ...runtimeOf(am), freeGenerationLibrary: storedFreeGenerationLibrary(library) } };
+      return { ...am3, runtime: { ...runtimeOf(am3), freeGenerationLibrary: storedFreeGenerationLibrary(library) } };
     });
   }
-  const catalogWrite = (baseRevision, ids, fn) => write("documents", ({ store, config, issues }) => {
+  const catalogWrite = (baseRevision, ids, fn) => write("documents", ({ store, config: config2, issues }) => {
     requireRevision(store, baseRevision, ids);
     requireReadable(issues, "library");
     requireReadable(issues, "free-generation");
-    const am = amOf(store, config);
-    const { catalog, id } = fn(am, jsonClone2(store.catalog), config);
-    const { am: next, merged } = commitCatalog(am, catalog);
+    const am3 = amOf(store, config2);
+    const { catalog, id } = fn(am3, jsonClone2(store.catalog), config2);
+    const { am: next, merged } = commitCatalog(am3, catalog);
     return { store: storeFrom(next, store), result: { id: id ?? "", merged } };
   });
   const docOf = (catalog, id) => catalog.documents.find((d) => d.id === id) ?? fail2("not-found", `Unknown preset: ${id}`, { detailCode: "atelier-validation" });
   const fileSafe = (name) => name.replace(/[<>:"/\\|?*]/gu, "_");
-  const libraryWrite = (fn, reason = "library") => write(reason, ({ store, config, issues }) => {
+  const libraryWrite = (fn, reason = "library") => write(reason, ({ store, config: config2, issues }) => {
     requireReadable(issues, "library");
-    const next = fn(amOf(store, config), config);
+    const next = fn(amOf(store, config2), config2);
     return { store: storeFrom(next, store), result: undefined };
   });
-  const freeWrite = (fn) => write("free-generation", ({ store, config, issues }) => {
+  const freeWrite = (fn) => write("free-generation", ({ store, config: config2, issues }) => {
     requireReadable(issues, "free-generation");
-    return { store: storeFrom(fn(amOf(store, config)), store), result: undefined };
+    return { store: storeFrom(fn(amOf(store, config2)), store), result: undefined };
   });
-  const sceneCopy = (am, library, fromId, toId, presetId) => {
+  const sceneCopy = (am3, library, fromId, toId, presetId) => {
     const item = jsonClone2(library.scene.items[fromId]);
-    const owned = new Set((readActivePresetRules(am, ownerOf(am, presetId))?.rules[fromId] ?? []).map((r) => String(r.id)));
-    const system = rec3(item.system);
+    const owned = new Set((readActivePresetRules(am3, ownerOf(am3, presetId))?.rules[fromId] ?? []).map((r) => String(r.id)));
+    const system = rec4(item.system);
     if (Array.isArray(system.rules))
-      system.rules = system.rules.filter((r) => !owned.has(String(rec3(r).id)));
+      system.rules = system.rules.filter((r) => !owned.has(String(rec4(r).id)));
     return copySceneItem(item, fromId, toId);
   };
   const service = {
     async getState() {
-      const config = await storage.loadConfig();
+      const config2 = await storage2.loadConfig();
       const loaded = await read();
-      return stateOf(loaded.store, config, loaded.issues);
+      return stateOf(loaded.store, config2, loaded.issues);
     },
-    async runtimeOverlay(config) {
-      const cfg = config ?? await storage.loadConfig();
+    async runtimeOverlay(config2) {
+      const cfg = config2 ?? await storage2.loadConfig();
       const { store } = await read();
       return {
         catalog: jsonClone2(store.catalog),
@@ -47729,12 +48079,12 @@ function createAtelierService(deps) {
       return { state };
     },
     async exportDocument(p) {
-      const config = await storage.loadConfig();
+      const config2 = await storage2.loadConfig();
       const { store } = await read();
       const doc = docOf(store.catalog, p.id);
-      const am = amOf(store, config);
-      const library = attempt(() => resolveStoredLibrary(am));
-      const free = attempt(() => resolveFreeGenerationLibrary(am));
+      const am3 = amOf(store, config2);
+      const library = attempt(() => resolveStoredLibrary(am3));
+      const free = attempt(() => resolveFreeGenerationLibrary(am3));
       const exported = attempt(() => exportPresetDocument(p.json ?? doc.json, library, doc.name, p.selection, free));
       return { fileName: `${fileSafe(doc.name)}.json`, json: JSON.stringify(exported.document, null, 2) };
     },
@@ -47745,17 +48095,17 @@ function createAtelierService(deps) {
     },
     async selectGuideline(p) {
       if (isFreeKind(p.kind)) {
-        const { state } = await freeWrite((am) => commitFree(am, (lib) => {
+        const { state: state2 } = await freeWrite((am3) => commitFree(am3, (lib) => {
           if (!lib[p.kind].items[p.id])
             throw new Error("지침을 찾을 수 없습니다.");
           lib[p.kind].selected = p.id;
         }));
-        return { state };
+        return { state: state2 };
       }
       if (!isInstructionKind(p.kind))
         fail2("bad-request", `Unknown guideline kind: ${String(p.kind)}`);
       const kind = p.kind;
-      const { state } = await libraryWrite((am) => commitLibraryEdit(am, (lib) => {
+      const { state } = await libraryWrite((am3) => commitLibraryEdit(am3, (lib) => {
         if (!lib[kind].items[p.id])
           throw new Error("지침을 찾을 수 없습니다.");
         lib[kind].selected = p.id;
@@ -47766,26 +48116,26 @@ function createAtelierService(deps) {
       const id = newId();
       if (isFreeKind(p.kind)) {
         const kind = p.kind;
-        const { state } = await freeWrite((am) => commitFree(am, (lib) => {
+        const { state: state2 } = await freeWrite((am3) => commitFree(am3, (lib) => {
           const source = p.copyOf ? lib[kind].items[p.copyOf] : undefined;
           if (p.copyOf && !source)
             throw new Error("복제할 지침을 찾을 수 없습니다.");
           lib[kind].items[id] = source ? { ...p.copyOf === "default" ? {} : jsonClone2(source), name: ATELIER_NAMES.copyOf(source.name).slice(0, 80) } : { name: kind === "character" ? ATELIER_NAMES.newCharacter : ATELIER_NAMES.newOutfit };
         }));
-        return { state, id };
+        return { state: state2, id };
       }
       if (p.kind === "scene") {
-        const { state } = await libraryWrite((am) => commitLibraryEdit(am, (lib) => {
+        const { state: state2 } = await libraryWrite((am3) => commitLibraryEdit(am3, (lib) => {
           const source = p.copyOf ? lib.scene.items[p.copyOf] : undefined;
           if (p.copyOf && !source)
             throw new Error("복제할 지침을 찾을 수 없습니다.");
-          lib.scene.items[id] = source ? { ...sceneCopy(am, lib, p.copyOf, id, p.presetId), name: ATELIER_NAMES.copyOf(String(source.name)).slice(0, 80) } : { name: ATELIER_NAMES.newScene, instruction: "", outputMode: "illustration", system: emptySceneSystem() };
+          lib.scene.items[id] = source ? { ...sceneCopy(am3, lib, p.copyOf, id, p.presetId), name: ATELIER_NAMES.copyOf(String(source.name)).slice(0, 80) } : { name: ATELIER_NAMES.newScene, instruction: "", outputMode: "illustration", system: emptySceneSystem() };
         }, { presetId: p.presetId }));
-        return { state, id };
+        return { state: state2, id };
       }
       if (p.kind !== "imageRatio")
         fail2("bad-request", `Unknown guideline kind: ${String(p.kind)}`);
-      const { state } = await libraryWrite((am) => commitLibraryEdit(am, (lib) => {
+      const { state } = await libraryWrite((am3) => commitLibraryEdit(am3, (lib) => {
         const source = p.copyOf ? lib.imageRatio.items[p.copyOf] : undefined;
         if (p.copyOf && !source)
           throw new Error("비율 지침을 찾을 수 없습니다.");
@@ -47795,23 +48145,23 @@ function createAtelierService(deps) {
     },
     async removeGuideline(p) {
       if (isFreeKind(p.kind)) {
-        const kind = p.kind;
-        const { state } = await freeWrite((am) => commitFree(am, (lib) => {
+        const kind2 = p.kind;
+        const { state: state2 } = await freeWrite((am3) => commitFree(am3, (lib) => {
           if (p.id === "default")
             throw new Error("기본 지침은 유지해야 합니다.");
-          delete lib[kind].items[p.id];
-          if (lib[kind].selected === p.id)
-            lib[kind].selected = "default";
+          delete lib[kind2].items[p.id];
+          if (lib[kind2].selected === p.id)
+            lib[kind2].selected = "default";
         }));
-        return { state };
+        return { state: state2 };
       }
       if (!isInstructionKind(p.kind))
         fail2("bad-request", `Unknown guideline kind: ${String(p.kind)}`);
       const kind = p.kind;
-      const { state } = await libraryWrite((am) => commitLibraryEdit(am, (lib) => {
+      const { state } = await libraryWrite((am3) => commitLibraryEdit(am3, (lib) => {
         if (p.id === "default" || kind === "scene" && (isDefaultSceneId(p.id) || PROVIDED_SCENE_IDS.includes(p.id)))
           throw new Error("기본 지침은 유지해야 합니다.");
-        if (kind === "scene" && Object.entries(lib.scene.items).some(([id, item]) => id !== p.id && rec3(item.system).rules?.some((r) => rec3(r.condition).direction === p.id)))
+        if (kind === "scene" && Object.entries(lib.scene.items).some(([id, item]) => id !== p.id && rec4(item.system).rules?.some((r) => rec4(r.condition).direction === p.id)))
           throw new Error("이 연출을 참조하는 규칙을 먼저 삭제하거나 재연결해주세요.");
         const fallback = kind === "scene" && lib.scene.items[p.id] && sceneOutputMode(lib.scene.items[p.id]) === "comic" ? "default-comic" : "default";
         delete lib[kind].items[p.id];
@@ -47823,31 +48173,31 @@ function createAtelierService(deps) {
     async saveGuidelines(p) {
       const edits = Array.isArray(p.edits) ? p.edits : [];
       if (isFreeKind(p.kind)) {
-        const kind = p.kind;
-        const { state } = await freeWrite((am) => {
-          const library = resolveFreeGenerationLibrary(am);
+        const kind2 = p.kind;
+        const { state: state2 } = await freeWrite((am3) => {
+          const library = resolveFreeGenerationLibrary(am3);
           for (const e of edits) {
             if (!["name", "instruction", "designInstruction"].includes(e.field) || e.id === "default")
               fail2("bad-request", `Field ${e.field} of ${e.id} cannot be edited.`, { detailCode: "atelier-validation" });
-            const item = library[kind].items[e.id];
+            const item = library[kind2].items[e.id];
             if (!item)
               notFound("지침을 찾을 수 없습니다.");
             if (item[e.field] !== e.before && item[e.field] !== e.value)
-              fieldConflict(kind, e.id, e.field, e.before, item[e.field], "다른 화면에서 자유생성 지침이 변경되었습니다. 초안은 유지됩니다. 최신 내용과 비교해주세요.");
+              fieldConflict(kind2, e.id, e.field, e.before, item[e.field], "다른 화면에서 자유생성 지침이 변경되었습니다. 초안은 유지됩니다. 최신 내용과 비교해주세요.");
             if (e.value === undefined || e.value === null)
               delete item[e.field];
             else
               item[e.field] = e.value;
           }
           attempt(() => validateFreeGeneration(library));
-          return { ...am, runtime: { ...runtimeOf(am), freeGenerationLibrary: storedFreeGenerationLibrary(library) } };
+          return { ...am3, runtime: { ...runtimeOf(am3), freeGenerationLibrary: storedFreeGenerationLibrary(library) } };
         });
-        return { state };
+        return { state: state2 };
       }
       if (!isInstructionKind(p.kind))
         fail2("bad-request", `Unknown guideline kind: ${String(p.kind)}`);
       const kind = p.kind;
-      const { state } = await libraryWrite((am) => commitLibraryEdit(am, (lib) => {
+      const { state } = await libraryWrite((am3) => commitLibraryEdit(am3, (lib) => {
         for (const e of edits) {
           if (!["name", "instruction", "customText", "outputMode", "system"].includes(e.field))
             fail2("bad-request", `Unknown guideline field: ${e.field}`, { detailCode: "atelier-validation" });
@@ -47857,16 +48207,16 @@ function createAtelierService(deps) {
           const item = lib[kind].items[e.id];
           if (!item)
             notFound("지침을 찾을 수 없습니다.");
-          const current = readGuidelineField(item, e.field);
-          if (!same2(current, e.before) && !same2(current, e.value))
-            fieldConflict(kind, e.id, e.field, e.before, current, "다른 화면에서 지침이 변경되었습니다. 초안은 유지됩니다. 최신 내용과 비교해주세요.");
+          const current2 = readGuidelineField(item, e.field);
+          if (!same2(current2, e.before) && !same2(current2, e.value))
+            fieldConflict(kind, e.id, e.field, e.before, current2, "다른 화면에서 지침이 변경되었습니다. 초안은 유지됩니다. 최신 내용과 비교해주세요.");
           writeGuidelineField(item, e.field, e.value);
         }
       }, { presetId: p.presetId }));
       return { state };
     },
     async setOutputMode(p) {
-      const { state } = await libraryWrite((am) => commitLibraryEdit(am, (lib) => {
+      const { state } = await libraryWrite((am3) => commitLibraryEdit(am3, (lib) => {
         if (isDefaultSceneId(p.id))
           throw new Error("기본 지침의 표현 방식은 고정값입니다.");
         const item = lib.scene.items[p.id];
@@ -47878,23 +48228,23 @@ function createAtelierService(deps) {
     },
     async setSystems(p) {
       const incomplete = [];
-      const { state } = await libraryWrite((am) => commitLibraryEdit(am, (lib) => {
-        for (const [id, system] of Object.entries(rec3(p.systems))) {
+      const { state } = await libraryWrite((am3) => commitLibraryEdit(am3, (lib) => {
+        for (const [id, system] of Object.entries(rec4(p.systems))) {
           const item = lib.scene.items[id];
           if (!item)
             throw new Error("지침을 찾을 수 없습니다.");
-          const s = jsonClone2(rec3(system));
-          const rules = (Array.isArray(s.rules) ? s.rules : []).filter((r) => !(r?.effect?.kind === "paths" && Array.isArray(r.effect.targets) && r.effect.targets.length === 0));
-          if (rules.length !== (Array.isArray(s.rules) ? s.rules.length : 0))
+          const s3 = jsonClone2(rec4(system));
+          const rules = (Array.isArray(s3.rules) ? s3.rules : []).filter((r) => !(r?.effect?.kind === "paths" && Array.isArray(r.effect.targets) && r.effect.targets.length === 0));
+          if (rules.length !== (Array.isArray(s3.rules) ? s3.rules.length : 0))
             incomplete.push(id);
-          item.system = { ...s, rules };
+          item.system = { ...s3, rules };
         }
       }, { presetId: p.presetId }));
       return { state, incomplete };
     },
     async setOption(p) {
-      const { state } = await libraryWrite((am) => commitLibraryEdit(am, (lib) => {
-        const system = rec3(lib.scene.items[p.id]?.system);
+      const { state } = await libraryWrite((am3) => commitLibraryEdit(am3, (lib) => {
+        const system = rec4(lib.scene.items[p.id]?.system);
         if (!Array.isArray(system.options) || !system.options.some((o) => o.id === p.optionId))
           throw new Error("연출 옵션을 찾을 수 없습니다.");
         system.values = { ...system.values, [p.optionId]: p.value === true };
@@ -47902,7 +48252,7 @@ function createAtelierService(deps) {
       return { state };
     },
     async setSizes(p) {
-      const { state } = await libraryWrite((am, config) => commitLibraryEdit(am, (lib) => {
+      const { state } = await libraryWrite((am3, config2) => commitLibraryEdit(am3, (lib) => {
         if (p.id === "default")
           throw new Error("기본 지침은 고정값입니다.");
         const item = lib.imageRatio.items[p.id];
@@ -47910,25 +48260,25 @@ function createAtelierService(deps) {
           throw new Error("지침을 찾을 수 없습니다.");
         const allowed = Array.isArray(p.allowedSizeIds) ? p.allowedSizeIds : [];
         item.allowedSizeIds = allowed;
-        item.customSizes = normalizeCustomSizes([...p.customSizes ?? [], ...(config.runtime.customImageSizes ?? []).filter((s) => allowed.includes(s.id))]);
+        item.customSizes = normalizeCustomSizes([...p.customSizes ?? [], ...(config2.runtime.customImageSizes ?? []).filter((s3) => allowed.includes(s3.id))]);
       }, { presetId: p.presetId }));
       return { state };
     },
     async restoreGuideline(p) {
-      const { state } = await libraryWrite((am) => {
+      const { state } = await libraryWrite((am3) => {
         if (!isDefaultSceneId(p.id) && !providedSceneSystem(p.id))
           fail2("bad-request", "Only built-in directing guidelines can be restored.", { detailCode: "atelier-validation" });
-        const owner = ownerOf(am, p.presetId);
-        const current = resolveLibrary(am, owner).scene.items[p.id];
-        if (!same2(current, p.expected))
-          fieldConflict("scene", p.id, "*", p.expected, current, "다른 화면에서 연출이 변경되었습니다. 최신 내용을 확인해주세요.");
-        return commitLibraryEdit(am, (lib) => {
-          const owned = readActivePresetRules(am, owner)?.rules;
+        const owner = ownerOf(am3, p.presetId);
+        const current2 = resolveLibrary(am3, owner).scene.items[p.id];
+        if (!same2(current2, p.expected))
+          fieldConflict("scene", p.id, "*", p.expected, current2, "다른 화면에서 연출이 변경되었습니다. 최신 내용을 확인해주세요.");
+        return commitLibraryEdit(am3, (lib) => {
+          const owned = readActivePresetRules(am3, owner)?.rules;
           const ownedIds = new Set((owned?.[p.id] ?? []).map((r) => String(r.id)));
-          const restored = jsonClone2(rec3(p.expected));
-          const system = rec3(restored.system);
+          const restored = jsonClone2(rec4(p.expected));
+          const system = rec4(restored.system);
           if (Array.isArray(system.rules))
-            system.rules = system.rules.filter((r) => !ownedIds.has(String(rec3(r).id)));
+            system.rules = system.rules.filter((r) => !ownedIds.has(String(rec4(r).id)));
           lib.scene.items[p.id] = restoreBuiltInSceneItem(restored, p.id);
           lib.scene.items[p.id] = overlayPresetRules(lib, owned && { [p.id]: owned[p.id] ?? [] }).scene.items[p.id];
         }, { restoreId: p.id, presetId: p.presetId });
@@ -47936,10 +48286,10 @@ function createAtelierService(deps) {
       return { state };
     },
     async importLegacyDirections(p) {
-      const { state, result } = await write("migration", ({ store, config, issues }) => {
+      const { state, result } = await write("migration", ({ store, config: config2, issues }) => {
         requireRevision(store, p.baseRevision);
         requireReadable(issues, "library");
-        const migrated = attempt(() => importLegacyDirectionsInto(amOf(store, config), config, false, newId));
+        const migrated = attempt(() => importLegacyDirectionsInto(amOf(store, config2), config2, false, newId));
         if (!migrated)
           return { store: null, result: { scene: [], imageRatio: [] } };
         return { store: storeFrom(migrated.am, store), result: migrated.created };
@@ -47947,10 +48297,10 @@ function createAtelierService(deps) {
       return { state, created: result };
     },
     async setExecution(p) {
-      const patch = rec3(p.patch);
+      const patch = rec4(p.patch);
       if ("resolution" in patch || "aiCoordinates" in patch) {
-        await storage.updateConfig((config) => {
-          const next = { ...config.runtime.analysisExecution ?? {} };
+        await storage2.updateConfig((config2) => {
+          const next = { ...config2.runtime.analysisExecution ?? {} };
           if ("resolution" in patch)
             next.resolution = patch.resolution;
           if (typeof patch.aiCoordinates === "boolean")
@@ -47958,14 +48308,14 @@ function createAtelierService(deps) {
           const normalized = normalizeAnalysisExecution(next);
           if (!normalized || "resolution" in patch && !("resolution" in normalized))
             fail2("bad-request", "Invalid resolution or AI coordinates.", { detailCode: "atelier-validation" });
-          return { ...config, runtime: { ...config.runtime, analysisExecution: normalized } };
+          return { ...config2, runtime: { ...config2.runtime, analysisExecution: normalized } };
         });
       }
       if (!("controls" in patch))
         return { state: await service.getState() };
-      const { state } = await write("execution", ({ store, config }) => {
-        const current = executionOf(store, config);
-        const merged = normalizeAtelierExecution({ mode: current.mode, controls: { ...current.controls, ...rec3(patch.controls) } });
+      const { state } = await write("execution", ({ store, config: config2 }) => {
+        const current2 = executionOf(store, config2);
+        const merged = normalizeAtelierExecution({ mode: current2.mode, controls: { ...current2.controls, ...rec4(patch.controls) } });
         if (!merged)
           fail2("bad-request", "Invalid execution controls.", { detailCode: "atelier-validation" });
         delete merged.controls["comic.speech-bubble"];
@@ -47974,13 +48324,13 @@ function createAtelierService(deps) {
       return { state };
     },
     async setExecutionMode(p) {
-      const { state } = await libraryWrite((am) => attempt(() => selectOutputMode({ ...am, runtime: { ...runtimeOf(am), analysisExecution: { ...rec3(runtimeOf(am).analysisExecution ?? { mode: "default", controls: {} }) } } }, p.mode)), "execution");
+      const { state } = await libraryWrite((am3) => attempt(() => selectOutputMode({ ...am3, runtime: { ...runtimeOf(am3), analysisExecution: { ...rec4(runtimeOf(am3).analysisExecution ?? { mode: "default", controls: {} }) } } }, p.mode)), "execution");
       return { state };
     },
     async repair(p) {
       const { state } = await write("reset", async ({ store }) => {
         const stamp = now().toISOString().replace(/:/gu, "-");
-        await storage.writeJson(STORAGE_PATHS.legacyAtelier(stamp), store);
+        await storage2.writeJson(STORAGE_PATHS.legacyAtelier(stamp), store);
         const next = { ...store };
         if (p.part === "catalog")
           next.catalog = createDefaultAtelierStore().catalog;
@@ -47999,12 +48349,12 @@ function createAtelierService(deps) {
   return service;
 }
 var services = new WeakMap;
-function atelierServiceOf(s) {
-  if (s.atelier)
-    return s.atelier;
-  let service = services.get(s.storage);
+function atelierServiceOf(s3) {
+  if (s3.atelier)
+    return s3.atelier;
+  let service = services.get(s3.storage);
   if (!service)
-    services.set(s.storage, service = createAtelierService({ storage: s.storage, events: s.events, log: s.log }));
+    services.set(s3.storage, service = createAtelierService({ storage: s3.storage, events: s3.events, log: s3.log }));
   return service;
 }
 
@@ -48061,9 +48411,9 @@ function extractText(result) {
     const value = root[key];
     if (typeof value === "string")
       return value;
-    const text = textParts(value) || (value && typeof value === "object" && !Array.isArray(value) ? textParts(asRecord3(value).content) : "");
-    if (text)
-      return text;
+    const text5 = textParts(value) || (value && typeof value === "object" && !Array.isArray(value) ? textParts(asRecord3(value).content) : "");
+    if (text5)
+      return text5;
   }
   const choice = asRecord3(asArray2(root.choices)[0]);
   return textParts(asRecord3(choice.message).content) || (typeof choice.text === "string" ? choice.text : "");
@@ -48143,13 +48493,13 @@ function rejectedImageTypes(error, messages) {
   const unusual = [...sent].filter((type) => !SAFE_IMAGE_TYPES.has(type));
   return new Set(unusual.length ? unusual : sent);
 }
-function dropImageTypes(messages, types) {
-  if (!types.size)
+function dropImageTypes(messages, types3) {
+  if (!types3.size)
     return messages;
   return messages.map((m) => {
-    if (!Array.isArray(m.content) || !m.content.some((p) => p.type === "image" && types.has(p.mime_type.toLowerCase())))
+    if (!Array.isArray(m.content) || !m.content.some((p) => p.type === "image" && types3.has(p.mime_type.toLowerCase())))
       return m;
-    const kept = m.content.filter((p) => p.type !== "image" || !types.has(p.mime_type.toLowerCase()));
+    const kept = m.content.filter((p) => p.type !== "image" || !types3.has(p.mime_type.toLowerCase()));
     return { ...m, content: kept.every((p) => p.type === "text") && kept.length === 1 ? kept[0].text : kept };
   });
 }
@@ -48316,12 +48666,12 @@ function applyPrefixPreparation(partition, staticBlocksToSystem) {
   return {
     ...rest,
     cacheSegments: rest.cacheSegments.map((segment) => {
-      const s = asRecord3(segment);
-      if (!Array.isArray(s.messages))
+      const s3 = asRecord3(segment);
+      if (!Array.isArray(s3.messages))
         return segment;
-      if (s.kind === "app-static")
-        return { ...s, messages: [instruction, ...s.messages] };
-      return staticBlocksToSystem ? { ...s, messages: s.messages.map((m) => ({ ...asRecord3(m), role: "system" })) } : segment;
+      if (s3.kind === "app-static")
+        return { ...s3, messages: [instruction, ...s3.messages] };
+      return staticBlocksToSystem ? { ...s3, messages: s3.messages.map((m) => ({ ...asRecord3(m), role: "system" })) } : segment;
     }),
     liveMessages: [...asArray2(preparation.turns), ...asArray2(rest.liveMessages)]
   };
@@ -48347,10 +48697,10 @@ function prefixPreparedMessages(partition, model, provider) {
   if (!asRecord3(partition).prefixPreparation || !prefixPreparationModel(model))
     return null;
   const staticToSystem = preparation.staticBlocksInSystem === true && !/anthropic|claude/i.test(provider);
-  const prepared = partitionMessages(applyPrefixPreparation(partition, staticToSystem));
-  if (!prepared)
+  const prepared2 = partitionMessages(applyPrefixPreparation(partition, staticToSystem));
+  if (!prepared2)
     return null;
-  return staticToSystem ? mergeLeadingSystemMessages(prepared.messages, prepared.cacheBreakpoints) : prepared;
+  return staticToSystem ? mergeLeadingSystemMessages(prepared2.messages, prepared2.cacheBreakpoints) : prepared2;
 }
 var MAX_CACHE_BREAKPOINTS = 4;
 var EPHEMERAL = Object.freeze({ type: "ephemeral" });
@@ -48414,9 +48764,9 @@ function createLlmService(deps) {
     return connectionCache.set(key, { id: str3(dto.id), name: str3(dto.name), provider: str3(dto.provider), model: str3(dto.model), metadata: asRecord3(dto.metadata) });
   }
   async function effectiveSettings(overrides) {
-    const config = await deps.loadConfig();
-    const settings = normalizeAnalyzerSettings({ ...config.analysis, ...overrides ?? {}, reasoning: { ...config.analysis.reasoning, ...overrides?.reasoning ?? {} } });
-    return { settings, retryDefault: clampRetries(config.runtime.generationAutoRetryCount, DEFAULT_RETRY_COUNT) };
+    const config2 = await deps.loadConfig();
+    const settings = normalizeAnalyzerSettings({ ...config2.analysis, ...overrides ?? {}, reasoning: { ...config2.analysis.reasoning, ...overrides?.reasoning ?? {} } });
+    return { settings, retryDefault: clampRetries(config2.runtime.generationAutoRetryCount, DEFAULT_RETRY_COUNT) };
   }
   function visionKey(connection, model) {
     return JSON.stringify([connection.id, model]);
@@ -48494,13 +48844,24 @@ function createLlmService(deps) {
     const timeoutMs = Math.max(ANALYZER_TIMEOUT_MIN_MS, Math.min(ANALYZER_TIMEOUT_MAX_MS, Math.round(settings.timeoutMs)));
     const reasoning = reasoningDto(settings.reasoning);
     const capKey = JSON.stringify([connection.provider, model]);
-    const flat = request.flatMessages;
+    const appliedRules = new Set;
+    const rewrite = async (list, marks) => {
+      if (!deps.fork)
+        return [list, marks];
+      const result = await deps.fork.rewrite(request.purpose, list);
+      for (const id of result.applied)
+        appliedRules.add(id);
+      const shift = result.messages.length - list.length;
+      return [result.messages, marks && shift > 0 ? marks.map((i) => i + shift) : marks];
+    };
+    const flat = request.flatMessages ? (await rewrite(request.flatMessages, undefined))[0] : undefined;
     let partitionFallback = false;
     let source = request.messages;
     let breakpoints = request.cacheBreakpoints;
-    const prepared = request.cachePartition === undefined ? null : prefixPreparedMessages(request.cachePartition, model, connection.provider);
-    if (prepared)
-      [source, breakpoints] = [prepared.messages, prepared.cacheBreakpoints];
+    const prepared2 = request.cachePartition === undefined ? null : prefixPreparedMessages(request.cachePartition, model, connection.provider);
+    if (prepared2)
+      [source, breakpoints] = [prepared2.messages, prepared2.cacheBreakpoints];
+    [source, breakpoints] = await rewrite(source, breakpoints);
     if (flat && partitionRejected.has(capKey))
       [source, breakpoints] = [flat, undefined];
     let textOnly = false;
@@ -48522,9 +48883,9 @@ function createLlmService(deps) {
     const maxTokens = request.maxTokens ?? settings.maxTokens;
     if (baseParameters.max_tokens === undefined && maxTokens > 0)
       baseParameters.max_tokens = Math.floor(maxTokens);
-    let attempt = 0;
+    let attempt2 = 0;
     for (;; ) {
-      attempt += 1;
+      attempt2 += 1;
       const attemptStarted = Date.now();
       let jsonMode = request.responseMode === "json" && settings.jsonMode && baseParameters.response_format === undefined && baseParameters.responseMimeType === undefined && supportsJsonMode(connection.provider, model) && now() - (jsonModeRejected.get(capKey) ?? -Infinity) >= CAPABILITY_RETRY_MS;
       try {
@@ -48538,10 +48899,10 @@ function createLlmService(deps) {
             if (isAbortLike(error) || error instanceof AnalyzerClientErrorClass)
               throw error;
             if (hasImages(messages) && unsupportedVisionError(error)) {
-              const types = rejectedImageTypes(error, messages);
-              if (types) {
+              const types3 = rejectedImageTypes(error, messages);
+              if (types3) {
                 const before = rejectedTypes.size;
-                for (const type of types)
+                for (const type of types3)
                   rejectedTypes.add(type);
                 if (rejectedTypes.size === before)
                   textOnly = true;
@@ -48549,7 +48910,7 @@ function createLlmService(deps) {
                 if (request.visionFallback === "fail" && !hasImages(messages))
                   throw classifyLlmError(error);
                 imagesDropped = true;
-                log("warn", `${model} rejected ${textOnly ? "the images" : [...types].join(", ")}; resending without ${textOnly ? "them" : "those"} (${request.purpose}).`, errorMessage(error));
+                log("warn", `${model} rejected ${textOnly ? "the images" : [...types3].join(", ")}; resending without ${textOnly ? "them" : "those"} (${request.purpose}).`, errorMessage(error));
                 continue;
               }
               visionCache.set(visionKey(connection, model), { value: false, at: now() });
@@ -48595,20 +48956,22 @@ function createLlmService(deps) {
         const parsed = request.responseMode === "json" ? parseLenientJson2(raw) : raw;
         const usage = extractUsage(result);
         const elapsedMs = Date.now() - attemptStarted;
-        log(elapsedMs >= timeoutMs * SLOW_ANSWER_SHARE ? "warn" : "info", `${request.purpose}: ${answerSummary({ provider: connection.provider, model, elapsedMs, timeoutMs, chars: raw.length, usage, finishReason, jsonMode, attempt, total })}`);
-        return { raw, parsed, connectionId: connection.id, model, attempts: attempt, usage, finishReason, jsonMode, imagesDropped, latencyMs: Date.now() - started };
+        log(elapsedMs >= timeoutMs * SLOW_ANSWER_SHARE ? "warn" : "info", `${request.purpose}: ${answerSummary({ provider: connection.provider, model, elapsedMs, timeoutMs, chars: raw.length, usage, finishReason, jsonMode, attempt: attempt2, total })}`);
+        deps.fork?.record({ purpose: request.purpose, provider: connection.provider, model, messages, applied: [...appliedRules], response: raw, error: "", durationMs: Date.now() - started, attempts: attempt2 });
+        return { raw, parsed, connectionId: connection.id, model, attempts: attempt2, usage, finishReason, jsonMode, imagesDropped, latencyMs: Date.now() - started };
       } catch (error) {
         if (isAbortLike(error) || options.signal?.aborted)
           throw abortError(options.signal?.reason);
         const classified = classifyLlmError(error);
-        const context = classified.code === "ANALYZER_TIMEOUT" ? ` (${connection.provider}/${model}, request ${messageChars(messages).toLocaleString("en-US")} chars, JSON mode ${jsonMode ? "on" : "off"}, attempt ${attempt}/${total})` : "";
-        if (attempt >= total || !isRetryableLlmError(classified)) {
-          log("error", `${request.purpose}: ${classified.message}${context}`, { code: classified.code, attempts: attempt, model });
-          classified.attempts = attempt;
+        const context2 = classified.code === "ANALYZER_TIMEOUT" ? ` (${connection.provider}/${model}, request ${messageChars(messages).toLocaleString("en-US")} chars, JSON mode ${jsonMode ? "on" : "off"}, attempt ${attempt2}/${total})` : "";
+        if (attempt2 >= total || !isRetryableLlmError(classified)) {
+          log("error", `${request.purpose}: ${classified.message}${context2}`, { code: classified.code, attempts: attempt2, model });
+          deps.fork?.record({ purpose: request.purpose, provider: connection.provider, model, messages, applied: [...appliedRules], response: "", error: `${classified.code}: ${classified.message}`, durationMs: Date.now() - started, attempts: attempt2 });
+          classified.attempts = attempt2;
           throw classified;
         }
-        options.onRetry?.({ attempt, total: retries, error: llmErrorToRpc(classified) });
-        log("warn", `${request.purpose}: retry ${attempt}/${retries} after ${classified.code}${context}.`, classified.message);
+        options.onRetry?.({ attempt: attempt2, total: retries, error: llmErrorToRpc(classified) });
+        log("warn", `${request.purpose}: retry ${attempt2}/${retries} after ${classified.code}${context2}.`, classified.message);
         await wait(RETRY_DELAY_MS, options.signal);
       }
     }
@@ -48699,14 +49062,14 @@ function createLlmService(deps) {
       }
       return out;
     },
-    async testMessage(text, settings) {
+    async testMessage(text5, settings) {
       const started = Date.now();
       try {
-        const result = await run({ purpose: "message-test", messages: [{ role: "user", content: str3(text) || DEFAULT_TEST_MESSAGE }], responseMode: "text", retries: 0, ...settings ? { settings } : {} }, {}, 0);
+        const result = await run({ purpose: "message-test", messages: [{ role: "user", content: str3(text5) || DEFAULT_TEST_MESSAGE }], responseMode: "text", retries: 0, ...settings ? { settings } : {} }, {}, 0);
         return { ok: true, latencyMs: Date.now() - started, reply: result.raw };
       } catch (error) {
-        const rpc = isAbortLike(error) ? { code: "cancelled", message: "The test was cancelled." } : error instanceof RpcFailure ? error.error : llmErrorToRpc(classifyLlmError(error));
-        return { ok: false, latencyMs: Date.now() - started, error: rpc };
+        const rpc2 = isAbortLike(error) ? { code: "cancelled", message: "The test was cancelled." } : error instanceof RpcFailure ? error.error : llmErrorToRpc(classifyLlmError(error));
+        return { ok: false, latencyMs: Date.now() - started, error: rpc2 };
       }
     }
   };
@@ -48714,10 +49077,10 @@ function createLlmService(deps) {
 }
 
 // src/backend/pipeline/selection-summary.ts
-var rec4 = (v) => v && typeof v === "object" && !Array.isArray(v) ? v : {};
+var rec5 = (v) => v && typeof v === "object" && !Array.isArray(v) ? v : {};
 var OMITTED = Object.freeze({ v: 1, p: "v5", om: "metadata_size" });
 function analysisRecordOf(image) {
-  const record = image.analysisMetadata ?? rec4(image.decision).asset_maid_analysis;
+  const record = image.analysisMetadata ?? rec5(image.decision).asset_maid_analysis;
   if (record === undefined || record === null)
     return;
   let size = 0;
@@ -48736,11 +49099,11 @@ var EXACT2 = Object.freeze({
   "컷 정보 없음": "No panel recorded",
   "이름 기록 없음": "No name recorded"
 });
-function translateSelectionLabel(text) {
-  const exact = EXACT2[text];
+function translateSelectionLabel(text5) {
+  const exact = EXACT2[text5];
   if (exact)
     return exact;
-  let out = text.replace(/ · 등장 (\d+)$/u, " · Appearance $1");
+  let out = text5.replace(/ · 등장 (\d+)$/u, " · Appearance $1");
   out = out.replace(/^등장 (\d+)$/u, "Appearance $1");
   out = out.replace(/^컷 (\d+)$/u, "Panel $1");
   out = out.replace(/^인물 (.+?)( · |$)/u, "Character $1$2");
@@ -48764,9 +49127,9 @@ function selectionSummaryOf(analysis, actors = []) {
   return {
     status: summary.status,
     inventoryRecorded: summary.inventoryRecorded === true,
-    scenes: (summary.scenes ?? []).map((s) => ({ key: s.key, scope: t(s.scope), id: s.id })),
+    scenes: (summary.scenes ?? []).map((s3) => ({ key: s3.key, scope: t(s3.scope), id: s3.id })),
     interactions: (summary.interactions ?? []).map((i) => ({ ...i, id: t(i.id), source: t(i.source), target: t(i.target), panels: (i.panels ?? []).map(t) })),
-    sections: (summary.sections ?? []).map((s) => ({ ...s, title: t(s.title) }))
+    sections: (summary.sections ?? []).map((s3) => ({ ...s3, title: t(s3.title) }))
   };
 }
 // src/engine/continuity/state.ts
@@ -48797,17 +49160,17 @@ function commitContinuityCheckpoint(store, next, chatKey, messageId, historyRevi
   return "committed";
 }
 // src/engine/text/slots.ts
-function splitParagraphSlots2(messageKey, text, options = {}) {
-  return splitParagraphSlots(messageKey, text, options);
+function splitParagraphSlots2(messageKey, text5, options = {}) {
+  return splitParagraphSlots(messageKey, text5, options);
 }
 function buildIllustrationSlots2(input) {
   return buildIllustrationSlots(input);
 }
-function detectNativeAssetMarkups2(text, options = {}) {
-  return detectNativeAssetMarkups(text, options);
+function detectNativeAssetMarkups2(text5, options = {}) {
+  return detectNativeAssetMarkups(text5, options);
 }
-function detectImageTokens(text, options = {}) {
-  return l_(text, options);
+function detectImageTokens(text5, options = {}) {
+  return l_(text5, options);
 }
 function buildCharxAssetRegexDetectors2(input) {
   return buildCharxAssetRegexDetectors(input);
@@ -48833,28 +49196,28 @@ function createAssetMaidEngine(options) {
   const coreExecutor = createGenerationBatchExecutor(dispatcher, sessions, options.comfyUIReferences);
   const executor = options.prepareBatchItems ? withPreparedBatchItems(coreExecutor, options.prepareBatchItems) : coreExecutor;
   const v5Analyzer = createV5Analyzer(options.analyzerClient, undefined, options.jev);
-  let analyzer = v5Analyzer;
+  let analyzer2 = v5Analyzer;
   let activePreset;
-  const analyzerFor = (config) => {
-    const selected = selectActiveAtelierPreset(config.presetCatalog ?? {});
+  const analyzerFor = (config2) => {
+    const selected = selectActiveAtelierPreset(config2.presetCatalog ?? {});
     const key = selected.kind + ":" + selected.json;
     if (key !== activePreset?.key) {
-      const compiled = compileActiveAtelierPreset(selected);
-      analyzer = createV5Analyzer(options.analyzerClient, createNovelAIV5RuleRuntime({ catalog: compiled.catalog }), options.jev);
-      activePreset = Object.freeze({ key, json: selected.json, catalog: compiled.catalog, diagnostics: compiled.diagnostics });
+      const compiled2 = compileActiveAtelierPreset(selected);
+      analyzer2 = createV5Analyzer(options.analyzerClient, createNovelAIV5RuleRuntime({ catalog: compiled2.catalog }), options.jev);
+      activePreset = Object.freeze({ key, json: selected.json, catalog: compiled2.catalog, diagnostics: compiled2.diagnostics });
     }
-    const document2 = resolveAnalysisDocument(config, undefined);
+    const document2 = resolveAnalysisDocument(config2, undefined);
     assertDirectingRules(document2, activePreset.catalog, document2.scene.selected);
-    return analyzer;
+    return analyzer2;
   };
-  const prepareAnalysisFor = (config) => {
-    const snapshot = structuredClone(config);
+  const prepareAnalysisFor = (config2) => {
+    const snapshot = structuredClone(config2);
     return { analysis: resolveAnalysisDirections(snapshot), analyzer: analyzerFor(snapshot) };
   };
   const prepareAnalysis = options.prepareAnalysis ?? (options.getConfig ? async () => prepareAnalysisFor(options.getConfig()) : undefined);
   const v5 = createV5Orchestrator(v5Analyzer, sessions, executor, undefined, {
     ...prepareAnalysis ? { prepareAnalysis } : {},
-    onSplitResumeState: (key, state) => options.onSplitResumeState?.(key, state)
+    onSplitResumeState: (key, state2) => options.onSplitResumeState?.(key, state2)
   });
   return {
     run: (input) => v5.run(input),
@@ -48876,18 +49239,497 @@ function createAssetMaidEngine(options) {
     }
   };
 }
+// src/engine/v5/index.ts
+var exports_v5 = {};
+__export(exports_v5, {
+  BUILTIN_ATELIER_DOCUMENTS: () => BUILTIN_ATELIER_DOCUMENTS,
+  BUILTIN_ATELIER_PRESETS: () => BUILTIN_ATELIER_PRESETS2,
+  DEFAULT_ATELIER_PRESET_DOCUMENT: () => DEFAULT_ATELIER_PRESET_DOCUMENT2,
+  FREE_GENERATION_DEFAULT_DESIGN: () => FREE_GENERATION_DEFAULT_DESIGN,
+  FREE_GENERATION_DEFAULT_INSTRUCTIONS: () => FREE_GENERATION_DEFAULT_INSTRUCTIONS,
+  FREE_GENERATION_KINDS: () => FREE_GENERATION_KINDS2,
+  NovelAIV5RawValidationError: () => NovelAIV5RawValidationError2,
+  PROVIDED_SCENE_IDS: () => PROVIDED_SCENE_IDS,
+  V5_ANALYSIS_PRESETS: () => V5_ANALYSIS_PRESETS,
+  V5_BUNDLED_COMFY_PROFILE: () => V5_BUNDLED_COMFY_PROFILE,
+  V5_COMPILER_VERSION: () => V5_COMPILER_VERSION,
+  V5_NORMALIZED_RAW_CONFIG: () => V5_NORMALIZED_RAW_CONFIG,
+  V5_RAW_CONFIG: () => V5_RAW_CONFIG,
+  applyAnalysisToRunInput: () => applyAnalysisToRunInput2,
+  applyDefaultChanges: () => applyDefaultChanges,
+  applyV5Continuity: () => applyV5Continuity,
+  assertAtelierCatalogCommit: () => assertAtelierCatalogCommit,
+  assertDirectingRules: () => assertDirectingRules2,
+  assertLibraryRules: () => assertLibraryRules,
+  assertV5RawConfig: () => assertV5RawConfig,
+  atelierCatalogConflict: () => atelierCatalogConflict,
+  buildSelectionSummary: () => buildSelectionSummary,
+  buildV5AnalyzerMessages: () => buildV5AnalyzerMessages2,
+  buildV5AnalyzerRequest: () => buildV5AnalyzerRequest,
+  buildV5CandidateBindings: () => buildV5CandidateBindings,
+  buildV5ExecutedPromptPlan: () => buildV5ExecutedPromptPlan2,
+  buildV5HistoryDecision: () => buildV5HistoryDecision2,
+  buildV5IdentityEntries: () => buildV5IdentityEntries2,
+  buildV5ImageActors: () => buildV5ImageActors2,
+  buildV5InstructionModules: () => buildV5InstructionModules2,
+  buildV5PromptContext: () => buildV5PromptContext2,
+  buildV5PromptProjection: () => buildV5PromptProjection2,
+  buildV5PromptSegments: () => buildV5PromptSegments2,
+  buildV5PromptView: () => buildV5PromptView2,
+  buildV5ResponseSchema: () => buildV5ResponseSchema,
+  bundleGuidelines: () => bundleGuidelines,
+  canonicalV5Json: () => canonicalV5Json,
+  canonicalizeV5: () => canonicalizeV5,
+  commitLibrary: () => commitLibrary,
+  compileActiveAtelierPresetCatalog: () => compileActiveAtelierPresetCatalog,
+  compileAtelierPreset: () => compileAtelierPreset,
+  compileAtelierPresetOrThrow: () => compileAtelierPresetOrThrow,
+  compilePresetOrThrow: () => compilePresetOrThrow,
+  compileV5Catalog: () => compileV5Catalog,
+  compileV5Scene: () => compileV5Scene,
+  composeV5Images: () => composeV5Images,
+  continuityStorageKey: () => continuityStorageKey,
+  copySceneItem: () => copySceneItem,
+  createBuiltInLibrary: () => createBuiltInLibrary,
+  createDefaultAnalysisDocument: () => createDefaultAnalysisDocument2,
+  createDefaultV5DirectionSettings: () => createDefaultV5DirectionSettings,
+  createV5Analyzer: () => createV5Analyzer2,
+  createV5CheckpointStore: () => createV5CheckpointStore,
+  createV5Compiler: () => createV5Compiler,
+  createV5ContinuityBasis: () => createV5ContinuityBasis2,
+  createV5NovelAIConfig: () => createV5NovelAIConfig2,
+  createV5RuleRuntime: () => createV5RuleRuntime,
+  createV5SplitAnalysisRunner: () => createV5SplitAnalysisRunner2,
+  defaultExportSelection: () => defaultExportSelection,
+  diffDefaultChanges: () => diffDefaultChanges,
+  directionMenu: () => directionMenu,
+  dropDefaultChangePath: () => dropDefaultChangePath,
+  emptySceneSystem: () => emptySceneSystem,
+  evaluateV5RuleCondition: () => evaluateV5RuleCondition2,
+  executionNeedsSeed: () => executionNeedsSeed,
+  executionOrLegacy: () => executionOrLegacy,
+  expandExportSelection: () => expandExportSelection,
+  exportPresetDocument: () => exportPresetDocument,
+  finalizeV5ProviderPrompt: () => finalizeV5ProviderPrompt,
+  fnv1a64V5: () => fnv1a64V5,
+  formatV5NovelAIPrompt: () => formatV5NovelAIPrompt2,
+  getDefaultV5Catalog: () => getDefaultV5Catalog,
+  getDefaultV5CatalogHashes: () => getDefaultV5CatalogHashes,
+  getSharedV5RuleRuntime: () => getSharedV5RuleRuntime,
+  getV5CatalogFingerprint: () => getV5CatalogFingerprint,
+  isDefaultSceneId: () => isDefaultSceneId,
+  isV5RawValidationError: () => isV5RawValidationError,
+  legacyBundleItemKey: () => legacyBundleItemKey,
+  legacyDirectionsAnalysis: () => legacyDirectionsAnalysis,
+  mergeFreeGenerationBundle: () => mergeFreeGenerationBundle,
+  mergeGuidelineBundle: () => mergeGuidelineBundle,
+  normalizeCustomSizes: () => normalizeCustomSizes,
+  normalizeExecution: () => normalizeExecution,
+  normalizeFreeGenerationBundle: () => normalizeFreeGenerationBundle,
+  normalizeImportedPreset: () => normalizeImportedPreset,
+  normalizeLibraryOutputModes: () => normalizeLibraryOutputModes,
+  normalizeV5RawConfig: () => normalizeV5RawConfig,
+  overlayPresetRules: () => overlayPresetRules,
+  parseAtelierPreset: () => parseAtelierPreset,
+  pendingDefaultChangePaths: () => pendingDefaultChangePaths,
+  pendingInheritedDefaults: () => pendingInheritedDefaults,
+  planV5Scene: () => planV5Scene,
+  planV5SplitBatches: () => planV5SplitBatches,
+  prepareV5ProviderPrompt: () => prepareV5ProviderPrompt2,
+  presetJsonForCopy: () => presetJsonForCopy,
+  presetTitle: () => presetTitle,
+  providedSceneSystem: () => providedSceneSystem,
+  readActivePresetRules: () => readActivePresetRules,
+  readAtelierCatalog: () => readAtelierCatalog,
+  readGuidelineField: () => readGuidelineField,
+  rebaseDefaultChanges: () => rebaseDefaultChanges,
+  reconcileV5Continuity: () => reconcileV5Continuity,
+  recoverV5AnalyzerResponse: () => recoverV5AnalyzerResponse,
+  reidSceneItem: () => reidSceneItem,
+  renderV5AnalyzerSystemInstruction: () => renderV5AnalyzerSystemInstruction2,
+  renderV5SplitPhaseSystemInstruction: () => renderV5SplitPhaseSystemInstruction2,
+  resolveAnalysisDirections: () => resolveAnalysisDirections2,
+  resolveAnalysisDocument: () => resolveAnalysisDocument2,
+  resolveAnalysisExecution: () => resolveAnalysisExecution2,
+  resolveFreeGenerationLibrary: () => resolveFreeGenerationLibrary,
+  resolveLibrary: () => resolveLibrary,
+  resolveStoredAnalysisDocument: () => resolveStoredAnalysisDocument2,
+  resolveStoredLibrary: () => resolveStoredLibrary,
+  resolveV5Directions: () => resolveV5Directions,
+  resolveV5UserDirections: () => resolveV5UserDirections2,
+  restoreBuiltInSceneItem: () => restoreBuiltInSceneItem,
+  runV5RulePhases: () => runV5RulePhases2,
+  sameAtelierCatalog: () => sameAtelierCatalog,
+  sceneOutputMode: () => sceneOutputMode,
+  selectActiveAtelierPresetJson: () => selectActiveAtelierPresetJson,
+  selectDirection: () => selectDirection,
+  selectOutputMode: () => selectOutputMode,
+  selectV5DirectionPreset: () => selectV5DirectionPreset2,
+  selectedFreeGenerationDesign: () => selectedFreeGenerationDesign,
+  selectedFreeGenerationInstructions: () => selectedFreeGenerationInstructions,
+  serializeV5PromptPlan: () => serializeV5PromptPlan2,
+  storedFreeGenerationLibrary: () => storedFreeGenerationLibrary,
+  stripAnalysisVersions: () => stripAnalysisVersions,
+  toV5ContinuitySnapshot: () => toV5ContinuitySnapshot,
+  toV5WirePayload: () => toV5WirePayload,
+  validateAnalysisDocument: () => validateAnalysisDocument2,
+  validateFreeGeneration: () => validateFreeGeneration,
+  validateLibraryEdit: () => validateLibraryEdit,
+  validateV5RawConfig: () => validateV5RawConfig,
+  writeGuidelineField: () => writeGuidelineField
+});
+
+// src/engine/v5/runtime.ts
+function createV5RuleRuntime(options = {}) {
+  return createNovelAIV5RuleRuntime(options);
+}
+function createV5CheckpointStore(options = {}) {
+  return createCheckpointStore(options);
+}
+var shared;
+function getSharedV5RuleRuntime() {
+  return shared ??= createV5RuleRuntime();
+}
+function createV5Compiler(catalog = getDefaultV5Catalog(), options = {}) {
+  return createV5SceneCompiler(catalog, options);
+}
+function compileV5Scene(graph, context2, catalog = getDefaultV5Catalog()) {
+  return createV5Compiler(catalog).compile(graph, context2);
+}
+function runV5RulePhases2(graph, context2, catalog = getDefaultV5Catalog()) {
+  return runV5RulePhases(graph, catalog, context2.actorHumanlike, context2);
+}
+function evaluateV5RuleCondition2(...args) {
+  return evaluateV5RuleCondition(...args);
+}
+function createV5ContinuityBasis2(snapshot) {
+  return createV5ContinuityBasis(snapshot);
+}
+function toV5ContinuitySnapshot(state2) {
+  return bre(state2, "novelai-v5");
+}
+function applyV5Continuity(input) {
+  return ane({ ...input, catalog: input.catalog ?? getDefaultV5Catalog() });
+}
+function reconcileV5Continuity(draft, applied, options = {}, catalog = getDefaultV5Catalog()) {
+  return reconcileV5SceneContinuity(draft, applied, catalog, options);
+}
+var withCatalog = (input) => ({ ...input, catalog: input.catalog ?? getDefaultV5Catalog() });
+function buildV5PromptProjection2(input) {
+  return buildV5PromptProjection(withCatalog(input));
+}
+function serializeV5PromptPlan2(projection) {
+  return serializeV5PromptPlan(projection);
+}
+function buildV5ExecutedPromptPlan2(input) {
+  return buildV5ExecutedPromptPlan(withCatalog(input));
+}
+function planV5Scene(input) {
+  const catalog = input.catalog ?? getDefaultV5Catalog();
+  const ctx = input.promptContext;
+  const basisActors = (input.basis ?? input.state).actors;
+  const ruleContext = {
+    selectionKey: input.selectionKey,
+    actorHumanlike: ctx.actorHumanlike,
+    allowedSizeIds: input.allowedSizeIds,
+    provider: input.provider,
+    completelyNudeActorIds: ctx.completelyNudeActorIds,
+    completelyNudeByOccurrence: ctx.completelyNudeByOccurrence,
+    ruleContinuityByActorId: Object.fromEntries(input.graph.actors.flatMap((actor) => {
+      const key = actor.continuityIdentity ? continuityStorageKey(actor.continuityIdentity) : undefined;
+      const entry = key ? basisActors[key] : undefined;
+      return entry ? [[actor.actorId, { groups: entry.groups, counters: entry.counters }]] : [];
+    })),
+    ...input.requestedSizeId ? { requestedSizeId: input.requestedSizeId } : {}
+  };
+  const draft = compileV5Scene(input.graph, ruleContext, catalog);
+  const applied = applyV5Continuity({
+    scene: input.graph,
+    draft,
+    catalog,
+    state: input.state,
+    eventScopeId: input.eventScopeId,
+    advanceTurn: input.advanceTurn,
+    completelyNudeActorIds: ctx.completelyNudeActorIds
+  });
+  let state2 = applied.continuity.state;
+  const reconciled = reconcileV5Continuity(draft, applied, { completelyNudeActorIds: ctx.completelyNudeActorIds }, catalog);
+  state2 = Kre(state2, input.graph, ctx, draft);
+  state2 = Lre(state2, input.graph, draft, catalog);
+  state2 = Mre(state2, input.graph, draft, catalog);
+  state2 = Tre(input.previousState, state2);
+  const promptPlan = buildV5ExecutedPromptPlan2({
+    reconciled,
+    catalog,
+    includeRegisteredActorSexTags: input.includeRegisteredActorSexTags ?? true,
+    actorHumanlike: ctx.actorHumanlike,
+    externalEntries: ctx.externalEntries,
+    globalNegativePrompt: ctx.globalNegativePrompt,
+    actorNegativePrompts: ctx.actorNegativePrompts
+  });
+  return { ruleContext, draft, applied, reconciled, promptPlan, state: state2 };
+}
+function continuityStorageKey(identity) {
+  return fc(identity);
+}
 // src/engine/v5/analyzer.ts
 var V5_ANALYSIS_PRESETS = NOVELAI_V5_RAW_CONFIG.analysisPresets;
-function buildV5CandidateBindings(context, continuitySnapshot) {
-  return buildV5ActorCandidates(context, continuitySnapshot ?? null);
+function createDefaultV5DirectionSettings() {
+  return createDefaultV5UserDirectionSettings();
+}
+function selectV5DirectionPreset2(list, presetId, mode2 = "preset") {
+  return selectV5DirectionPreset(list, presetId, mode2);
+}
+function resolveV5UserDirections2(input) {
+  return resolveV5UserDirections(input);
+}
+function resolveV5Directions(settings) {
+  return resolveV5UserDirections2({ novelAIConfig: { v5UserDirections: settings } });
+}
+function createDefaultAnalysisDocument2() {
+  return createDefaultAnalysisDocument();
+}
+function resolveStoredAnalysisDocument2(config2) {
+  return resolveStoredAnalysisDocument(config2);
+}
+function resolveAnalysisDocument2(config2, presetId) {
+  return resolveAnalysisDocument(config2, presetId);
+}
+function validateAnalysisDocument2(document2) {
+  return validateAnalysisDocument(document2);
+}
+function resolveAnalysisExecution2(config2) {
+  return resolveAnalysisExecution(config2);
+}
+function resolveAnalysisDirections2(config2) {
+  return resolveAnalysisDirections(config2);
+}
+function assertDirectingRules2(document2, catalog, selected) {
+  assertDirectingRules(document2, catalog, selected);
+}
+function applyAnalysisToRunInput2(runInput, analysis) {
+  return applyAnalysisToRunInput(runInput, analysis);
+}
+function buildV5CandidateBindings(context2, continuitySnapshot) {
+  return buildV5ActorCandidates(context2, continuitySnapshot ?? null);
+}
+function buildV5AnalyzerRequest(input) {
+  const runtime = input.runtime ?? getSharedV5RuleRuntime();
+  const { context: context2 } = input;
+  const splitStage = input.splitStage?.phase === "initial" && !input.splitStage.slotContext ? {
+    ...input.splitStage,
+    slotContext: context2.candidateSlots.map(({ slot_number, before, after }) => ({ slot_number, before, after }))
+  } : input.splitStage;
+  const snapshot = input.continuitySnapshot ?? null;
+  const userDirections = input.userDirections ?? {};
+  const provider = input.config?.provider;
+  const u = buildV5ActorCandidates(context2, snapshot);
+  const slotMap = !splitStage && (provider === "ollama_local" || provider === "ollama_cloud");
+  const m = resolveV5ImageCount(context2);
+  const h = buildV5SceneSlots(context2, u.candidateKeyByHint);
+  const y = hbt(snapshot, u);
+  const v = createV5ContinuityBasis(snapshot);
+  const w = V3e(v, u.response, runtime.catalog);
+  const x = W3e(v, runtime.catalog);
+  const im2 = J3e(v, u.response, runtime.catalog);
+  const nl = Fre(v, u.response);
+  const requestContext = {
+    referenceExclusions: q3e(v, u.response, runtime.catalog),
+    freeCharacterGenerationEnabled: context2.freeCharacterGenerationEnabled,
+    freeOutfitGenerationEnabled: context2.freeOutfitGenerationEnabled,
+    knownCharacterIdentities: context2.knownCharacterIdentities,
+    scene: h.scene,
+    imageCount: m,
+    actorCandidates: u.request,
+    actorCandidateOverlay: u.overlay,
+    ...u.activePersonaCandidateKey ? { activePersonaCandidateKey: u.activePersonaCandidateKey } : {},
+    outfitCatalog: u.outfitCatalog,
+    generatedOutfitCandidates: u.generatedOutfitCandidates,
+    outfitContinuity: u.outfitContinuity,
+    ...y.length ? { layoutContinuity: y } : {},
+    ...w.length ? { actorModifierContinuity: w } : {},
+    ...x ? { sceneModifierContinuity: x } : {},
+    ...im2.length ? { interactionModifierContinuity: im2 } : {},
+    ...nl ? { naturalLanguageContinuity: nl } : {},
+    ...h.slotHints ? { slotHints: h.slotHints } : {},
+    ...slotMap ? { responseEnvelopeMode: "slot-map" } : {}
+  };
+  const request = runtime.buildAnalyzerRequest(requestContext, userDirections);
+  const slotNumbers = splitStage?.assignedSlots ?? (context2.candidateSlots.length ? context2.candidateSlots.map(({ slot_number }) => slot_number) : [0]);
+  const schema = buildV5StructuredOutputSchema({
+    slotNumbers,
+    imageCount: splitStage?.assignedSlots?.length ?? m,
+    requestPayload: splitStage?.phase === "detail" ? pbt(request.payload, splitStage.plan) : request.payload
+  });
+  const structuredOutputSchema = splitStage?.phase === "initial" ? sbt(schema) : splitStage?.phase === "detail" ? lbt(schema, splitStage.plan) : schema;
+  const config2 = input.config ?? {};
+  const revision = !!Zr(input.revisionDirection);
+  const argonContract = config2.provider === "vertex_ai" && config2.model?.trim().toLowerCase() === "gemini-4-argon" && context2.scope === "paragraph-slot-illustration" && splitStage?.phase !== "initial" && (!input.imageParts?.length || revision) && !DN(config2, "image-generation");
+  return {
+    runtime,
+    candidates: u,
+    imageCount: m,
+    scene: h,
+    requestContext,
+    request,
+    structuredOutputSchema,
+    slotNumbers,
+    ...splitStage ? { splitStage } : {},
+    argonContract,
+    recoverySlotNumbers: context2.candidateSlots.map(({ slot_number }) => slot_number),
+    revision
+  };
+}
+function buildV5AnalyzerMessages2(request, options = {}) {
+  const build = isRequestBuild(request) ? request : undefined;
+  return buildV5AnalyzerMessages(build ? build.request : request, options.imageParts ?? [], options.revisionDirection ?? "", options.revisionPromptChannels ?? [], options.splitStage ?? build?.splitStage, options.rosterSnapshot, options.rosterDetail ?? false, options.argonContract ?? build?.argonContract ?? false);
+}
+function isRequestBuild(value) {
+  return "request" in value && "runtime" in value && "candidates" in value;
+}
+function toV5WirePayload(payload) {
+  return toV5AnalyzerWirePayload(payload);
+}
+function buildV5ResponseSchema(input) {
+  return buildV5StructuredOutputSchema(input);
+}
+function renderV5AnalyzerSystemInstruction2(modules) {
+  return renderV5AnalyzerSystemInstruction(modules);
+}
+function buildV5InstructionModules2(input) {
+  return buildV5InstructionModules(input);
+}
+function recoverV5AnalyzerResponse(response, build, options = {}) {
+  return build.runtime.recoverAnalyzerResponse(response, build.candidates.response, build.request.enabledModifierRefs, build.request.payload.scene, build.request.localRecovery, build.request.payload.slot_hints, build.recoverySlotNumbers, options.mode ?? (build.splitStage || build.revision ? "preserve-response-membership" : "complete-from-request"), options.freeCharacterGenerationEnabled ?? build.requestContext.freeCharacterGenerationEnabled === true);
+}
+function createV5Analyzer2(client, runtime, jev) {
+  return createV5Analyzer(client, runtime ?? undefined, jev);
+}
+function planV5SplitBatches(totalCount, batchSize) {
+  return Rbt(totalCount, batchSize);
+}
+function renderV5SplitPhaseSystemInstruction2(request, phase) {
+  return renderV5SplitPhaseSystemInstruction(request, phase);
+}
+function createV5SplitAnalysisRunner2(analyzer2, onResumeState) {
+  return createV5SplitAnalysisRunner(analyzer2, onResumeState);
+}
+// src/engine/v5/compose.ts
+function buildV5PromptContext2(input) {
+  return buildV5PromptContext(input);
+}
+function buildV5IdentityEntries2(identity, actorId) {
+  return buildV5IdentityEntries(identity, actorId);
+}
+function createV5NovelAIConfig2(run, plan, seed, characterCoordinates, activePersonaCandidateKey) {
+  return createV5NovelAIConfig(run, plan, seed, characterCoordinates, activePersonaCandidateKey);
+}
+function prepareV5ProviderPrompt2(input) {
+  return prepareV5ProviderPrompt(input);
+}
+function formatV5NovelAIPrompt2(input) {
+  return formatV5NovelAIPrompt(input);
+}
+function finalizeV5ProviderPrompt(input) {
+  return attachActorIdsToCharacterPrompts(applyRatingPolicy(prepareV5ProviderPrompt2(input), input.forceRating || false, input.actors.length), input.actors);
+}
+function buildV5PromptView2(plan, context2) {
+  return buildV5PromptView(plan, context2);
+}
+function buildV5PromptSegments2(plan, artistNegativePrompt = "") {
+  return buildV5PromptSegments(plan, artistNegativePrompt);
+}
+function buildV5ImageActors2(promptView) {
+  return buildV5ImageActors(promptView);
+}
+function buildV5HistoryDecision2(input) {
+  return buildV5HistoryDecision(input);
+}
+var V5_BUNDLED_COMFY_PROFILE = BUNDLED_ANIMA_WORKFLOW_PROFILE;
+async function composeV5Images(input) {
+  const runtime = input.runtime ?? createV5RuleRuntime();
+  let analysis = input.analysis;
+  const analyzer2 = input.client ? createV5Analyzer2(input.client, runtime) : {
+    runtime,
+    captureSelectionSettings: () => {
+      return;
+    },
+    async run() {
+      if (!analysis)
+        throw new Error("composeV5Images requires `client` or `analysis`.");
+      return analysis;
+    }
+  };
+  const sessions = createGenerationSessions();
+  const requests = [];
+  const dispatcher = {
+    providerRef: (providerId, queueScopeKey) => Txe(providerId, queueScopeKey),
+    async generate(request) {
+      const { signal: _signal, session: _session, ...rest } = request;
+      requests.push(rest);
+      return input.fakeResult?.(rest, requests.length - 1) ?? {
+        provider: request.provider,
+        bytes: new Uint8Array(0),
+        mimeType: "image/png",
+        extension: "png",
+        seed: request.seed,
+        width: request.width,
+        height: request.height,
+        requestId: `fake-${requests.length}`,
+        providerMetadata: {},
+        providerRef: request.providerRef
+      };
+    }
+  };
+  const executor = createGenerationBatchExecutor(dispatcher, sessions, { prepare: async () => {
+    return;
+  } });
+  const plans = [];
+  const preparedAnalysis = input.preparedAnalysis;
+  const orchestrator = createV5Orchestrator(analyzer2, sessions, executor, {
+    build: (x) => {
+      const plan = buildV5ExecutedPromptPlan(x);
+      plans.push(plan);
+      return plan;
+    }
+  }, preparedAnalysis ? { prepareAnalysis: async () => ({ analysis: preparedAnalysis, analyzer: analyzer2 }) } : {});
+  const events = [];
+  let continuity;
+  const userOnEvent = input.run.onEvent;
+  const result = await orchestrator.run({
+    ...input.run,
+    applyV5Continuity: async (state2) => {
+      continuity = state2;
+    },
+    onEvent: (event) => {
+      const { session: _session, ...rest } = event;
+      events.push(rest);
+      userOnEvent?.(event);
+    }
+  });
+  analysis = result.analyzer;
+  orchestrator.dispose();
+  const images = result.images.map((image, index) => ({
+    image,
+    executedPromptPlan: plans[index],
+    request: requests[index]
+  }));
+  return {
+    images,
+    analysis,
+    ...continuity ? { continuity, continuitySnapshot: toV5ContinuitySnapshot(continuity) } : {},
+    executedPromptPlans: plans,
+    requests,
+    events
+  };
 }
 // src/backend/pipeline/outfit-awareness.ts
-var rec5 = (v) => v && typeof v === "object" && !Array.isArray(v) ? v : {};
+var rec6 = (v) => v && typeof v === "object" && !Array.isArray(v) ? v : {};
 var arr2 = (v) => Array.isArray(v) ? v : [];
 var str4 = (v) => typeof v === "string" ? v.trim() : "";
 var DEFAULT_FORM = "form_default";
 function partsOf(v) {
-  const r = rec5(v);
+  const r = rec6(v);
   const out = {};
   for (const p of OUTFIT_PARTS2) {
     const t = str4(r[p]);
@@ -48899,7 +49741,7 @@ function partsOf(v) {
 function partsFromList(list) {
   const out = {};
   for (const item of arr2(list)) {
-    const r = rec5(item);
+    const r = rec6(item);
     const p = str4(r.part);
     const t = str4(r.prompt);
     if (OUTFIT_PARTS2.includes(p) && t)
@@ -48909,8 +49751,8 @@ function partsFromList(list) {
 }
 var idKey = (identityKey, formId, outfitId) => `${identityKey}\x00${formId || DEFAULT_FORM}\x00${outfitId}`;
 var wireKey = (candidateKey, formRef, outfitRef) => `${candidateKey}\x00${formRef}\x00${outfitRef}`;
-function createRunOutfitIndex(context) {
-  const ctx = rec5(context);
+function createRunOutfitIndex(context2) {
+  const ctx = rec6(context2);
   const byIdentity = new Map;
   const labels = new Map;
   const put = (identityKey, formId, outfitId, parts, label) => {
@@ -48923,25 +49765,25 @@ function createRunOutfitIndex(context) {
       labels.set(k, label);
   };
   for (const list of [ctx.actorCandidates, ctx.personaCandidates, ctx.v5PersonaCatalogCandidates])
-    for (const c of arr2(list).map(rec5))
-      for (const f of arr2(c.appearanceForms).map(rec5))
-        for (const o of arr2(f.outfits).map(rec5))
+    for (const c of arr2(list).map(rec6))
+      for (const f of arr2(c.appearanceForms).map(rec6))
+        for (const o of arr2(f.outfits).map(rec6))
           put(str4(c.key), str4(f.formId), str4(o.outfitId), partsOf(o), str4(o.label));
   for (const list of [ctx.v5OutfitCatalogCandidates, ctx.outfitCandidates])
-    for (const o of arr2(list).map(rec5))
+    for (const o of arr2(list).map(rec6))
       put(str4(o.lorebook_prompt_key), str4(o.form_id), str4(o.id), partsOf(o), str4(o.label));
   const wire = new Map;
   let bindings = {};
   try {
-    bindings = rec5(buildV5CandidateBindings(ctx, null));
+    bindings = rec6(exports_v5.buildV5CandidateBindings(ctx, null));
   } catch {}
-  const sourceKeys = rec5(bindings.sourceKeyByCandidateKey);
-  for (const r of arr2(bindings.response).map(rec5)) {
+  const sourceKeys = rec6(bindings.sourceKeyByCandidateKey);
+  for (const r of arr2(bindings.response).map(rec6)) {
     const candidateKey = str4(r.candidateKey);
     const source = str4(sourceKeys[candidateKey]) || str4(arr2(r.identityReferences)[0]);
-    const forms = arr2(r.appearanceForms).map(rec5);
+    const forms = arr2(r.appearanceForms).map(rec6);
     for (const f of forms) {
-      for (const o of arr2(f.outfits).map(rec5)) {
+      for (const o of arr2(f.outfits).map(rec6)) {
         const k = idKey(source, str4(f.formId), str4(o.outfitId));
         const parts = byIdentity.get(k);
         if (!parts)
@@ -48975,8 +49817,8 @@ function createRunOutfitIndex(context) {
 function reuseSameOutfits(index, actors, onReuse) {
   const earlier = new Map;
   return actors.map((a) => {
-    const r = rec5(a);
-    const proposal = rec5(r.proposal);
+    const r = rec6(a);
+    const proposal = rec6(r.proposal);
     const identityKey = str4(r.identityKey);
     if (!r.proposal || str4(r.selectedOutfitId) || !identityKey)
       return a;
@@ -49001,7 +49843,7 @@ function reuseSameOutfits(index, actors, onReuse) {
 }
 function withoutAbsenceProposals(actors) {
   return actors.map((a) => {
-    const r = rec5(a);
+    const r = rec6(a);
     if (!r.proposal || typeof r.proposal !== "object")
       return a;
     const proposal = r.proposal;
@@ -49020,10 +49862,10 @@ function withoutAbsenceProposals(actors) {
     return changed ? { ...r, proposal: next } : a;
   });
 }
-function recordPreparedOutfits(index, actors, prepared) {
-  const byKey = rec5(prepared);
-  for (const a of actors.map(rec5)) {
-    const o = rec5(byKey[str4(a.requestKey)]);
+function recordPreparedOutfits(index, actors, prepared2) {
+  const byKey = rec6(prepared2);
+  for (const a of actors.map(rec6)) {
+    const o = rec6(byKey[str4(a.requestKey)]);
     const parts = partsFromList(o.parts);
     if (parts)
       index.add(str4(a.identityKey), str4(o.formId) || str4(a.formId), str4(o.id), parts);
@@ -49070,19 +49912,19 @@ var FREEFORM_CLOTHING_POLICY = Object.freeze({
 });
 var FREEFORM_CLOTHING_TEXT = Object.values(FREEFORM_CLOTHING_POLICY).join(" ");
 var OUTFIT_PARTS_INPUT_DEFAULT = "forms[].outfit_parts maps an outfit ID to its registered garments by body part; an omitted part has no registered garment.";
-function augmentCatalog(catalog, lookup) {
+function augmentCatalog(catalog2, lookup) {
   let added = false;
-  for (const entry of arr2(catalog)) {
-    const e = rec5(entry);
+  for (const entry of arr2(catalog2)) {
+    const e = rec6(entry);
     const candidateKey = str4(e.candidateKey);
     if (!candidateKey)
       continue;
     for (const form of arr2(e.forms)) {
-      const f = rec5(form);
+      const f = rec6(form);
       const formRef = str4(f.formRef);
       const map = {};
       for (const o of arr2(f.outfits)) {
-        const id = typeof o === "string" ? o.trim() : str4(rec5(o).id);
+        const id = typeof o === "string" ? o.trim() : str4(rec6(o).id);
         const parts = id ? lookup(candidateKey, formRef, id) : undefined;
         if (parts)
           map[id] = parts;
@@ -49104,13 +49946,13 @@ function augmentV5AnalyzerPayload(payload, lookup) {
   return true;
 }
 function applyOutfitPartPolicy(payload) {
-  const contract = rec5(payload.response_contract);
+  const contract = rec6(payload.response_contract);
   if (contract !== payload.response_contract)
     return false;
-  const policy = rec5(contract.analysis_policy);
+  const policy = rec6(contract.analysis_policy);
   if (contract.analysis_policy === policy) {
     if (policy.outfits && typeof policy.outfits === "object") {
-      const creationOff = policy.outfits.creation_enabled === false || !("generated_outfit_proposals" in rec5(contract.root));
+      const creationOff = policy.outfits.creation_enabled === false || !("generated_outfit_proposals" in rec6(contract.root));
       Object.assign(policy.outfits, OUTFIT_PART_POLICY, creationOff ? NO_CREATION_PART_POLICY : {});
     }
     if (policy.freeform && typeof policy.freeform === "object")
@@ -49122,11 +49964,11 @@ function applyOutfitPartPolicy(payload) {
     contract.inputDefaults.outfit_parts = OUTFIT_PARTS_INPUT_DEFAULT;
   return true;
 }
-function parseObject(text) {
-  if (!text.startsWith("{"))
+function parseObject(text5) {
+  if (!text5.startsWith("{"))
     return null;
   try {
-    const v = JSON.parse(text);
+    const v = JSON.parse(text5);
     return v && typeof v === "object" && !Array.isArray(v) ? v : null;
   } catch {
     return null;
@@ -49148,7 +49990,7 @@ function augmentV5AnalyzerMessages(messages, lookup) {
       return m;
     let partChanged = false;
     const content = m.content.map((part) => {
-      const p = rec5(part);
+      const p = rec6(part);
       if (p.type !== "text" || typeof p.text !== "string")
         return part;
       const payload = parseObject(p.text);
@@ -49177,8 +50019,8 @@ var FORM_REF = ["formRef", "form_ref"];
 var OUTFIT_ID = ["id", "outfitId", "outfit_id"];
 function eachOutfitHolder(illustration, visit) {
   const byActor = new Map;
-  for (const entry of arr2(rec5(illustration).actor_roster)) {
-    const r = rec5(entry);
+  for (const entry of arr2(rec6(illustration).actor_roster)) {
+    const r = rec6(entry);
     const actorId = str4(pick(r, ["actorId", "actor_id"]));
     if (actorId)
       byActor.set(actorId, str4(pick(r, CANDIDATE_KEY)));
@@ -49190,7 +50032,7 @@ function eachOutfitHolder(illustration, visit) {
       return;
     const o = node;
     const mine = str4(pick(o, CANDIDATE_KEY)) || byActor.get(str4(pick(o, ["actorId", "actor_id"]))) || owner;
-    if (rec5(o.outfit) === o.outfit)
+    if (rec6(o.outfit) === o.outfit)
       visit(o, mine);
     for (const [key, value] of Object.entries(o))
       if (key !== "outfit")
@@ -49204,14 +50046,14 @@ function repairOutfitProposals(reply, payload) {
   const forms = new Map;
   for (const list of [payload.actor_candidates, payload.actor_candidate_overlay, payload.appearance_catalog, payload.generated_appearance_catalog]) {
     for (const entry of arr2(list)) {
-      const key = str4(pick(rec5(entry), CANDIDATE_KEY)).toLowerCase();
+      const key = str4(pick(rec6(entry), CANDIDATE_KEY)).toLowerCase();
       if (!key)
         continue;
       const info = forms.get(key) ?? { refs: new Set, count: 0 };
-      const entryForms = arr2(rec5(entry).forms);
+      const entryForms = arr2(rec6(entry).forms);
       info.count = Math.max(info.count, entryForms.length);
       for (const form of entryForms)
-        for (const ref of [str4(rec5(form).formRef), str4(rec5(form).appearance)])
+        for (const ref of [str4(rec6(form).formRef), str4(rec6(form).appearance)])
           if (ref)
             info.refs.add(ref);
       forms.set(key, info);
@@ -49219,9 +50061,9 @@ function repairOutfitProposals(reply, payload) {
   }
   const newActors = new Map;
   for (const entry of arr2(reply.generated_actor_proposals)) {
-    const key = str4(pick(rec5(entry), CANDIDATE_KEY)).toLowerCase();
+    const key = str4(pick(rec6(entry), CANDIDATE_KEY)).toLowerCase();
     if (key)
-      newActors.set(key, rec5(entry));
+      newActors.set(key, rec6(entry));
   }
   const illustrations = arr2(reply.illustrations);
   const noCreationReason = eligible.size ? "this character may not get new outfits" : "the request allows no new outfits";
@@ -49231,7 +50073,7 @@ function repairOutfitProposals(reply, payload) {
   if (Array.isArray(proposals) && proposals.length) {
     const kept = [];
     for (const item of proposals) {
-      const p = rec5(item);
+      const p = rec6(item);
       if (p !== item) {
         kept.push(item);
         continue;
@@ -49241,9 +50083,9 @@ function repairOutfitProposals(reply, payload) {
       const owner = candidateKey.toLowerCase();
       if (!eligible.has(owner)) {
         const actor = newActors.get(owner);
-        const profile = actor ? rec5(actor.profile) : null;
-        const body = rec5(pick(p, PROPOSAL_BODY));
-        const moved = !!actor && !!profile && actor.profile === profile && !str4(rec5(profile.defaultOutfit).name) && !!str4(body.name);
+        const profile = actor ? rec6(actor.profile) : null;
+        const body = rec6(pick(p, PROPOSAL_BODY));
+        const moved = !!actor && !!profile && actor.profile === profile && !str4(rec6(profile.defaultOutfit).name) && !!str4(body.name);
         if (moved)
           profile.defaultOutfit = { name: str4(body.name), head: str4(body.head), top: str4(body.top), bottom: str4(body.bottom), legs: str4(body.legs), feet: str4(body.feet) };
         if (proposalKey)
@@ -49259,13 +50101,13 @@ function repairOutfitProposals(reply, payload) {
       let wearer = "";
       let sameActor = "";
       for (const illustration of illustrations) {
-        for (const entry of arr2(rec5(illustration).actor_roster)) {
-          const r = rec5(entry);
+        for (const entry of arr2(rec6(illustration).actor_roster)) {
+          const r = rec6(entry);
           const ref = str4(pick(r, FORM_REF));
           if (str4(pick(r, CANDIDATE_KEY)).toLowerCase() !== owner || !info.refs.has(ref))
             continue;
           sameActor ||= ref;
-          if (proposalKey && str4(pick(rec5(r.outfit), PROPOSAL_KEY)).toLowerCase() === proposalKey.toLowerCase())
+          if (proposalKey && str4(pick(rec6(r.outfit), PROPOSAL_KEY)).toLowerCase() === proposalKey.toLowerCase())
             wearer ||= ref;
         }
       }
@@ -49311,16 +50153,16 @@ function readV5Payload(messages) {
     const m = messages[i];
     if (m.role !== "user")
       continue;
-    const text = typeof m.content === "string" ? m.content : arr2(m.content).map((part) => typeof rec5(part).text === "string" ? rec5(part).text : "").join("");
-    const start = text.indexOf("{");
-    const payload = start >= 0 ? parseObject(text.slice(start)) : null;
+    const text5 = typeof m.content === "string" ? m.content : arr2(m.content).map((part) => typeof rec6(part).text === "string" ? rec6(part).text : "").join("");
+    const start = text5.indexOf("{");
+    const payload = start >= 0 ? parseObject(text5.slice(start)) : null;
     return payload && payload.response_contract ? payload : null;
   }
   return null;
 }
 function withOutfitAwareness(client, registry, onAugment, onRepair) {
   return {
-    async complete(config, messages, options) {
+    async complete(config2, messages, options) {
       let sent = messages;
       let sentOptions = options;
       if (registry.size) {
@@ -49339,8 +50181,8 @@ function withOutfitAwareness(client, registry, onAugment, onRepair) {
         if (partition)
           sentOptions = { ...options, cachePartition: partition };
       }
-      const result = await client.complete(config, sent, sentOptions);
-      const reply = rec5(result.parsed);
+      const result = await client.complete(config2, sent, sentOptions);
+      const reply = rec6(result.parsed);
       if (reply !== result.parsed || !Array.isArray(reply.generated_outfit_proposals) && !Array.isArray(reply.illustrations))
         return result;
       const payload = readV5Payload(messages);
@@ -49356,21 +50198,21 @@ function withOutfitAwareness(client, registry, onAugment, onRepair) {
   };
 }
 var PARTITION_HEADER = /^(?:STATIC|CURRENT) V5 [A-Z ]+\n/u;
-function readPartitionDoc(text) {
-  const header = PARTITION_HEADER.exec(text)?.[0] ?? "";
-  const payload = parseObject(text.slice(header.length));
+function readPartitionDoc(text5) {
+  const header = PARTITION_HEADER.exec(text5)?.[0] ?? "";
+  const payload = parseObject(text5.slice(header.length));
   return payload ? { header, payload } : null;
 }
 function augmentPartition(partition, lookup) {
-  const p = rec5(partition);
+  const p = rec6(partition);
   if (!Array.isArray(p.cacheSegments) || !Array.isArray(p.liveMessages))
     return null;
   const docs = [];
   const edited = new Set;
   const read = (m) => {
-    const message = rec5(m);
-    const doc = (text) => {
-      const d = typeof text === "string" ? readPartitionDoc(text) : null;
+    const message = rec6(m);
+    const doc = (text5) => {
+      const d = typeof text5 === "string" ? readPartitionDoc(text5) : null;
       if (d)
         docs.push(d);
       return d;
@@ -49384,14 +50226,14 @@ function augmentPartition(partition, lookup) {
     if (!Array.isArray(message.content))
       return () => m;
     const parts = message.content.map((part) => {
-      const r = rec5(part);
+      const r = rec6(part);
       return { part, d: r.type === "text" ? doc(r.text) : null };
     });
-    return () => parts.some(({ d }) => d && edited.has(d)) ? { ...message, content: parts.map(({ part, d }) => d && edited.has(d) ? { ...rec5(part), text: d.header + JSON.stringify(d.payload) } : part) } : m;
+    return () => parts.some(({ d }) => d && edited.has(d)) ? { ...message, content: parts.map(({ part, d }) => d && edited.has(d) ? { ...rec6(part), text: d.header + JSON.stringify(d.payload) } : part) } : m;
   };
   const segments = p.cacheSegments.map((segment) => {
-    const s = rec5(segment);
-    return { s, writes: Array.isArray(s.messages) ? s.messages.map(read) : null };
+    const s3 = rec6(segment);
+    return { s: s3, writes: Array.isArray(s3.messages) ? s3.messages.map(read) : null };
   });
   const live = p.liveMessages.map(read);
   for (const d of docs) {
@@ -49407,13 +50249,13 @@ function augmentPartition(partition, lookup) {
       edited.add(d);
   return {
     ...p,
-    cacheSegments: segments.map(({ s, writes }) => writes ? { ...s, messages: writes.map((w) => w()) } : s),
+    cacheSegments: segments.map(({ s: s3, writes }) => writes ? { ...s3, messages: writes.map((w) => w()) } : s3),
     liveMessages: live.map((w) => w())
   };
 }
 
 // src/backend/pipeline/form-awareness.ts
-var rec6 = (v) => v && typeof v === "object" && !Array.isArray(v) ? v : {};
+var rec7 = (v) => v && typeof v === "object" && !Array.isArray(v) ? v : {};
 var arr3 = (v) => Array.isArray(v) ? v : [];
 var str5 = (v) => typeof v === "string" ? v.trim() : "";
 var pick2 = (r, keys) => {
@@ -49425,23 +50267,23 @@ var pick2 = (r, keys) => {
 var MAX_FORMS_PER_OWNER = 12;
 var MAX_LABEL = 80;
 var OUTFIT_PARTS4 = ["head", "top", "bottom", "legs", "feet"];
-function readFormOwners(context) {
-  const ctx = rec6(context);
+function readFormOwners(context2) {
+  const ctx = rec7(context2);
   const owners = new Map;
   const personaKey = str5(ctx.personaPromptKey);
   const labels = new Map;
   for (const list of [ctx.actorCandidates, ctx.personaCandidates, ctx.v5PersonaCatalogCandidates])
-    for (const c of arr3(list).map(rec6))
-      for (const f of arr3(c.appearanceForms).map(rec6))
+    for (const c of arr3(list).map(rec7))
+      for (const f of arr3(c.appearanceForms).map(rec7))
         labels.set(`${str5(c.key)}\x00${str5(f.formId)}`, str5(f.label));
   let bindings = {};
   try {
-    bindings = rec6(buildV5CandidateBindings(ctx, null));
+    bindings = rec7(exports_v5.buildV5CandidateBindings(ctx, null));
   } catch {
     return owners;
   }
-  const sourceKeys = rec6(bindings.sourceKeyByCandidateKey);
-  for (const r of arr3(bindings.response).map(rec6)) {
+  const sourceKeys = rec7(bindings.sourceKeyByCandidateKey);
+  for (const r of arr3(bindings.response).map(rec7)) {
     const candidateKey = str5(r.candidateKey);
     const source = str5(sourceKeys[candidateKey]) || str5(arr3(r.identityReferences)[0]);
     const identityKey = source === "__persona__" ? personaKey : source;
@@ -49450,13 +50292,13 @@ function readFormOwners(context) {
     owners.set(candidateKey.toLowerCase(), {
       candidateKey,
       identityKey,
-      forms: arr3(r.appearanceForms).map(rec6).map((f) => ({ formId: str5(f.formId), formRef: str5(f.formRef), label: labels.get(`${source}\x00${str5(f.formId)}`) || labels.get(`${identityKey}\x00${str5(f.formId)}`) || str5(f.label) }))
+      forms: arr3(r.appearanceForms).map(rec7).map((f) => ({ formId: str5(f.formId), formRef: str5(f.formRef), label: labels.get(`${source}\x00${str5(f.formId)}`) || labels.get(`${identityKey}\x00${str5(f.formId)}`) || str5(f.label) }))
     });
   }
   return owners;
 }
-function createRunFormWatch(context, options) {
-  return { owners: readFormOwners(context), created: options.created ?? [], allowProposals: options.allowProposals, proposals: [], rejected: [], stopped: false, stop: options.stop };
+function createRunFormWatch(context2, options) {
+  return { owners: readFormOwners(context2), created: options.created ?? [], allowProposals: options.allowProposals, proposals: [], rejected: [], stopped: false, stop: options.stop };
 }
 
 class FormWatchRegistry {
@@ -49473,7 +50315,7 @@ class FormWatchRegistry {
     return this.active.length;
   }
   match(payload) {
-    const keys = arr3(payload.actor_candidates).map((c) => str5(rec6(c).candidateKey).toLowerCase()).filter(Boolean);
+    const keys = arr3(payload.actor_candidates).map((c) => str5(rec7(c).candidateKey).toLowerCase()).filter(Boolean);
     if (!keys.length)
       return;
     return this.active.find((watch) => keys.every((k) => watch.owners.has(k)));
@@ -49497,8 +50339,8 @@ var FORM_PROPOSALS_ROOT = Object.freeze({
 function isDecidingRequest(payload) {
   if (str5(payload.analysis_stage) === "detail")
     return false;
-  const contract = rec6(payload.response_contract);
-  return Array.isArray(rec6(contract.root).itemFields) && rec6(contract.analysis_policy).actors !== undefined && Array.isArray(payload.actor_candidates);
+  const contract = rec7(payload.response_contract);
+  return Array.isArray(rec7(contract.root).itemFields) && rec7(contract.analysis_policy).actors !== undefined && Array.isArray(payload.actor_candidates);
 }
 function createdFormsNote(watch) {
   const lines = watch.created.flatMap((c) => {
@@ -49509,17 +50351,17 @@ function createdFormsNote(watch) {
   return lines.length ? `These forms were just created for the lasting body change this message states (${lines.join("; ")}). Select that formRef for the Actor in every scene after the change, and the earlier form only for a scene before it.` : "";
 }
 function applyFormPolicy(payload, watch) {
-  const contract = rec6(payload.response_contract);
+  const contract = rec7(payload.response_contract);
   if (contract !== payload.response_contract)
     return false;
-  const policy = rec6(contract.analysis_policy);
+  const policy = rec7(contract.analysis_policy);
   const actors = policy.actors;
   if (contract.analysis_policy !== policy || !actors || typeof actors !== "object" || Array.isArray(actors))
     return false;
   let changed = false;
   if (watch.allowProposals) {
     actors.form_changes = FORM_CHANGE_POLICY;
-    const root = rec6(contract.root);
+    const root = rec7(contract.root);
     if (contract.root === root && Array.isArray(root.itemFields) && !root.itemFields.includes("form_proposals")) {
       root.itemFields = ["form_proposals", ...root.itemFields];
       root.form_proposals = FORM_PROPOSALS_ROOT;
@@ -49533,11 +50375,11 @@ function applyFormPolicy(payload, watch) {
   }
   return changed;
 }
-function parseObject2(text) {
-  if (!text.startsWith("{"))
+function parseObject2(text5) {
+  if (!text5.startsWith("{"))
     return null;
   try {
-    const v = JSON.parse(text);
+    const v = JSON.parse(text5);
     return v && typeof v === "object" && !Array.isArray(v) ? v : null;
   } catch {
     return null;
@@ -49548,23 +50390,23 @@ function readAnalyzerPayload(messages) {
     const m = messages[i];
     if (m.role !== "user")
       continue;
-    const text = typeof m.content === "string" ? m.content : arr3(m.content).map((part) => typeof rec6(part).text === "string" ? rec6(part).text : "").join("");
-    const start = text.indexOf("{");
-    const payload = start >= 0 ? parseObject2(text.slice(start)) : null;
+    const text5 = typeof m.content === "string" ? m.content : arr3(m.content).map((part) => typeof rec7(part).text === "string" ? rec7(part).text : "").join("");
+    const start = text5.indexOf("{");
+    const payload = start >= 0 ? parseObject2(text5.slice(start)) : null;
     return payload && payload.response_contract ? payload : null;
   }
   return null;
 }
 var PARTITION_HEADER2 = /^(?:STATIC|CURRENT) V5 [A-Z ]+\n/u;
 function editContractTexts(message, edit) {
-  const m = rec6(message);
+  const m = rec7(message);
   if (m.role !== "user")
     return message;
-  const editText = (text) => {
-    if (typeof text !== "string")
+  const editText = (text5) => {
+    if (typeof text5 !== "string")
       return null;
-    const header = PARTITION_HEADER2.exec(text)?.[0] ?? "";
-    const payload = parseObject2(text.slice(header.length));
+    const header = PARTITION_HEADER2.exec(text5)?.[0] ?? "";
+    const payload = parseObject2(text5.slice(header.length));
     return payload && payload.response_contract && edit(payload) ? header + JSON.stringify(payload) : null;
   };
   if (typeof m.content === "string") {
@@ -49575,7 +50417,7 @@ function editContractTexts(message, edit) {
     return message;
   let changed = false;
   const content = m.content.map((part) => {
-    const p = rec6(part);
+    const p = rec7(part);
     const next = p.type === "text" ? editText(p.text) : null;
     if (next === null)
       return part;
@@ -49589,7 +50431,7 @@ function readFormProposals(reply, watch, rejected = []) {
   const out = [];
   const seen = new Set;
   for (const raw of arr3(pick2(reply, ["form_proposals", "formProposals"]))) {
-    const p = rec6(raw);
+    const p = rec7(raw);
     const candidateKey = str5(pick2(p, ["candidateKey", "candidate_key"]));
     const owner = watch.owners.get(candidateKey.toLowerCase());
     const label = str5(pick2(p, ["formLabel", "form_label", "label"])).slice(0, MAX_LABEL);
@@ -49605,17 +50447,17 @@ function readFormProposals(reply, watch, rejected = []) {
       rejected.push(`${owner.candidateKey}: no usable form label`);
       continue;
     }
-    const copy = rec6(pick2(p, ["copyFrom", "copy_from"]));
+    const copy = rec7(pick2(p, ["copyFrom", "copy_from"]));
     const copyOwner = watch.owners.get(str5(pick2(copy, ["candidateKey", "candidate_key"])).toLowerCase());
     const copyRef = str5(pick2(copy, ["formRef", "form_ref"]));
     const copyForm = copyOwner ? copyOwner.forms.find((f) => f.formRef === copyRef) ?? (copyOwner.forms.length === 1 || !copyRef ? copyOwner.forms[0] : undefined) : undefined;
-    const groups = rec6(pick2(p, ["basePromptGroups", "base_prompt_groups"]));
+    const groups = rec7(pick2(p, ["basePromptGroups", "base_prompt_groups"]));
     const hasTags = Object.values(groups).some((v) => Array.isArray(v) ? v.some((t) => str5(t)) : !!str5(v));
     if (!hasTags && !(copyOwner && copyForm && copyOwner.candidateKey !== owner.candidateKey)) {
       rejected.push(`${owner.candidateKey}: "${label}" has neither body tags nor a character to copy`);
       continue;
     }
-    const outfit = rec6(pick2(p, ["defaultOutfit", "default_outfit"]));
+    const outfit = rec7(pick2(p, ["defaultOutfit", "default_outfit"]));
     const parts = Object.fromEntries(OUTFIT_PARTS4.flatMap((part) => str5(outfit[part]) ? [[part, str5(outfit[part])]] : []));
     const sex = str5(p.sex).toLowerCase();
     seen.add(owner.candidateKey);
@@ -49637,28 +50479,28 @@ function formRestartAbort() {
 }
 function withFormAwareness(client, registry, onProposals) {
   return {
-    async complete(config, messages, options) {
+    async complete(config2, messages, options) {
       const payload = registry.size ? readAnalyzerPayload(messages) : null;
       const watch = payload && isDecidingRequest(payload) ? registry.match(payload) : undefined;
       if (!watch || !watch.allowProposals && !watch.created.length)
-        return client.complete(config, messages, options);
+        return client.complete(config2, messages, options);
       const edit = (p) => applyFormPolicy(p, watch);
       const sent = messages.map((m) => editContractTexts(m, edit));
-      const partition = rec6(options?.cachePartition);
+      const partition = rec7(options?.cachePartition);
       const hasPartition = Array.isArray(partition.cacheSegments) && Array.isArray(partition.liveMessages);
       const sentOptions = hasPartition ? {
         ...options,
         cachePartition: {
           ...partition,
           cacheSegments: arr3(partition.cacheSegments).map((segment) => {
-            const s = rec6(segment);
-            return Array.isArray(s.messages) ? { ...s, messages: s.messages.map((m) => editContractTexts(m, edit)) } : segment;
+            const s3 = rec7(segment);
+            return Array.isArray(s3.messages) ? { ...s3, messages: s3.messages.map((m) => editContractTexts(m, edit)) } : segment;
           }),
           liveMessages: arr3(partition.liveMessages).map((m) => editContractTexts(m, edit))
         }
       } : options;
-      const result = await client.complete(config, sent, sentOptions);
-      const reply = rec6(result.parsed);
+      const result = await client.complete(config2, sent, sentOptions);
+      const reply = rec7(result.parsed);
       if (reply !== result.parsed || pick2(reply, ["form_proposals", "formProposals"]) === undefined)
         return result;
       const declared = arr3(pick2(reply, ["form_proposals", "formProposals"]));
@@ -49677,14 +50519,14 @@ function withFormAwareness(client, registry, onProposals) {
   };
 }
 function addProposedForm(collection, proposal, copied) {
-  const current = normalizeFormCollection(collection);
-  const existing = current.forms.find((f) => f.label.trim().toLowerCase() === proposal.label.toLowerCase());
+  const current2 = normalizeFormCollection(collection);
+  const existing = current2.forms.find((f) => f.label.trim().toLowerCase() === proposal.label.toLowerCase());
   if (existing)
-    return { collection: current, formId: existing.id, label: existing.label, added: false };
-  if (current.forms.length >= MAX_FORMS_PER_OWNER)
+    return { collection: current2, formId: existing.id, label: existing.label, added: false };
+  if (current2.forms.length >= MAX_FORMS_PER_OWNER)
     return null;
   const description = `Added automatically from the story${proposal.evidence ? `: ${proposal.evidence}` : "."}`;
-  const added = addForm(current, { label: proposal.label, description, humanlike: copied ? copied.humanlike : proposal.humanlike, gender: proposal.sex !== "unknown" ? proposal.sex : copied?.gender ?? "unknown" });
+  const added = addForm(current2, { label: proposal.label, description, humanlike: copied ? copied.humanlike : proposal.humanlike, gender: proposal.sex !== "unknown" ? proposal.sex : copied?.gender ?? "unknown" });
   if (!added.formId)
     return null;
   const hasTags = Object.keys(proposal.basePromptGroups).length > 0;
@@ -49706,14 +50548,14 @@ function addProposedForm(collection, proposal, copied) {
 
 // src/backend/pipeline/form-save.ts
 var isPersona = (identityKey) => identityKey.startsWith(PERSONA_PROMPT_KEY_PREFIX);
-async function loadForms(services, restart, identityKey) {
+async function loadForms(services2, restart, identityKey) {
   if (isPersona(identityKey)) {
-    const config = await services.storage.loadConfig();
-    return resolvePersonaForms(normalizePersonaSettings(config.characterPrompt.personaSettings), config.characterPrompt.personaGender, identityKey.slice(PERSONA_PROMPT_KEY_PREFIX.length));
+    const config2 = await services2.storage.loadConfig();
+    return resolvePersonaForms(normalizePersonaSettings(config2.characterPrompt.personaSettings), config2.characterPrompt.personaGender, identityKey.slice(PERSONA_PROMPT_KEY_PREFIX.length));
   }
-  return currentForms(await services.storage.loadCharacterDocument(restart.documentOf(identityKey)), identityKey);
+  return currentForms(await services2.storage.loadCharacterDocument(restart.documentOf(identityKey)), identityKey);
 }
-async function saveProposedForms(services, restart) {
+async function saveProposedForms(services2, restart) {
   const created = [];
   const skipped = [...restart.rejected];
   for (const proposal of restart.proposals) {
@@ -49725,7 +50567,7 @@ async function saveProposedForms(services, restart) {
     if (proposal.copyFrom) {
       const source = restart.owners.get(proposal.copyFrom.candidateKey.toLowerCase());
       const formId = source?.forms.find((f) => f.formRef === proposal.copyFrom.formRef)?.formId;
-      copied = source && formId ? (await loadForms(services, restart, source.identityKey)).forms.find((f) => f.id === formId) : undefined;
+      copied = source && formId ? (await loadForms(services2, restart, source.identityKey)).forms.find((f) => f.id === formId) : undefined;
       if (!copied && !Object.keys(proposal.basePromptGroups).length) {
         skipped.push(`${ownerName}: "${proposal.label}" copies a form that could not be read`);
         continue;
@@ -49734,16 +50576,16 @@ async function saveProposedForms(services, restart) {
     let result = null;
     if (isPersona(owner.identityKey)) {
       const personaId = owner.identityKey.slice(PERSONA_PROMPT_KEY_PREFIX.length);
-      await services.storage.updateConfig((config) => {
-        const settings = normalizePersonaSettings(config.characterPrompt.personaSettings);
-        result = addProposedForm(resolvePersonaForms(settings, config.characterPrompt.personaGender, personaId), proposal, copied);
+      await services2.storage.updateConfig((config2) => {
+        const settings = normalizePersonaSettings(config2.characterPrompt.personaSettings);
+        result = addProposedForm(resolvePersonaForms(settings, config2.characterPrompt.personaGender, personaId), proposal, copied);
         if (!result?.added)
-          return config;
+          return config2;
         const profile = { ...settings.profiles[personaId] ?? {}, forms: result.collection };
-        return { ...config, characterPrompt: { ...config.characterPrompt, personaSettings: { ...settings, profiles: { ...settings.profiles, [personaId]: profile } } } };
+        return { ...config2, characterPrompt: { ...config2.characterPrompt, personaSettings: { ...settings, profiles: { ...settings.profiles, [personaId]: profile } } } };
       });
     } else {
-      await services.storage.updateCharacterDocument(restart.documentOf(owner.identityKey), (doc) => {
+      await services2.storage.updateCharacterDocument(restart.documentOf(owner.identityKey), (doc) => {
         result = addProposedForm(currentForms(doc, owner.identityKey), proposal, copied);
         const added = result;
         return added?.added ? withForms(doc, owner.identityKey, () => added.collection) : doc;
@@ -50187,7 +51029,7 @@ function tC2(e) {
       }
   };
   i(o), o.status !== undefined && (o.status !== "inactive" && r("raw.status", "Legacy status must be 'inactive'."), delete o.status);
-  const s = (g, b) => {
+  const s3 = (g, b) => {
     if (g === null)
       return null;
     const v = [], x = (I, S) => S.split(",").map((A) => A.trim()).filter(Boolean).forEach((A) => v.push([I, A])), w = (I, S) => {
@@ -50213,7 +51055,7 @@ function tC2(e) {
     };
     return w(g, b), v;
   }, c = (g, b, v) => {
-    g[b] !== undefined && (g[b] = s(g[b], `${v}.${b}`));
+    g[b] !== undefined && (g[b] = s3(g[b], `${v}.${b}`));
   }, l = (g) => Array.isArray(g) && g.length === 1 ? l(g[0]) : typeof g != "string" ? g : g === "female" || g === "male" ? { gender: g } : ["current", "actor", "persona", "bound_source", "bound_target"].includes(g) ? { slot: g } : g, d = (g, b) => {
     if (sn3(g)) {
       g.actor !== undefined && (g.actor = l(g.actor));
@@ -50228,7 +51070,7 @@ function tC2(e) {
             v === "option" && x === "$match" || (w !== "*" && typeof w == "string" || v === "option" && sn3(w)) && (g[v][x] = [w]);
       if (sn3(g.prompt))
         for (const [v, x] of Object.entries(g.prompt))
-          v !== "$match" && x !== "*" && (g.prompt[v] = s(x, `${b}.prompt.${v}`));
+          v !== "$match" && x !== "*" && (g.prompt[v] = s3(x, `${b}.prompt.${v}`));
       for (const v of ["not", "continuity"])
         g[v] !== undefined && d(g[v], `${b}.${v}`);
     }
@@ -51275,17 +52117,17 @@ function Bs2(e, t, r, n) {
   if (e === undefined && Wf2(t) && Wf2(r) && (e = {}), Array.isArray(e) && Array.isArray(t) && Array.isArray(r)) {
     const a = n && [...e, ...t, ...r].map(n);
     if (n && a?.every(Boolean) && [e, t, r].every((o) => new Set(o.map(n)).size === o.length)) {
-      const o = new Map(e.map((d) => [n(d), d])), i = new Map(r.map((d) => [n(d), d])), s = t.flatMap((d) => {
+      const o = new Map(e.map((d) => [n(d), d])), i = new Map(r.map((d) => [n(d), d])), s3 = t.flatMap((d) => {
         const u = n(d);
         return o.has(u) && !i.has(u) && JSON.stringify(o.get(u)) === JSON.stringify(d) ? [] : [o.has(u) && i.has(u) ? Bs2(o.get(u), d, i.get(u), n) : structuredClone(d)];
       }), c = new Set(t.map(n));
-      s.push(...r.filter((d) => !o.has(n(d)) && !c.has(n(d))));
+      s3.push(...r.filter((d) => !o.has(n(d)) && !c.has(n(d))));
       const l = e.map(n).filter((d) => c.has(d));
       if (JSON.stringify(l) === JSON.stringify(t.slice(0, l.length).map(n))) {
-        const d = new Map(s.map((u) => [n(u), u]));
-        return [...r.flatMap((u) => d.has(n(u)) ? [d.get(n(u))] : []), ...s.filter((u) => !i.has(n(u)))];
+        const d = new Map(s3.map((u) => [n(u), u]));
+        return [...r.flatMap((u) => d.has(n(u)) ? [d.get(n(u))] : []), ...s3.filter((u) => !i.has(n(u)))];
       }
-      return s;
+      return s3;
     }
     return structuredClone(t);
   }
@@ -51308,8 +52150,8 @@ function Nd2(e, t, r, n) {
   if (a(e, t) || a(e, r) || a(t, r))
     return false;
   if (e === undefined && Wf2(t) && Wf2(r) && (e = {}), Array.isArray(e) && Array.isArray(t) && Array.isArray(r) && n && [...e, ...t, ...r].every((o) => n(o))) {
-    const o = new Map(e.map((c) => [n(c), c])), i = new Map(r.map((c) => [n(c), c])), s = new Map(t.map((c) => [n(c), c]));
-    return [...new Set([...o.keys(), ...s.keys()])].some((c) => Nd2(o.get(c), s.get(c), i.get(c), n));
+    const o = new Map(e.map((c) => [n(c), c])), i = new Map(r.map((c) => [n(c), c])), s3 = new Map(t.map((c) => [n(c), c]));
+    return [...new Set([...o.keys(), ...s3.keys()])].some((c) => Nd2(o.get(c), s3.get(c), i.get(c), n));
   }
   return Wf2(e) && Wf2(t) && Wf2(r) ? [...new Set([...Object.keys(e), ...Object.keys(t)])].some((o) => Nd2(e[o], t[o], r[o], n)) : true;
 }
@@ -51386,7 +52228,7 @@ function uO3(e) {
     const a = wh3(r);
     if (!a || !Array.isArray(n))
       continue;
-    const o = new Set(n.map(wh3).filter((s) => zAe3.has(s))), i = Gf3.filter((s) => o.has(s));
+    const o = new Set(n.map(wh3).filter((s3) => zAe3.has(s3))), i = Gf3.filter((s3) => o.has(s3));
     i.length && (t[a] = [...i]);
   }
   return t;
@@ -51451,9 +52293,9 @@ var vL3 = new Set(bL3);
 function yL3(e, t, r, n) {
   if (!e.otherOrder?.length)
     return [...t];
-  const a = new Map(e.otherOrder.map((s, c) => [s, c])), o = t.filter((s) => vL3.has(r(s))).sort((s, c) => (a.get(n(s)) ?? 1 / 0) - (a.get(n(c)) ?? 1 / 0));
+  const a = new Map(e.otherOrder.map((s3, c) => [s3, c])), o = t.filter((s3) => vL3.has(r(s3))).sort((s3, c) => (a.get(n(s3)) ?? 1 / 0) - (a.get(n(c)) ?? 1 / 0));
   let i = 0;
-  return t.map((s) => vL3.has(r(s)) ? o[i++] : s);
+  return t.map((s3) => vL3.has(r(s3)) ? o[i++] : s3);
 }
 function Ph3(e, t = "female") {
   const r = LO3(e).toLocaleLowerCase();
@@ -51495,11 +52337,11 @@ function dEe3(e, t, r, n, a = false, o = true) {
     return i;
   if (e.mode === "freeform")
     return o ? i.slice(0, CZ3(e)) : i;
-  const s = new Map((e.options ?? []).flatMap((l) => {
+  const s3 = new Map((e.options ?? []).flatMap((l) => {
     const d = xy3(l.id), u = xy3(l.prompt), m = [];
     return d && m.push([d, l]), u && m.push([u, l]), m;
   })), c = i.flatMap((l) => {
-    const d = s.get(l);
+    const d = s3.get(l);
     return d ? r && d.genders?.length && !d.genders.includes(r) ? [] : n && d.evidence_modes?.length && !d.evidence_modes.includes(n) ? [] : [xy3(d.prompt ?? d.id)] : [];
   });
   return o ? c.slice(0, CZ3(e)) : c;
@@ -51539,7 +52381,7 @@ function Mc3(e, t) {
   const r = Rc3(e, { gender: t, allowPromptFragments: true }), n = [];
   for (const o of c23) {
     const i = xL3.get(o);
-    !i || !OZ3(i, t) || n.push(...mEe3(i, r[o] ?? [], t, true).map((s) => ({ fieldId: o, value: s })));
+    !i || !OZ3(i, t) || n.push(...mEe3(i, r[o] ?? [], t, true).map((s3) => ({ fieldId: o, value: s3 })));
   }
   n.push(...(r.custom ?? []).map((o) => ({ fieldId: "custom", value: o })));
   const a = yL3(r, n, (o) => o.fieldId, (o) => o.value).map((o) => o.value);
@@ -51613,7 +52455,7 @@ function kEe3(e, t, r) {
   return n || (Ch3(e || t).split(/[\\/.]/g).at(-1)?.toLowerCase() ?? "");
 }
 function cn3(e) {
-  const t = Array.isArray(e) ? e : [], r = KZ3(e), n = typeof e == "string" ? e : "", a = Ch3(r.name ?? t[0]), o = Ch3(r.key ?? t[1] ?? n), i = KZ3(r.characterTarget ?? r.character_target), s = Ch3(i.chaId ?? i.cha_id), c = Number(i.indexHint ?? i.index_hint);
+  const t = Array.isArray(e) ? e : [], r = KZ3(e), n = typeof e == "string" ? e : "", a = Ch3(r.name ?? t[0]), o = Ch3(r.key ?? t[1] ?? n), i = KZ3(r.characterTarget ?? r.character_target), s3 = Ch3(i.chaId ?? i.cha_id), c = Number(i.indexHint ?? i.index_hint);
   return {
     name: a,
     key: o,
@@ -51622,7 +52464,7 @@ function cn3(e) {
     moduleId: Ch3(r.moduleId ?? r.module_id),
     moduleName: Ch3(r.moduleName ?? r.module_name),
     ...Number.isInteger(Number(r.characterIndex ?? r.character_index)) ? { characterIndex: Number(r.characterIndex ?? r.character_index) } : {},
-    ...s ? { characterTarget: { chaId: s, ...Number.isInteger(c) && c >= 0 ? { indexHint: c } : {} } } : {},
+    ...s3 ? { characterTarget: { chaId: s3, ...Number.isInteger(c) && c >= 0 ? { indexHint: c } : {} } } : {},
     ..."cropReference" in r || "crop_reference" in r ? { cropReference: r.cropReference ?? r.crop_reference } : {}
   };
 }
@@ -51654,19 +52496,19 @@ function YEe3(e) {
   return !e.name || fi3(e) !== "original" ? null : { kind: "original", name: e.name, extension: e.extension, sourceType: e.sourceType, moduleName: e.moduleName };
 }
 function ZEe3(e, t = {}) {
-  const r = cn3(e), n = r.key ? r : null, a = jL3(t.runtimeOwner) || "current-owner", o = jL3(t.semanticId) || "reference", i = ZZ3({ runtimeOwner: a, semanticId: o }), s = fi3(r), c = n ? {
+  const r = cn3(e), n = r.key ? r : null, a = jL3(t.runtimeOwner) || "current-owner", o = jL3(t.semanticId) || "reference", i = ZZ3({ runtimeOwner: a, semanticId: o }), s3 = fi3(r), c = n ? {
     kind: "local-asset",
     bindingKey: i,
     runtimeOwner: a,
     semanticId: o,
     assetKey: n.key,
     ...n.cropReference === undefined ? {} : { cropReference: n.cropReference }
-  } : null, l = n && s !== "original" ? {
+  } : null, l = n && s3 !== "original" ? {
     kind: "generated-image",
     bindingKey: i,
     runtimeOwner: a,
     semanticId: o,
-    generatedKind: s,
+    generatedKind: s3,
     assetKey: n.key
   } : null;
   return { asset: n, originalLocator: YEe3(r), localBinding: c, artifactBinding: l };
@@ -51785,7 +52627,7 @@ function JQ3(e) {
 function pRe3(e, t, r, n) {
   const a = Em3(e), o = cE3(Sn3(a.id ?? a.outfitId ?? a.outfit_id)), i = o && !n.has(o) ? o : o ? lE3(`${o}_copy`, n) : r === 0 ? YL3(t, n) : Sw3(t, a.label ?? a.name ?? `outfit-${r + 1}`, n);
   n.add(i);
-  const s = {
+  const s3 = {
     ...Nh3(a),
     id: i,
     label: Sn3(a.label ?? a.name) || (r === 0 ? "기본 의상" : `의상 ${r + 1}`),
@@ -51797,15 +52639,15 @@ function pRe3(e, t, r, n) {
     legs: Sn3(a.legs),
     feet: Sn3(a.feet)
   };
-  return delete s.outfitId, delete s.outfit_id, delete s.name, delete s.candidate_enabled, s;
+  return delete s3.outfitId, delete s3.outfit_id, delete s3.name, delete s3.candidate_enabled, s3;
 }
 function mRe3(e, t, r, n, a) {
-  const o = Em3(e), i = Ph3(o.gender, a), s = (Array.isArray(o.outfits) ? o.outfits : []).map((m, p) => pRe3(m, t, p, n));
-  if (!s.length) {
+  const o = Em3(e), i = Ph3(o.gender, a), s3 = (Array.isArray(o.outfits) ? o.outfits : []).map((m, p) => pRe3(m, t, p, n));
+  if (!s3.length) {
     const m = JL3(YL3(t, n));
-    n.add(m.id), s.push(m);
+    n.add(m.id), s3.push(m);
   }
-  const c = cE3(o.defaultOutfitId ?? o.default_outfit_id), l = s.some((m) => m.id === c) ? c : s[0].id, d = s.findIndex((m) => m.id === l), u = d > 0 ? [s[d], ...s.filter((m, p) => p !== d)] : s;
+  const c = cE3(o.defaultOutfitId ?? o.default_outfit_id), l = s3.some((m) => m.id === c) ? c : s3[0].id, d = s3.findIndex((m) => m.id === l), u = d > 0 ? [s3[d], ...s3.filter((m, p) => p !== d)] : s3;
   return {
     id: t,
     label: Sn3(o.label ?? o.name) || (t === "form_default" ? "기본" : `폼 ${r}`),
@@ -51820,14 +52662,14 @@ function mRe3(e, t, r, n, a) {
   };
 }
 function aa3(e, t = {}) {
-  const r = Em3(e), n = t.fallbackGender ?? "female", a = Array.isArray(r.forms) ? r.forms : [], o = WL3(r.defaultFormId ?? r.default_form_id, "form"), i = a.length ? a : [{}], s = [], c = new Set, l = new Set;
+  const r = Em3(e), n = t.fallbackGender ?? "female", a = Array.isArray(r.forms) ? r.forms : [], o = WL3(r.defaultFormId ?? r.default_form_id, "form"), i = a.length ? a : [{}], s3 = [], c = new Set, l = new Set;
   for (const [d, u] of i.entries()) {
     const m = Em3(u), p = cE3(m.id) === "form_default" && !c.has("form_default") || !a.length && d === 0 ? Dc3 : WQ3(m.label ?? m.name ?? `form-${d + 1}`, c, m.id);
-    c.add(p), s.push(mRe3(m, p, d + 1, l, n));
+    c.add(p), s3.push(mRe3(m, p, d + 1, l, n));
   }
   return {
-    defaultFormId: s.some((d) => d.id === o) ? o : s.some((d) => d.id === "form_default") ? Dc3 : s[0].id,
-    forms: s
+    defaultFormId: s3.some((d) => d.id === o) ? o : s3.some((d) => d.id === "form_default") ? Dc3 : s3[0].id,
+    forms: s3
   };
 }
 function YQ3(e) {
@@ -51861,7 +52703,7 @@ function _y2(e, t, r) {
   const a = e.forms[n], o = Object.hasOwn(r, "label") ? Sn3(r.label) : a.label;
   if (!o)
     return e;
-  const i = Object.hasOwn(r, "gender") ? Ph3(r.gender, a.gender) : a.gender, s = {
+  const i = Object.hasOwn(r, "gender") ? Ph3(r.gender, a.gender) : a.gender, s3 = {
     ...a,
     label: o,
     description: Object.hasOwn(r, "description") ? Sn3(r.description) : a.description,
@@ -51871,29 +52713,29 @@ function _y2(e, t, r) {
     negativePrompt: Object.hasOwn(r, "negativePrompt") ? String(r.negativePrompt ?? "") : a.negativePrompt,
     reference: Object.hasOwn(r, "reference") ? JQ3(r.reference) : a.reference
   };
-  return { ...e, forms: e.forms.map((c, l) => l === n ? s : c) };
+  return { ...e, forms: e.forms.map((c, l) => l === n ? s3 : c) };
 }
 function bRe2(e, t, r) {
   return aa3(e).forms.find((n) => n.id === Sn3(t))?.outfits.find((n) => n.id === Sn3(r)) ?? null;
 }
 function Rh2(e, t, r, n) {
-  const a = aa3(e), o = Sn3(t), i = Sn3(r), s = a.forms.findIndex((p) => p.id === o);
-  if (s < 0)
+  const a = aa3(e), o = Sn3(t), i = Sn3(r), s3 = a.forms.findIndex((p) => p.id === o);
+  if (s3 < 0)
     return a;
-  const c = a.forms[s], l = c.outfits.findIndex((p) => p.id === i);
+  const c = a.forms[s3], l = c.outfits.findIndex((p) => p.id === i);
   if (l < 0)
     return a;
   const d = c.outfits[l], u = Object.hasOwn(n, "label") && Sn3(n.label) || d.label, m = { ...d, ...Nh3(n), id: d.id, label: u };
   return aa3({
     ...a,
-    forms: a.forms.map((p, g) => g === s ? { ...p, outfits: p.outfits.map((b, v) => v === l ? m : b) } : p)
+    forms: a.forms.map((p, g) => g === s3 ? { ...p, outfits: p.outfits.map((b, v) => v === l ? m : b) } : p)
   });
 }
 function tee2(e, t, r = {}) {
   const n = aa3(e), a = Sn3(t), o = n.forms.findIndex((p) => p.id === a);
   if (o < 0)
     return { collection: n, outfitId: "" };
-  const i = n.forms[o], s = i.outfits.findIndex((p) => p.id === i.defaultOutfitId), c = i.outfits[s];
+  const i = n.forms[o], s3 = i.outfits.findIndex((p) => p.id === i.defaultOutfitId), c = i.outfits[s3];
   if (!c || !KO3(c))
     return { collection: n, outfitId: "" };
   const l = new Set(n.forms.flatMap((p) => p.outfits.map((g) => g.id)));
@@ -51902,7 +52744,7 @@ function tee2(e, t, r = {}) {
   return {
     collection: aa3({
       ...n,
-      forms: n.forms.map((p, g) => g === o ? { ...p, defaultOutfitId: u, outfits: p.outfits.map((b, v) => v === s ? m : b) } : p)
+      forms: n.forms.map((p, g) => g === o ? { ...p, defaultOutfitId: u, outfits: p.outfits.map((b, v) => v === s3 ? m : b) } : p)
     }),
     outfitId: u
   };
@@ -51934,24 +52776,24 @@ function l72(e, t, r) {
   };
 }
 function N22(e, t, r) {
-  const n = Ss2(e), a = (i, s, c) => {
+  const n = Ss2(e), a = (i, s3, c) => {
     const l = { ...Ss2(i) };
-    for (const d of new Set([...Object.keys(s), ...Object.keys(c)]))
-      JSON.stringify(Ss2(s)[d]) !== JSON.stringify(Ss2(c)[d]) && (Object.hasOwn(c, d) ? l[d] = Ss2(c)[d] : delete l[d]);
+    for (const d of new Set([...Object.keys(s3), ...Object.keys(c)]))
+      JSON.stringify(Ss2(s3)[d]) !== JSON.stringify(Ss2(c)[d]) && (Object.hasOwn(c, d) ? l[d] = Ss2(c)[d] : delete l[d]);
     return l;
   }, o = n.forms;
-  return Array.isArray(o) && o.every((i) => t.forms.some((s) => s.id === Ss2(i).id)) ? {
+  return Array.isArray(o) && o.every((i) => t.forms.some((s3) => s3.id === Ss2(i).id)) ? {
     ...n,
     ...a(n, t, r),
     forms: r.forms.map((i) => {
-      const s = t.forms.find((d) => d.id === i.id), c = o.find((d) => Ss2(d).id === i.id);
-      if (!s || !c)
+      const s3 = t.forms.find((d) => d.id === i.id), c = o.find((d) => Ss2(d).id === i.id);
+      if (!s3 || !c)
         return i;
-      const l = a(c, s, i);
-      if (JSON.stringify(s.basePromptGroups) !== JSON.stringify(i.basePromptGroups) && (l.basePromptGroups = a(Ss2(c).basePromptGroups, s.basePromptGroups, i.basePromptGroups)), JSON.stringify(s.outfits) !== JSON.stringify(i.outfits)) {
+      const l = a(c, s3, i);
+      if (JSON.stringify(s3.basePromptGroups) !== JSON.stringify(i.basePromptGroups) && (l.basePromptGroups = a(Ss2(c).basePromptGroups, s3.basePromptGroups, i.basePromptGroups)), JSON.stringify(s3.outfits) !== JSON.stringify(i.outfits)) {
         const d = Ss2(c).outfits;
         l.outfits = i.outfits.map((u) => {
-          const m = s.outfits.find((g) => g.id === u.id), p = Array.isArray(d) ? d.find((g) => Ss2(g).id === u.id) : undefined;
+          const m = s3.outfits.find((g) => g.id === u.id), p = Array.isArray(d) ? d.find((g) => Ss2(g).id === u.id) : undefined;
           return m && p ? a(p, m, u) : u;
         });
       }
@@ -52069,7 +52911,7 @@ function lTe(e, t, r, n = Dc3) {
     forms: a.forms.map((o) => o.id === n ? {
       ...o,
       outfits: r,
-      defaultOutfitId: r.some((i, s) => Bw(i, s) === o.defaultOutfitId) ? o.defaultOutfitId : r[0] ? Bw(r[0], 0) : ""
+      defaultOutfitId: r.some((i, s3) => Bw(i, s3) === o.defaultOutfitId) ? o.defaultOutfitId : r[0] ? Bw(r[0], 0) : ""
     } : o)
   })) : e;
 }
@@ -52097,9 +52939,9 @@ function dTe(e, t = "") {
 function Kte(e, t, r, n = Dc3) {
   const a = Ty2(r, t, n);
   for (const [o, i] of EE(e, t, n).entries()) {
-    const s = Bw(i, o);
-    if (Fte(i, r, a) || s === `auto_outfit_${a}`)
-      return { id: s, score: 1 };
+    const s3 = Bw(i, o);
+    if (Fte(i, r, a) || s3 === `auto_outfit_${a}`)
+      return { id: s3, score: 1 };
   }
   return null;
 }
@@ -52111,10 +52953,10 @@ function p7(e, t, r = Dc3) {
   return a >= 0 ? Bw(n[a], a) : "";
 }
 function $te(e, t, r, n, a, o = Dc3) {
-  const i = As2(o) || "form_default", s = ml(e, t);
-  if (!s.forms.some(({ id: b }) => b === i))
+  const i = As2(o) || "form_default", s3 = ml(e, t);
+  if (!s3.forms.some(({ id: b }) => b === i))
     throw new Error(`Appearance form '${i}' no longer exists for '${t}'.`);
-  const c = EE(e, t, i), l = Ty2(r, t, i), d = c.findIndex((b) => Fte(b, r, l)), u = d >= 0 ? c[d] ?? {} : {}, m = d >= 0 ? Bw(u, d) : "", p = m || cTe(s.forms.flatMap((b) => b.outfits.map(R22)), dTe(r)), g = {
+  const c = EE(e, t, i), l = Ty2(r, t, i), d = c.findIndex((b) => Fte(b, r, l)), u = d >= 0 ? c[d] ?? {} : {}, m = d >= 0 ? Bw(u, d) : "", p = m || cTe(s3.forms.flatMap((b) => b.outfits.map(R22)), dTe(r)), g = {
     ...u,
     id: p,
     label: r.name,
@@ -52175,7 +53017,7 @@ function Hte2(e, t = {}) {
   let i = [...new Set(o.flatMap((x) => typeof x == "string" && Dy2(x) ? [Dy2(x)] : []))];
   if (o.length !== i.length && r.push(Kc2("generated-character-recognition-key-omitted", "recovered", ".recognitionKeys", "Omitted empty, invalid, or duplicate recognition keys.")), i.length || (i = [...new Set((t.recognitionKeys ?? []).map(Dy2).filter(Boolean))], i.length && r.push(Kc2("generated-character-recognition-key-meaning-recovered", "recovered", ".recognitionKeys", "Recovered recognition keys from the generated Actor identity."))), !i.length)
     return Bte2(r, ".recognitionKeys", "A persistent generated character requires at least one valid recognition key.");
-  const s = T22(n, "formLabel", r), c = typeof s == "string" ? Dy2(s) : "", l = T22(n, "humanlike", r);
+  const s3 = T22(n, "formLabel", r), c = typeof s3 == "string" ? Dy2(s3) : "", l = T22(n, "humanlike", r);
   let d;
   typeof l == "boolean" ? d = l : typeof l == "string" && /^(?:true|false)$/iu.test(l.trim()) ? (d = l.trim().toLocaleLowerCase() === "true", r.push(Kc2("generated-character-humanlike-canonicalized", "recovered", ".humanlike", "Canonicalized an unambiguous humanlike string to a boolean."))) : (l === 1 || l === 0 || typeof l == "string" && /^(?:yes|no|1|0)$/iu.test(l.trim())) && (d = /^(?:yes|1)$/iu.test(String(l).trim()), r.push(Kc2("generated-character-humanlike-canonicalized", "recovered", ".humanlike", "Recovered an explicit boolean-equivalent humanlike value."))), d === undefined && (d = true, r.push(Kc2("generated-character-humanlike-defaulted", "recovered", ".humanlike", "Used the existing appearance-form default for an unspecified humanlike value.")));
   const u = RE2(T22(n, "basePromptGroups", r)) ?? {}, m = {};
@@ -52288,17 +53130,17 @@ function Pk3(e, t) {
 }
 function qqe3(e, t, r, n) {
   for (const [a, o] of Object.entries(n53(e))) {
-    const i = Fo3(Fo3(Fo3(Fo3(o).personas)[t]).outfitReferences), s = Fo3(i[Pk3(r, n)] ?? (r === "form_default" ? i[n] : undefined));
-    if (!Object.hasOwn(s, "referenceAsset") || s.referenceAsset === null)
+    const i = Fo3(Fo3(Fo3(Fo3(o).personas)[t]).outfitReferences), s3 = Fo3(i[Pk3(r, n)] ?? (r === "form_default" ? i[n] : undefined));
+    if (!Object.hasOwn(s3, "referenceAsset") || s3.referenceAsset === null)
       continue;
-    const c = Lo3(s.referenceAsset, { runtimeOwner: a, semanticId: `persona:${t}:outfit:${n}:reference` });
+    const c = Lo3(s3.referenceAsset, { runtimeOwner: a, semanticId: `persona:${t}:outfit:${n}:reference` });
     if (c)
       return c;
   }
   return null;
 }
 function Tle3(e, t, r) {
-  const n = Hc3(t), a = n ? aK3(e, n, r.key) : {}, o = Object.hasOwn(a, "referenceAsset"), i = jk3(e, r.key), s = Mle3(i), c = Rle3(i), l = s ? Lo3(c, { runtimeOwner: r.key, semanticId: "persona-reference" }) : null, d = s && c === null, u = l?.sourceType === "risu-persona", m = !d && (u || !s && !o) ? Hqe3(e, r.key) : null, p = d ? null : u && m ? m : s ? l : o ? Lo3(a.referenceAsset, { runtimeOwner: n, semanticId: `persona:${r.key}:reference` }) : m || (r.imageAsset ?? null);
+  const n = Hc3(t), a = n ? aK3(e, n, r.key) : {}, o = Object.hasOwn(a, "referenceAsset"), i = jk3(e, r.key), s3 = Mle3(i), c = Rle3(i), l = s3 ? Lo3(c, { runtimeOwner: r.key, semanticId: "persona-reference" }) : null, d = s3 && c === null, u = l?.sourceType === "risu-persona", m = !d && (u || !s3 && !o) ? Hqe3(e, r.key) : null, p = d ? null : u && m ? m : s3 ? l : o ? Lo3(a.referenceAsset, { runtimeOwner: n, semanticId: `persona:${r.key}:reference` }) : m || (r.imageAsset ?? null);
   return {
     enabled: o ? a.referenceEnabled !== false : i.referenceEnabled !== false && i.reference_enabled !== false,
     analysisEnabled: o ? a.referenceAnalysisEnabled !== false : i.analysisEnabled !== false && i.referenceAnalysisEnabled !== false && i.reference_analysis_enabled !== false,
@@ -52306,9 +53148,9 @@ function Tle3(e, t, r) {
   };
 }
 function fx3(e, t, r, n, a) {
-  const o = Hc3(t), i = Fo3((o ? aK3(e, o, r) : {}).outfitReferences), s = Fo3(i[Pk3(n, a)] ?? (n === "form_default" ? i[a] : undefined)), c = Object.hasOwn(s, "referenceAsset"), l = Gqe3(e, r, n, a), d = Mle3(l), u = a === (zN3(e, r).forms.find((g) => g.id === n)?.defaultOutfitId || Hc3(jk3(e, r).defaultOutfitId) || Nle3(zle3(jk3(e, r).outfits).map(Fo3)[0] ?? {}, 0)) ? Lo3(l.imageAsset ?? l.image_asset, { runtimeOwner: r, semanticId: `persona-outfit:${a}:default-image` }) : null, m = d || c ? null : qqe3(e, r, n, a), p = d ? Lo3(Rle3(l), { runtimeOwner: r, semanticId: `persona-outfit:${a}:reference` }) : c ? Lo3(s.referenceAsset, { runtimeOwner: o, semanticId: `persona:${r}:outfit:${a}:reference` }) : m || (u?.sourceType === "risu-persona" ? u : null);
+  const o = Hc3(t), i = Fo3((o ? aK3(e, o, r) : {}).outfitReferences), s3 = Fo3(i[Pk3(n, a)] ?? (n === "form_default" ? i[a] : undefined)), c = Object.hasOwn(s3, "referenceAsset"), l = Gqe3(e, r, n, a), d = Mle3(l), u = a === (zN3(e, r).forms.find((g) => g.id === n)?.defaultOutfitId || Hc3(jk3(e, r).defaultOutfitId) || Nle3(zle3(jk3(e, r).outfits).map(Fo3)[0] ?? {}, 0)) ? Lo3(l.imageAsset ?? l.image_asset, { runtimeOwner: r, semanticId: `persona-outfit:${a}:default-image` }) : null, m = d || c ? null : qqe3(e, r, n, a), p = d ? Lo3(Rle3(l), { runtimeOwner: r, semanticId: `persona-outfit:${a}:reference` }) : c ? Lo3(s3.referenceAsset, { runtimeOwner: o, semanticId: `persona:${r}:outfit:${a}:reference` }) : m || (u?.sourceType === "risu-persona" ? u : null);
   return {
-    analysisEnabled: c ? s.referenceAnalysisEnabled !== false : l.referenceAnalysisEnabled !== false && l.reference_analysis_enabled !== false,
+    analysisEnabled: c ? s3.referenceAnalysisEnabled !== false : l.referenceAnalysisEnabled !== false && l.reference_analysis_enabled !== false,
     asset: p
   };
 }
@@ -52319,14 +53161,14 @@ function vb3(e, t, r, n) {
   const a = Il3(e, r.key), o = a.forms.find((d) => d.id === (n || a.defaultFormId));
   if (!o)
     return { asset: null, enabled: false, analysisEnabled: false };
-  const i = o.id === a.defaultFormId ? Tle3(e, t, r) : { asset: null, enabled: false, analysisEnabled: true }, s = Js3(o.reference), c = Js3(Js3(Js3(Js3(Js3(e.characterPrompt.personaSettings.sourceScopes[t]).personas)[r.key]).formReferences)[o.id]), l = o.reference !== null && o.reference !== undefined;
+  const i = o.id === a.defaultFormId ? Tle3(e, t, r) : { asset: null, enabled: false, analysisEnabled: true }, s3 = Js3(o.reference), c = Js3(Js3(Js3(Js3(Js3(e.characterPrompt.personaSettings.sourceScopes[t]).personas)[r.key]).formReferences)[o.id]), l = o.reference !== null && o.reference !== undefined;
   return {
-    asset: l ? Lo3(Object.hasOwn(s, "defaultAsset") ? s.defaultAsset : s.asset ?? s.referenceAsset, {
+    asset: l ? Lo3(Object.hasOwn(s3, "defaultAsset") ? s3.defaultAsset : s3.asset ?? s3.referenceAsset, {
       runtimeOwner: r.key,
       semanticId: `persona-form:${o.id}:reference`
     }) : i.asset,
-    enabled: l ? s.enabled !== false && s.referenceEnabled !== false : i.enabled,
-    analysisEnabled: Object.hasOwn(c, "analysisEnabled") ? c.analysisEnabled !== false : s.referenceAnalysisEnabled === false ? false : i.analysisEnabled
+    enabled: l ? s3.enabled !== false && s3.referenceEnabled !== false : i.enabled,
+    analysisEnabled: Object.hasOwn(c, "analysisEnabled") ? c.analysisEnabled !== false : s3.referenceAnalysisEnabled === false ? false : i.analysisEnabled
   };
 }
 function Ek2(e, t, r, n) {
@@ -52334,9 +53176,9 @@ function Ek2(e, t, r, n) {
   for (const o of Il3(e, r.key).forms) {
     const i = vb3(e, t, r, o.id);
     a.push({ formId: o.id, outfitId: null, asset: i.asset, enabled: i.analysisEnabled });
-    for (const s of o.outfits) {
-      const c = fx3(e, t, r.key, o.id, s.id);
-      a.push({ formId: o.id, outfitId: s.id, asset: c.asset, enabled: c.analysisEnabled });
+    for (const s3 of o.outfits) {
+      const c = fx3(e, t, r.key, o.id, s3.id);
+      a.push({ formId: o.id, outfitId: s3.id, asset: c.asset, enabled: c.analysisEnabled });
     }
   }
   return n === "reclassification" ? a : a.filter((o) => o.asset !== null);
@@ -52356,8 +53198,8 @@ function a52(e, t, r) {
   }
   const a = new Map;
   for (const [o, i] of (Array.isArray(n.analysisAssets) ? n.analysisAssets : []).entries()) {
-    const s = Lo3(i, { runtimeOwner: r.key, semanticId: `persona-analysis:${o}` });
-    s && a.set(tr2(s), s);
+    const s3 = Lo3(i, { runtimeOwner: r.key, semanticId: `persona-analysis:${o}` });
+    s3 && a.set(tr2(s3), s3);
   }
   return { assets: [...a.values()], outfitAssetNames: [] };
 }
@@ -52436,34 +53278,34 @@ function dyt(e) {
     async settle() {
       await Promise.all([...r]);
     },
-    async prepare(s) {
-      const c = t.get(s.owner) ?? {
-        sourceId: s.sourceId,
+    async prepare(s3) {
+      const c = t.get(s3.owner) ?? {
+        sourceId: s3.sourceId,
         assertSource: Fu2(e.config),
         allocations: new Map,
-        saveCharacters: xi2(e.config.getCurrentSnapshot(), s.sourceId).freeCharacterGenerationEnabled
+        saveCharacters: xi2(e.config.getCurrentSnapshot(), s3.sourceId).freeCharacterGenerationEnabled
       };
-      t.set(s.owner, c);
+      t.set(s3.owner, c);
       let l = false;
       const d = () => {
         if (a)
           throw new Error("인물 생성 작업이 종료되었습니다.");
         c.assertSource();
-        const A = l && s.persistenceSignal !== undefined ? s.persistenceSignal : s.signal;
+        const A = l && s3.persistenceSignal !== undefined ? s3.persistenceSignal : s3.signal;
         if (A?.aborted)
           throw A.reason ?? new Error("인물 생성이 취소되었습니다.");
-        if (c.sourceId !== s.sourceId || !e.isCurrentSource(s.sourceId))
+        if (c.sourceId !== s3.sourceId || !e.isCurrentSource(s3.sourceId))
           throw new Error("인물 생성 대상 소스가 변경되었습니다.");
-        if (c.saveCharacters && !xi2(e.config.getCurrentSnapshot(), s.sourceId).freeCharacterGenerationEnabled)
+        if (c.saveCharacters && !xi2(e.config.getCurrentSnapshot(), s3.sourceId).freeCharacterGenerationEnabled)
           throw new Error("자유생성 인물 저장이 해제되었습니다.");
       };
       d();
-      const u = e.characters.getSnapshot(), m = u.sourceId === s.sourceId ? u.entries : [], p = new Set([
+      const u = e.characters.getSnapshot(), m = u.sourceId === s3.sourceId ? u.entries : [], p = new Set([
         ...n,
         ...m.map((A) => A.id),
         ...Object.keys(e.config.getSavedSnapshot().characterPrompt.characterForms)
       ]), g = [], b = new Set;
-      for (const A of s.actors) {
+      for (const A of s3.actors) {
         if (b.has(A.candidateKey))
           continue;
         b.add(A.candidateKey);
@@ -52493,7 +53335,7 @@ function dyt(e) {
       if (!g.length)
         return [];
       const v = c.saveCharacters ? e.activity : undefined;
-      v && (o = s.sourceId);
+      v && (o = s3.sourceId);
       const x = v?.begin(g.map(({ initial: A }) => A.entry.title)) ?? "", w = new Map, I = new Map;
       try {
         v?.beginDefaultOutfits(x, g.map(({ initial: A }) => A.entry.title));
@@ -52504,15 +53346,15 @@ function dyt(e) {
           }
           const k = () => {
             d();
-            const O = e.characters.getSnapshot(), N = O.sourceId === s.sourceId ? O.entries.find((R) => R.id === A.entry.id) : undefined;
+            const O = e.characters.getSnapshot(), N = O.sourceId === s3.sourceId ? O.entries.find((R) => R.id === A.entry.id) : undefined;
             if (P.committed && !N || N?.rosterRegistered === false || N?.workspaceEnabled === false)
               throw new Error("생성 중인 인물이 삭제되거나 비활성화되었습니다.");
           }, C = await e.prepareInitialOutfit?.({
-            sourceId: s.sourceId,
+            sourceId: s3.sourceId,
             profile: A,
             work: P.outfit,
             assertCurrent: k,
-            signal: s.signal,
+            signal: s3.signal,
             deferAttachment: true
           });
           let j = A.forms;
@@ -52535,7 +53377,7 @@ function dyt(e) {
         v?.saving(x);
         let A = [];
         await e.config.commitExternalUpdate(async () => {
-          d(), A = await e.characters.createProfiles(s.sourceId, g.map((k) => k.allocation.profile), d, s.owner);
+          d(), A = await e.characters.createProfiles(s3.sourceId, g.map((k) => k.allocation.profile), d, s3.owner);
           const P = new Set(A.map(({ entry: k }) => k.id));
           for (const { allocation: k } of g)
             P.has(k.profile.entry.id) && (k.committed = true);
@@ -52621,16 +53463,16 @@ function pyt(e) {
     join(a) {
       a?.aborted && !r.size && t.abort(a.reason), a?.throwIfAborted(), t.signal.throwIfAborted();
       const o = Symbol();
-      return r.add(o), new Promise((i, s) => {
+      return r.add(o), new Promise((i, s3) => {
         const c = () => {
           r.delete(o), a?.removeEventListener("abort", l);
         }, l = () => {
-          c(), r.size || t.abort(a?.reason), s(a?.reason ?? new DOMException("Cancelled", "AbortError"));
+          c(), r.size || t.abort(a?.reason), s3(a?.reason ?? new DOMException("Cancelled", "AbortError"));
         };
         a?.addEventListener("abort", l, { once: true }), n.then((d) => {
           c(), i(d);
         }, (d) => {
-          c(), s(d);
+          c(), s3(d);
         }), a?.aborted && l();
       });
     }
@@ -52650,12 +53492,12 @@ function myt(e) {
     const a = gq(r.identityKey);
     if (!a)
       continue;
-    const o = gq(r.formId) || "form_default", i = Ty2(n, r.identityKey, o), s = `${r.kind}:${a}:${o}:${i}`, c = t.get(s);
+    const o = gq(r.formId) || "form_default", i = Ty2(n, r.identityKey, o), s3 = `${r.kind}:${a}:${o}:${i}`, c = t.get(s3);
     if (c) {
       c.actors.push(r);
       continue;
     }
-    t.set(s, { fingerprint: i, representative: r, proposal: n, actors: [r] });
+    t.set(s3, { fingerprint: i, representative: r, proposal: n, actors: [r] });
   }
   return [...t.values()];
 }
@@ -52703,16 +53545,16 @@ var ewe = (e) => ls(hyt(e).id) || undefined;
 function twe(e, t, r, n) {
   let a = t;
   const o = [...new Set(n)].map((i) => {
-    const s = ml(e, i), c = ml(r, i), l = ml(t, i), d = { ...s, forms: s.forms.filter((m) => l.forms.some((p) => p.id === m.id)) }, u = {
+    const s3 = ml(e, i), c = ml(r, i), l = ml(t, i), d = { ...s3, forms: s3.forms.filter((m) => l.forms.some((p) => p.id === m.id)) }, u = {
       ...c,
-      forms: c.forms.filter((m) => l.forms.some((p) => p.id === m.id) || JSON.stringify(m) !== JSON.stringify(s.forms.find((p) => p.id === m.id)))
+      forms: c.forms.filter((m) => l.forms.some((p) => p.id === m.id) || JSON.stringify(m) !== JSON.stringify(s3.forms.find((p) => p.id === m.id)))
     };
-    return a = M2(a, i, Ay2(d, u, l, bj)), { promptKey: i, before: s, after: c };
+    return a = M2(a, i, Ay2(d, u, l, bj)), { promptKey: i, before: s3, after: c };
   });
   return {
     persisted: a,
     rebase(i) {
-      return o.reduce((s, { promptKey: c, before: l, after: d }) => M2(s, c, Bs2(l, ml(s, c), d, ewe)), i);
+      return o.reduce((s3, { promptKey: c, before: l, after: d }) => M2(s3, c, Bs2(l, ml(s3, c), d, ewe)), i);
     }
   };
 }
@@ -52720,10 +53562,10 @@ function vq(e, t, r, n, a) {
   const o = ml(e, t), i = o.forms.find((c) => c.id === r)?.outfits.find((c) => c.id === n);
   if (!i)
     throw new Error(bj);
-  const s = a(i);
+  const s3 = a(i);
   return M2(e, t, {
     ...o,
-    forms: o.forms.map((c) => c.id === r ? { ...c, outfits: c.outfits.map((l) => l.id === n ? s : l) } : c)
+    forms: o.forms.map((c) => c.id === r ? { ...c, outfits: c.outfits.map((l) => l.id === n ? s3 : l) } : c)
   });
 }
 function wyt(e, t, r) {
@@ -52736,7 +53578,7 @@ function wyt(e, t, r) {
 function kyt({ config: e, generator: t, sourceCatalog: r, activity: n, log: a }) {
   const o = new Map;
   let i = false;
-  const s = () => {
+  const s3 = () => {
     if (i)
       throw new DOMException("의상 생성 작업이 종료되었습니다.", "AbortError");
   }, c = (v, x) => {
@@ -52762,7 +53604,7 @@ function kyt({ config: e, generator: t, sourceCatalog: r, activity: n, log: a })
     const C = [], j = [...new Set(v.map(({ actor: N }) => hq(ls(N.lorebook_prompt_key)) ? "settings" : "prompts"))], O = [];
     try {
       await e.commitUpdate((N, R) => {
-        s(), S(), w?.throwIfAborted();
+        s3(), S(), w?.throwIfAborted();
         let D = N;
         const B = [];
         return v.forEach(({ actor: G, proposal: T }, F) => {
@@ -52810,7 +53652,7 @@ function kyt({ config: e, generator: t, sourceCatalog: r, activity: n, log: a })
     G?.task?.aborted && (G = undefined), G || (G = { assertSource: Fu2(e) }, o.set(B, G));
     const T = G, F = pyt(async (V) => {
       const X = () => {
-        s(), V.throwIfAborted(), T.assertSource();
+        s3(), V.throwIfAborted(), T.assertSource();
       }, Y = (te) => nI(te, k, C)?.outfits.find((K) => K.id === T.outfitId), M = () => {
         if (X(), !Y(e.getCurrentSnapshot()) || !Y(e.getSavedSnapshot()))
           throw new Error(bj);
@@ -52926,7 +53768,7 @@ function kyt({ config: e, generator: t, sourceCatalog: r, activity: n, log: a })
       creationMode: S = "reference-image",
       onOutfitAllocated: A
     }) {
-      s();
+      s3();
       const P = {}, k = {};
       for (const N of v) {
         const R = ls(N.selectedOutfitId);
@@ -52974,15 +53816,15 @@ function F0t(e) {
     const r = t.work, n = t.profile.entry.id, a = e.config.getSavedSnapshot().characterPrompt.characterForms[n];
     if (!a && !t.deferAttachment)
       return { status: "failed", message: "저장된 인물 외형을 찾을 수 없습니다." };
-    const o = aa3(t.deferAttachment ? t.profile.forms : a), i = o?.forms.find((p) => p.id === o.defaultFormId), s = i?.outfits.find((p) => p.id === i.defaultOutfitId);
-    if (!i || !s)
+    const o = aa3(t.deferAttachment ? t.profile.forms : a), i = o?.forms.find((p) => p.id === o.defaultFormId), s3 = i?.outfits.find((p) => p.id === i.defaultOutfitId);
+    if (!i || !s3)
       return { status: "failed", message: "기본 외형 또는 기본 의상을 찾을 수 없습니다." };
-    const c = Lo3(s.referenceAsset ?? s.reference_asset), l = bke(i.reference);
+    const c = Lo3(s3.referenceAsset ?? s3.reference_asset), l = bke(i.reference);
     if (c && l)
       return r.generated = undefined, r.asset = undefined, { status: "already-ready", asset: c };
     const d = (p) => {
       const g = p.characterPrompt.characterForms[n];
-      return !!(g && aa3(g).forms.find((b) => b.id === i.id)?.outfits.some((b) => b.id === s.id));
+      return !!(g && aa3(g).forms.find((b) => b.id === i.id)?.outfits.some((b) => b.id === s3.id));
     }, u = () => {
       t.assertCurrent();
       for (const p of [e.config.getCurrentSnapshot(), e.config.getSavedSnapshot()])
@@ -53008,14 +53850,14 @@ function F0t(e) {
         characterNegativePrompt: i.negativePrompt,
         gender: i.gender,
         humanlike: i.humanlike,
-        outfitId: s.id,
-        label: s.label,
+        outfitId: s3.id,
+        label: s3.label,
         description: "",
-        head: s.head,
-        top: s.top,
-        bottom: s.bottom,
-        legs: s.legs,
-        feet: s.feet,
+        head: s3.head,
+        top: s3.top,
+        bottom: s3.bottom,
+        legs: s3.legs,
+        feet: s3.feet,
         characterReference: null,
         referenceEnabled: false,
         referenceType: "character",
@@ -53028,8 +53870,8 @@ function F0t(e) {
         characterTarget: p,
         characterIndex: g,
         characterName: t.profile.entry.title,
-        outfitId: s.id,
-        label: s.label,
+        outfitId: s3.id,
+        label: s3.label,
         reuseSavedArtifact: true,
         assertCurrent: u
       }, r.generated)), u();
@@ -53042,10 +53884,10 @@ function F0t(e) {
           forms: I.forms.map((A) => {
             if (A.id !== i.id)
               return A;
-            const P = A.outfits.find((O) => O.id === s.id), k = Lo3(P.referenceAsset ?? P.reference_asset), C = Jl3.toStoredReference(k ?? b), j = hke(A.reference);
+            const P = A.outfits.find((O) => O.id === s3.id), k = Lo3(P.referenceAsset ?? P.reference_asset), C = Jl3.toStoredReference(k ?? b), j = hke(A.reference);
             return {
               ...A,
-              outfits: k ? A.outfits : A.outfits.map((O) => O.id === s.id ? { ...O, referenceAsset: C } : O),
+              outfits: k ? A.outfits : A.outfits.map((O) => O.id === s3.id ? { ...O, referenceAsset: C } : O),
               reference: bke(A.reference) ? A.reference : { ...j, ...Object.hasOwn(j, "enabled") ? {} : { enabled: true }, defaultAsset: C }
             };
           })
@@ -53074,10 +53916,10 @@ function F0t(e) {
 }
 
 // src/backend/pipeline/auto.ts
-function amConfigStoreAdapter(services, characterId, onReload) {
+function amConfigStoreAdapter(services2, characterId, onReload) {
   let store;
   let queue = Promise.resolve();
-  const serialize = (task) => {
+  const serialize2 = (task) => {
     const run = queue.then(task);
     queue = run.catch(() => {
       return;
@@ -53085,30 +53927,30 @@ function amConfigStoreAdapter(services, characterId, onReload) {
     return run;
   };
   const reload = async () => {
-    const parts = await loadAmConfigParts(services, characterId);
-    store = new AmConfigStore(services, characterId, parts, "chat-generation");
+    const parts = await loadAmConfigParts(services2, characterId);
+    store = new AmConfigStore(services2, characterId, parts, "chat-generation");
     onReload(parts.document);
   };
-  const commit = (apply) => serialize(async () => {
+  const commit = (apply) => serialize2(async () => {
     await reload();
     await apply(store);
     await store.flushSave();
   });
   return {
-    reload: () => serialize(reload),
-    settle: () => serialize(async () => {}),
+    reload: () => serialize2(reload),
+    settle: () => serialize2(async () => {}),
     getCurrentSnapshot: () => store.getCurrentSnapshot(),
     getSavedSnapshot: () => store.getCurrentSnapshot(),
-    commitExternalUpdate: (fn, options = {}) => commit(async (s) => {
+    commitExternalUpdate: (fn, options = {}) => commit(async (s3) => {
       const mutate = await fn();
       if (typeof mutate === "function")
-        s.update(mutate, options);
+        s3.update(mutate, options);
     }),
-    commitUpdate: (fn, options = {}) => commit((s) => {
-      const snapshot = s.getCurrentSnapshot();
+    commitUpdate: (fn, options = {}) => commit((s3) => {
+      const snapshot = s3.getCurrentSnapshot();
       const result = fn(snapshot, snapshot);
       if (result)
-        s.update(() => result.persisted, options);
+        s3.update(() => result.persisted, options);
     }),
     subscribeDomain: (_domain, _listener) => () => {}
   };
@@ -53122,7 +53964,7 @@ var CREATE_PROFILE_ERRORS = {
   deleted: { en: "The generated character was deleted, so it is not saved again.", ko: "생성한 인물이 삭제되어 다시 저장하지 않습니다." }
 };
 var profileError = (e) => Object.assign(new Error(e.en), { messageKo: e.ko });
-function customCharacterStore(services, characterId) {
+function customCharacterStore(services2, characterId) {
   let entries = [];
   const attempts = new WeakMap;
   return {
@@ -53134,18 +53976,18 @@ function customCharacterStore(services, characterId) {
       const mine = attempts.get(owner) ?? new Map;
       attempts.set(owner, mine);
       const result = [];
-      const document2 = await services.storage.updateCharacterDocument(characterId, (doc) => {
+      const document2 = await services2.storage.updateCharacterDocument(characterId, (doc) => {
         check();
         const list = [...doc.customCharacters];
         const forms = { ...doc.characterPrompt.characterForms };
         const out = [];
         let added = false;
         for (const p of profiles) {
-          const attempt = mine.get(p.entry.id);
+          const attempt2 = mine.get(p.entry.id);
           const existing = list.find((c) => c.id === p.entry.id);
           if (existing) {
             const saved = forms[existing.id];
-            if (!attempt || !attempt.confirmed && (!saved || profileSignature({ entry: existing, forms: saved }) !== attempt.signature))
+            if (!attempt2 || !attempt2.confirmed && (!saved || profileSignature({ entry: existing, forms: saved }) !== attempt2.signature))
               throw profileError(CREATE_PROFILE_ERRORS.idCollision);
             if (!saved)
               throw profileError(CREATE_PROFILE_ERRORS.formsMissing);
@@ -53153,7 +53995,7 @@ function customCharacterStore(services, characterId) {
               out.push({ entry: structuredClone(existing), forms: saved });
             continue;
           }
-          if (attempt?.confirmed)
+          if (attempt2?.confirmed)
             throw profileError(CREATE_PROFILE_ERRORS.deleted);
           const profile = { entry: structuredClone(p.entry), forms: normalizeFormCollection(p.forms) };
           mine.set(p.entry.id, { signature: profileSignature(profile), confirmed: false });
@@ -53182,51 +54024,51 @@ function outfitGeneratorFrom(getModules, characterId) {
   }
 }
 var sharedGenerations = new WeakMap;
-function sharedGeneration(services, characterId) {
-  const characters = customCharacterStore(services, characterId);
-  const config = amConfigStoreAdapter(services, characterId, (document2) => characters.reset(document2.customCharacters));
-  return { refs: 0, config, characters, controllers: new Map };
+function sharedGeneration(services2, characterId) {
+  const characters = customCharacterStore(services2, characterId);
+  const config2 = amConfigStoreAdapter(services2, characterId, (document2) => characters.reset(document2.customCharacters));
+  return { refs: 0, config: config2, characters, controllers: new Map };
 }
-async function openAutoGeneration(services, getModules, characterId) {
-  const open = sharedGenerations.get(services) ?? new Map;
-  sharedGenerations.set(services, open);
-  const shared = open.get(characterId) ?? sharedGeneration(services, characterId);
-  open.set(characterId, shared);
-  shared.refs += 1;
+async function openAutoGeneration(services2, getModules, characterId) {
+  const open2 = sharedGenerations.get(services2) ?? new Map;
+  sharedGenerations.set(services2, open2);
+  const shared2 = open2.get(characterId) ?? sharedGeneration(services2, characterId);
+  open2.set(characterId, shared2);
+  shared2.refs += 1;
   let released = false;
   const dispose = () => {
     if (released)
       return;
     released = true;
-    if ((shared.refs -= 1) > 0)
+    if ((shared2.refs -= 1) > 0)
       return;
-    if (open.get(characterId) === shared)
-      open.delete(characterId);
-    for (const controllers of shared.controllers.values())
-      controllers.dispose();
+    if (open2.get(characterId) === shared2)
+      open2.delete(characterId);
+    for (const controllers2 of shared2.controllers.values())
+      controllers2.dispose();
   };
   try {
-    await shared.config.reload();
+    await shared2.config.reload();
   } catch (error) {
     dispose();
     throw error;
   }
   const generator = outfitGeneratorFrom(getModules, characterId);
-  let controllers = shared.controllers.get(!!generator);
+  let controllers = shared2.controllers.get(!!generator);
   if (!controllers) {
-    const { config, characters } = shared;
+    const { config: config2, characters } = shared2;
     const log = (message) => {
       try {
-        services.log.append("info", "pipeline", message);
+        services2.log.append("info", "pipeline", message);
       } catch {}
     };
-    const autoOutfit = kyt({ config, generator, sourceCatalog: { refreshCharacter: async () => null }, activity: undefined, log });
+    const autoOutfit = kyt({ config: config2, generator, sourceCatalog: { refreshCharacter: async () => null }, activity: undefined, log });
     const autoCharacter = dyt({
-      config,
+      config: config2,
       characters,
       isCurrentSource: (id) => id === characterId,
       activity: undefined,
-      ...generator ? { prepareInitialOutfit: F0t({ config, generator, resolveTarget: (id) => ({ chaId: id, indexHint: 0 }), refresh: async () => {
+      ...generator ? { prepareInitialOutfit: F0t({ config: config2, generator, resolveTarget: (id) => ({ chaId: id, indexHint: 0 }), refresh: async () => {
         return;
       }, log }) } : {}
     });
@@ -53238,10 +54080,10 @@ async function openAutoGeneration(services, getModules, characterId) {
         autoCharacter.dispose();
       }
     };
-    shared.controllers.set(!!generator, controllers);
+    shared2.controllers.set(!!generator, controllers);
   }
   return {
-    store: shared.config,
+    store: shared2.config,
     autoOutfit: controllers.autoOutfit,
     autoCharacter: controllers.autoCharacter,
     imagesAvailable: !!generator,
@@ -53269,10 +54111,10 @@ function stripInlayContent(content) {
     return content;
   return content.replace(LEGACY_BLOCK, "").replace(CURRENT_BLOCK, "").replace(MARKER_IMAGE_BLOCK, "").replace(PROMPT_PRE_BLOCK, "").replace(ORPHAN_MARKER, "").replace(PROMPT_ATTRIBUTE, "");
 }
-function fnvHex(text) {
+function fnvHex(text5) {
   let hash = 2166136261;
-  for (let i = 0;i < text.length; i += 1) {
-    hash ^= text.charCodeAt(i);
+  for (let i = 0;i < text5.length; i += 1) {
+    hash ^= text5.charCodeAt(i);
     hash = Math.imul(hash, 16777619);
   }
   return (hash >>> 0).toString(16).padStart(8, "0");
@@ -53281,10 +54123,10 @@ function suppressionCarrierId(markup) {
   return `NAS1${fnvHex(markup).toUpperCase()}${markup.length.toString(36).toUpperCase()}`;
 }
 function encodeSuppressionCarrier(markup) {
-  const text = String(markup ?? "");
-  if (!text)
-    return text;
-  return `<span class="${SUPPRESSION_CLASS}" ${SUPPRESSION_ID_ATTR}="${suppressionCarrierId(text)}" ${SUPPRESSION_PAYLOAD_ATTR}="${encodeURIComponent(text)}" aria-hidden="true" hidden></span>`;
+  const text5 = String(markup ?? "");
+  if (!text5)
+    return text5;
+  return `<span class="${SUPPRESSION_CLASS}" ${SUPPRESSION_ID_ATTR}="${suppressionCarrierId(text5)}" ${SUPPRESSION_PAYLOAD_ATTR}="${encodeURIComponent(text5)}" aria-hidden="true" hidden></span>`;
 }
 var CARRIER_ATTRS = [
   [SUPPRESSION_ID_ATTR, SUPPRESSION_PAYLOAD_ATTR],
@@ -53310,16 +54152,16 @@ function decodeCarrier(html) {
   }
   return null;
 }
-function replaceCarriers(text, replace) {
-  if (!text || !text.includes(SUPPRESSION_ID_ATTR) && !text.includes("data-am-native-asset-suppression"))
-    return text;
-  return text.replace(CARRIER_PATTERN, (html) => replace(decodeCarrier(html)));
+function replaceCarriers(text5, replace) {
+  if (!text5 || !text5.includes(SUPPRESSION_ID_ATTR) && !text5.includes("data-am-native-asset-suppression"))
+    return text5;
+  return text5.replace(CARRIER_PATTERN, (html) => replace(decodeCarrier(html)));
 }
-function decodeSuppressionCarriers(text) {
-  return replaceCarriers(text, (decoded) => decoded ?? "");
+function decodeSuppressionCarriers(text5) {
+  return replaceCarriers(text5, (decoded) => decoded ?? "");
 }
-function removeSuppressionCarriers(text) {
-  return replaceCarriers(text, () => "");
+function removeSuppressionCarriers(text5) {
+  return replaceCarriers(text5, () => "");
 }
 function cleanInlayText(content) {
   return decodeSuppressionCarriers(stripInlayContent(content));
@@ -53332,8 +54174,8 @@ function cleanMessageContent(content) {
 function stripForInterceptor(messages) {
   return messages.map((message) => {
     if (typeof message.content === "string") {
-      const content = cleanMessageContent(message.content);
-      return content === message.content ? message : { ...message, content };
+      const content2 = cleanMessageContent(message.content);
+      return content2 === message.content ? message : { ...message, content: content2 };
     }
     if (!Array.isArray(message.content))
       return message;
@@ -53341,11 +54183,11 @@ function stripForInterceptor(messages) {
     const content = message.content.map((part) => {
       if (!part || part.type !== "text" || typeof part.text !== "string")
         return part;
-      const text = cleanMessageContent(part.text);
-      if (text === part.text)
+      const text5 = cleanMessageContent(part.text);
+      if (text5 === part.text)
         return part;
       changed = true;
-      return { ...part, text };
+      return { ...part, text: text5 };
     });
     return changed ? { ...message, content } : message;
   });
@@ -53354,9 +54196,9 @@ function messageSlots(messageKey, content, detectors = []) {
   const clean = cleanMessageContent(content);
   return { ...buildIllustrationSlots2({ messageKey, content: clean, nativeAssetDetectors: [...detectors] }), clean };
 }
-function splitWithoutMarkups(messageKey, text, markups) {
+function splitWithoutMarkups(messageKey, text5, markups) {
   const list = [...new Set(markups.map((m) => String(m ?? "")).filter(Boolean))].sort((a, b) => b.length - a.length);
-  return splitParagraphSlots2(messageKey, text, {
+  return splitParagraphSlots2(messageKey, text5, {
     paragraphText(raw) {
       let out = removeSuppressionCarriers(raw);
       for (const m of list)
@@ -53413,10 +54255,10 @@ function bakeMessage(input) {
     order: 1
   }));
   const all = [...wraps, ...inserts].sort((a, b) => b.start - a.start || a.order - b.order);
-  let text = all.reduce((acc, e) => `${acc.slice(0, e.start)}${e.value}${acc.slice(e.end)}`, clean);
+  let text5 = all.reduce((acc, e) => `${acc.slice(0, e.start)}${e.value}${acc.slice(e.end)}`, clean);
   if (orphan.length)
-    text = `${text}${text.trim() && !text.endsWith(sep) ? sep : ""}${orphan.join(sep)}`;
-  return { text, changed: text !== input.content, orphanSlotIndices };
+    text5 = `${text5}${text5.trim() && !text5.endsWith(sep) ? sep : ""}${orphan.join(sep)}`;
+  return { text: text5, changed: text5 !== input.content, orphanSlotIndices };
 }
 
 // src/backend/pipeline/labels.ts
@@ -53469,7 +54311,7 @@ var PIPELINE_TEXT = Object.freeze({
   }
 });
 function formatLabel(label, values = {}) {
-  const fill = (s) => s.replace(/\{(\w+)\}/gu, (_m, k) => String(values[k] ?? `{${k}}`));
+  const fill = (s3) => s3.replace(/\{(\w+)\}/gu, (_m2, k) => String(values[k] ?? `{${k}}`));
   return { en: fill(label.en), ko: fill(label.ko) };
 }
 function phaseProgress(phase, detail = {}) {
@@ -53504,19 +54346,19 @@ function labelError(code, label, extra = {}) {
 }
 
 // src/backend/pipeline/generate.ts
-var rec7 = (v) => v && typeof v === "object" && !Array.isArray(v) ? v : {};
+var rec8 = (v) => v && typeof v === "object" && !Array.isArray(v) ? v : {};
 var str6 = (v) => v == null ? "" : String(v).trim();
 var UUID_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/iu;
-function jevSelectionProgress(s) {
-  const status = s.status === "completed" || s.status === "failed" || s.status === "cancelled" ? s.status : "running";
-  const total = Math.max(0, Number(s.total) || 0);
-  const actors = Number(rec7(s.counts).actors);
+function jevSelectionProgress(s3) {
+  const status = s3.status === "completed" || s3.status === "failed" || s3.status === "cancelled" ? s3.status : "running";
+  const total = Math.max(0, Number(s3.total) || 0);
+  const actors = Number(rec8(s3.counts).actors);
   return {
     status,
-    completed: Math.min(total, Math.max(0, Number(s.completed) || 0)),
+    completed: Math.min(total, Math.max(0, Number(s3.completed) || 0)),
     total,
     ...Number.isFinite(actors) ? { selectedActors: actors } : {},
-    ...str6(s.error) ? { error: str6(s.error) } : {}
+    ...str6(s3.error) ? { error: str6(s3.error) } : {}
   };
 }
 function originForAttempt(kind) {
@@ -53538,18 +54380,18 @@ function isLostSplitPlan(error, depth = 0) {
     return true;
   return isLostSplitPlan(e.cause, depth + 1);
 }
-function remainderAnalyzerContext(context, skipSlotNumbers, total) {
+function remainderAnalyzerContext(context2, skipSlotNumbers, total) {
   const skipped = new Set(skipSlotNumbers);
-  const candidateSlots = context.candidateSlots.filter((slot) => !skipped.has(slot.slot_number));
+  const candidateSlots = context2.candidateSlots.filter((slot) => !skipped.has(slot.slot_number));
   const count = Math.min(candidateSlots.length, total - skipped.size);
   if (count <= 0)
     return null;
   return {
-    ...context,
+    ...context2,
     candidateSlots,
     targetImageCount: count,
     imageCountConstraint: { mode: "fixed", min: count, max: count },
-    ...context.splitAnalysis ? { splitAnalysis: { ...context.splitAnalysis, totalCount: count } } : {}
+    ...context2.splitAnalysis ? { splitAnalysis: { ...context2.splitAnalysis, totalCount: count } } : {}
   };
 }
 function isCancellation(error, depth = 0) {
@@ -53587,10 +54429,10 @@ function assetHintsFrom(tokens, markups) {
     };
   });
 }
-function fnv(text) {
+function fnv(text5) {
   let h = 2166136261;
-  for (let i = 0;i < text.length; i += 1) {
-    h ^= text.charCodeAt(i);
+  for (let i = 0;i < text5.length; i += 1) {
+    h ^= text5.charCodeAt(i);
     h = Math.imul(h, 16777619);
   }
   return (h >>> 0).toString(36);
@@ -53612,18 +54454,18 @@ function nativeDetectorsFor(characterId, name, document2, memberIds = [character
     return [];
   }
 }
-async function speakingCharacterId(services, chat, message) {
-  const members = chat.groupCharacterIds.length ? chat.groupCharacterIds : [chat.characterId];
+async function speakingCharacterId(services2, chat2, message) {
+  const members = chat2.groupCharacterIds.length ? chat2.groupCharacterIds : [chat2.characterId];
   if (members.length > 1 && message?.name) {
     for (const id of members) {
       try {
-        const info = await services.sources.getCharacter(id);
+        const info = await services2.sources.getCharacter(id);
         if (info.name.trim() && info.name.trim() === message.name.trim())
           return id;
       } catch {}
     }
   }
-  return chat.characterId || members[0] || "";
+  return chat2.characterId || members[0] || "";
 }
 function mergeCharacterPrompts(primary, others) {
   const out = { ...primary };
@@ -53643,33 +54485,33 @@ function continuityLookbackIds(messages, target, historyId) {
   return messages.map((m, i) => i === target ? historyId : m.role === "assistant" ? `${m.id}@${m.swipeId}` : "");
 }
 async function generateMessageIllustrations(deps, req) {
-  const { services } = deps;
+  const { services: services2 } = deps;
   const { formRestart, ...first } = await generateOnce(deps, req, { created: [], allowProposals: true });
   if (!formRestart)
     return first;
   let created = [];
   let skipped = [];
   try {
-    ({ created, skipped } = await saveProposedForms(services, formRestart));
+    ({ created, skipped } = await saveProposedForms(services2, formRestart));
   } catch (e) {
-    services.log.append("warn", "pipeline", "The proposed appearance form could not be saved; the message is analyzed without it.", { error: e instanceof Error ? e.message : String(e) });
+    services2.log.append("warn", "pipeline", "The proposed appearance form could not be saved; the message is analyzed without it.", { error: e instanceof Error ? e.message : String(e) });
   }
   if (skipped.length)
-    services.log.append("warn", "pipeline", `Appearance form proposals not used: ${skipped.join("; ")}`);
+    services2.log.append("warn", "pipeline", `Appearance form proposals not used: ${skipped.join("; ")}`);
   for (const form of created.filter((f) => f.added)) {
-    services.log.append("info", "pipeline", `New appearance form "${form.label}" added to ${form.ownerName} (${form.identityKey}) for a lasting body change in the story.`);
+    services2.log.append("info", "pipeline", `New appearance form "${form.label}" added to ${form.ownerName} (${form.identityKey}) for a lasting body change in the story.`);
     try {
-      services.events.emit("notice", { tone: "info", message: `New form for ${form.ownerName}: ${form.label}`, key: `form:${form.identityKey}:${form.label}` });
+      services2.events.emit("notice", { tone: "info", message: `New form for ${form.ownerName}: ${form.label}`, key: `form:${form.identityKey}:${form.label}` });
     } catch {}
   }
   if (req.signal.aborted)
     throw new DOMException("Image generation preparation was cancelled.", "AbortError");
-  const config = created.some((f) => f.persona && f.added) ? { ...req.config, characterPrompt: { ...req.config.characterPrompt, personaSettings: (await services.storage.loadConfig()).characterPrompt.personaSettings } } : req.config;
-  const { formRestart: _again, ...second } = await generateOnce(deps, { ...req, config }, { created, allowProposals: false });
+  const config2 = created.some((f) => f.persona && f.added) ? { ...req.config, characterPrompt: { ...req.config.characterPrompt, personaSettings: (await services2.storage.loadConfig()).characterPrompt.personaSettings } } : req.config;
+  const { formRestart: _again, ...second } = await generateOnce(deps, { ...req, config: config2 }, { created, allowProposals: false });
   return second;
 }
 async function generateOnce(deps, req, forms) {
-  const { services, engine } = deps;
+  const { services: services2, engine } = deps;
   const W = resolveImageCountConstraint2(req.countPolicy, req.slots.length);
   let resolvedCount = W.max;
   const empty = (error) => ({ entries: [], records: [], assetHints: [], resolvedCount, error: error.en, errorKo: error.ko });
@@ -53679,66 +54521,66 @@ async function generateOnce(deps, req, forms) {
     return empty(PIPELINE_TEXT.emptyContent);
   if (req.signal.aborted)
     throw new DOMException("Image generation preparation was cancelled.", "AbortError");
-  const config = req.config;
+  const config2 = req.config;
   const targetMessage = req.messages[req.target];
-  const primaryId = await speakingCharacterId(services, req.chat, targetMessage);
+  const primaryId = await speakingCharacterId(services2, req.chat, targetMessage);
   const memberIds = [...new Set([primaryId, ...req.chat.groupCharacterIds].filter(Boolean))];
-  const imageTarget = await services.images.resolveTarget();
+  const imageTarget = await services2.images.resolveTarget();
   const engineProvider = engineProviderFor(imageTarget);
   const docs = new Map;
   for (const id of memberIds)
-    docs.set(id, await services.storage.loadCharacterDocument(id));
+    docs.set(id, await services2.storage.loadCharacterDocument(id));
   const primaryDoc = docs.get(primaryId) ?? null;
-  const character = await services.sources.getCharacter(primaryId);
+  const character2 = await services2.sources.getCharacter(primaryId);
   const rawSources = [];
   for (const id of memberIds)
-    rawSources.push(await services.sources.buildSource(id, docs.get(id), { chatId: req.chatId }));
+    rawSources.push(await services2.sources.buildSource(id, docs.get(id), { chatId: req.chatId }));
   const primarySource = rawSources[0];
   const seenMembers = new Set;
   const source = {
     ...primarySource,
-    members: rawSources.flatMap((s) => s.members).filter((m) => seenMembers.has(m.key) ? false : (seenMembers.add(m.key), true))
+    members: rawSources.flatMap((s3) => s3.members).filter((m) => seenMembers.has(m.key) ? false : (seenMembers.add(m.key), true))
   };
   const customCharacters = [...docs.values()].flatMap((d) => d.customCharacters);
   let auto = null;
   try {
-    auto = await openAutoGeneration(services, deps.getModules, primaryId);
+    auto = await openAutoGeneration(services2, deps.getModules, primaryId);
   } catch (e) {
     try {
-      services.log.append("warn", "pipeline", "Free character/outfit generation is unavailable for this run.", { error: e instanceof Error ? e.message : String(e) });
+      services2.log.append("warn", "pipeline", "Free character/outfit generation is unavailable for this run.", { error: e instanceof Error ? e.message : String(e) });
     } catch {}
   }
   try {
     let generatedForms = {};
-    let atelier = null;
+    let atelier3 = null;
     try {
-      atelier = await atelierServiceOf(services).runtimeOverlay(config);
+      atelier3 = await atelierServiceOf(services2).runtimeOverlay(config2);
     } catch (e) {
-      services.log.append("warn", "pipeline", "The Maid Atelier settings could not be read; this run uses the built-in preset.", { error: e instanceof Error ? e.message : String(e) });
+      services2.log.append("warn", "pipeline", "The Maid Atelier settings could not be read; this run uses the built-in preset.", { error: e instanceof Error ? e.message : String(e) });
     }
-    const otherPrompts = memberIds.slice(1).map((id) => rec7(docs.get(id)?.characterPrompt));
+    const otherPrompts = memberIds.slice(1).map((id) => rec8(docs.get(id)?.characterPrompt));
     const decorate = (base) => {
-      const runtime = jsonClone(base);
-      const novelai = rec7(runtime.novelai);
-      runtime.novelai = { ...novelai, naiModel: imageTarget.model, characterReferenceEnabled: imageTarget.isNovelAIV5 ? false : novelai.characterReferenceEnabled };
-      const cp = mergeCharacterPrompts(rec7(runtime.characterPrompt), otherPrompts);
-      runtime.characterPrompt = { ...cp, characterForms: { ...rec7(cp.characterForms), ...generatedForms } };
-      runtime.runtime = { ...rec7(runtime.runtime), generationProvider: engineProvider };
-      runtime.chatImageGenerationSettings = jsonClone(req.settings);
-      if (atelier)
-        applyAtelierOverlay(runtime, atelier, resolveSourceGenerationSettings2(runtime, primaryId));
-      return req.directing ? req.directing(runtime) : runtime;
+      const runtime3 = jsonClone(base);
+      const novelai = rec8(runtime3.novelai);
+      runtime3.novelai = { ...novelai, naiModel: imageTarget.model, characterReferenceEnabled: imageTarget.isNovelAIV5 ? false : novelai.characterReferenceEnabled };
+      const cp = mergeCharacterPrompts(rec8(runtime3.characterPrompt), otherPrompts);
+      runtime3.characterPrompt = { ...cp, characterForms: { ...rec8(cp.characterForms), ...generatedForms } };
+      runtime3.runtime = { ...rec8(runtime3.runtime), generationProvider: engineProvider };
+      runtime3.chatImageGenerationSettings = jsonClone(req.settings);
+      if (atelier3)
+        applyAtelierOverlay(runtime3, atelier3, resolveSourceGenerationSettings2(runtime3, primaryId));
+      return req.directing ? req.directing(runtime3) : runtime3;
     };
-    const runtime = decorate(auto ? auto.store.getCurrentSnapshot() : buildRuntimeConfig(config, primaryDoc, { resolvedImageModel: imageTarget.model }));
-    const getConfig = () => auto ? decorate(auto.store.getCurrentSnapshot()) : runtime;
-    const amConfig = runtime;
+    const runtime2 = decorate(auto ? auto.store.getCurrentSnapshot() : buildRuntimeConfig(config2, primaryDoc, { resolvedImageModel: imageTarget.model }));
+    const getConfig = () => auto ? decorate(auto.store.getCurrentSnapshot()) : runtime2;
+    const amConfig = runtime2;
     const analysisConfig = req.analysisConfig ?? amConfig;
     const sourceId = primaryId;
     const ne = resolveSourceGenerationSettings2(amConfig, sourceId);
     const fixedRating = resolveSourceFixedRating(amConfig, sourceId);
-    const execution = effectiveAnalysisExecution(config.runtime, ne);
-    const personas = await services.sources.listPersonas();
-    const active = await services.sources.getActivePersona(req.chatId);
+    const execution = effectiveAnalysisExecution(config2.runtime, ne);
+    const personas = await services2.sources.listPersonas();
+    const active = await services2.sources.getActivePersona(req.chatId);
     const personaRecords = personas.map(personaRecord);
     const activePersona = active ? personaRecord(active) : null;
     const requestMessages = req.messages.slice(0, req.target).flatMap((m) => {
@@ -53751,7 +54593,7 @@ async function generateOnce(deps, req, forms) {
     const liveIds = continuityLookbackIds(req.messages, req.target, req.historyId);
     const store = req.chatData.store;
     const hr = rebuildContinuityAtMessage2(store, chatKey, liveIds, req.historyId);
-    const detectors = nativeDetectorsFor(primaryId, character.name, primaryDoc, memberIds);
+    const detectors = nativeDetectorsFor(primaryId, character2.name, primaryDoc, memberIds);
     const tokens = detectImageTokens(req.clean, { customImageTokenDetectors: detectors });
     const markups = detectNativeAssetMarkups2(req.clean, { customImageTokenDetectors: detectors });
     const assetHints = assetHintsFrom(tokens, markups);
@@ -53764,7 +54606,7 @@ async function generateOnce(deps, req, forms) {
       messages: requestMessages,
       content: req.clean,
       imageTokens: tokens.map((t) => toPlannerImageToken(t)),
-      character: { name: character.name, description: character.description },
+      character: { name: character2.name, description: character2.description },
       source: sourceWithCustom,
       activePersona,
       personaRecords
@@ -53799,15 +54641,15 @@ async function generateOnce(deps, req, forms) {
       ...req.revision ? { revisionDirection: req.revision.direction, revisionPromptChannels: req.revision.currentPrompt, revisionEvidenceKey: req.revision.evidenceKey } : {}
     });
     assembled.context.freeCharacterGenerationEnabled = freeCharacters;
-    const outfitIndex = config.runtime.outfitAwarenessDisabled ? undefined : createRunOutfitIndex(assembled.context);
+    const outfitIndex = config2.runtime.outfitAwarenessDisabled ? undefined : createRunOutfitIndex(assembled.context);
     const runAbort = new AbortController;
     const forwardAbort = () => runAbort.abort(req.signal.reason);
     if (req.signal.aborted)
       forwardAbort();
     else
       req.signal.addEventListener("abort", forwardAbort, { once: true });
-    const formWatch = !config.runtime.formDetectionDisabled && !req.revision && (forms.allowProposals || forms.created.length) ? createRunFormWatch(assembled.context, { created: forms.created, allowProposals: forms.allowProposals, stop: () => runAbort.abort(formRestartAbort()) }) : undefined;
-    const revisionImage = req.revision?.image && await services.llm.supportsVision().catch(() => false) ? [await req.revision.image()] : [];
+    const formWatch = !config2.runtime.formDetectionDisabled && !req.revision && (forms.allowProposals || forms.created.length) ? createRunFormWatch(assembled.context, { created: forms.created, allowProposals: forms.allowProposals, stop: () => runAbort.abort(formRestartAbort()) }) : undefined;
+    const revisionImage = req.revision?.image && await services2.llm.supportsVision().catch(() => false) ? [await req.revision.image()] : [];
     if (req.signal.aborted)
       throw new DOMException("Image generation preparation was cancelled.", "AbortError");
     const origin = originForAttempt(req.attemptKind);
@@ -53841,11 +54683,11 @@ async function generateOnce(deps, req, forms) {
       }
       return "";
     };
-    const comfyTimeout = Number(rec7(runtime.runtime).comfyuiCompletionTimeoutMs) || 600000;
+    const comfyTimeout = Number(rec8(runtime2.runtime).comfyuiCompletionTimeoutMs) || 600000;
     const creationMode = auto?.imagesAvailable ? resolveOutfitCreationMode(amConfig) : "tags-only";
     const prepareOutfits = auto ? async ({ actors, signal }) => {
-      const requested = outfitIndex ? reuseSameOutfits(outfitIndex, withoutAbsenceProposals(actors), (r) => services.log.append("info", "pipeline", `Outfit reuse: proposal "${r.proposal}" for ${r.identityKey} matches "${r.reused}"; no new outfit.`)) : actors;
-      const prepared = await auto.autoOutfit.prepareActors({
+      const requested = outfitIndex ? reuseSameOutfits(outfitIndex, withoutAbsenceProposals(actors), (r) => services2.log.append("info", "pipeline", `Outfit reuse: proposal "${r.proposal}" for ${r.identityKey} matches "${r.reused}"; no new outfit.`)) : actors;
+      const prepared2 = await auto.autoOutfit.prepareActors({
         actors: requested,
         source: sourceWithCustom,
         sourceId,
@@ -53862,17 +54704,17 @@ async function generateOnce(deps, req, forms) {
         }
       });
       if (outfitIndex)
-        recordPreparedOutfits(outfitIndex, requested, prepared.preparedOutfits);
-      return prepared;
+        recordPreparedOutfits(outfitIndex, requested, prepared2.preparedOutfits);
+      return prepared2;
     } : undefined;
-    const prepareCharacters = freeCharacters ? async (input) => {
-      const prepared = await auto.autoCharacter.prepare({ ...input, sourceId, owner: req });
-      generatedForms = Object.fromEntries(prepared.flatMap((p) => p.forms ? [[p.identityKey, p.forms]] : []));
-      return prepared;
+    const prepareCharacters = freeCharacters ? async (input2) => {
+      const prepared2 = await auto.autoCharacter.prepare({ ...input2, sourceId, owner: req });
+      generatedForms = Object.fromEntries(prepared2.flatMap((p) => p.forms ? [[p.identityKey, p.forms]] : []));
+      return prepared2;
     } : undefined;
     const input = {
       automaticRetryManaged: true,
-      imageRetryCount: config.runtime.generationAutoRetryCount,
+      imageRetryCount: config2.runtime.generationAutoRetryCount,
       generationType: generationTypeFor(origin, !req.automatic, !!req.revision),
       sessionContext: {
         chatKey,
@@ -53880,12 +54722,12 @@ async function generateOnce(deps, req, forms) {
         messageIndex,
         messageId: continuityMessageId,
         displayName: req.activityLabel,
-        slotIds: req.slots.map((s) => s.slotId),
+        slotIds: req.slots.map((s3) => s3.slotId),
         targetImageCount: W.max,
         matchedAssetCount: W.min,
         totalAssetCount: W.max
       },
-      analysisConfig: engineAnalysisConfig(config.analysis, await services.llm.analyzerTarget().catch(() => null)),
+      analysisConfig: engineAnalysisConfig(config2.analysis, await services2.llm.analyzerTarget().catch(() => null)),
       novelAIConfig: { ...resolveNovelAIRunConfig2(amConfig, { sourceId }), apiKey: "lumiverse-connection" },
       ...req.revision ? {
         revisionDirection: req.revision.direction,
@@ -53894,8 +54736,8 @@ async function generateOnce(deps, req, forms) {
         ...req.revision.imageToImage ? { novelAIImageToImage: req.revision.imageToImage, novelAIImageToImageStrength: req.revision.imageToImageStrength, novelAIImageToImageNoise: req.revision.imageToImageNoise } : {}
       } : {},
       generationProvider: engineProvider,
-      ...execution.resolution ? { requestedSizeId: execution.resolution.id, requestedSize: resolveImageSize2(execution.resolution.id, config.runtime.customImageSizes ?? []) ?? { ...execution.resolution } } : {},
-      customImageSizes: config.runtime.customImageSizes ?? [],
+      ...execution.resolution ? { requestedSizeId: execution.resolution.id, requestedSize: resolveImageSize2(execution.resolution.id, config2.runtime.customImageSizes ?? []) ?? { ...execution.resolution } } : {},
+      customImageSizes: config2.runtime.customImageSizes ?? [],
       forceAiChoiceCoordinates: execution.aiCoordinates !== true,
       forceRating: fixedRating,
       comfyUI: {
@@ -53926,11 +54768,11 @@ async function generateOnce(deps, req, forms) {
       assertAssetPersistenceAvailable: async () => {
         return;
       },
-      applyV5Continuity: async (state) => {
+      applyV5Continuity: async (state2) => {
         await req.assertTarget();
         commitContinuity = commitWith((info) => persistV5ContinuityState2({
           basisState: hr,
-          continuity: state,
+          continuity: state2,
           chatKey,
           chatIndex: 0,
           messageIndex,
@@ -53941,19 +54783,19 @@ async function generateOnce(deps, req, forms) {
       },
       persistGeneratedImage: async (image) => {
         await req.assertTarget();
-        const decision = rec7(image.decision);
+        const decision = rec8(image.decision);
         const slotNumber = Number(decision.slot_number ?? decision.slotNumber);
-        const slot = Number.isInteger(slotNumber) ? req.slots.find((s) => s.index === slotNumber) : undefined;
+        const slot = Number.isInteger(slotNumber) ? req.slots.find((s3) => s3.index === slotNumber) : undefined;
         if (!slot)
           throw new Error(PIPELINE_TEXT.slotMismatch.en);
-        const generation = rec7(image.generation);
-        const meta = rec7(generation.providerMetadata);
+        const generation = rec8(image.generation);
+        const meta = rec8(generation.providerMetadata);
         const imageId = str6(meta.imageId) || str6(generation.requestId);
         if (!imageId)
           throw new Error("The image provider returned no image id.");
-        const actors = (Array.isArray(image.actors) ? image.actors : []).map(rec7);
+        const actors = (Array.isArray(image.actors) ? image.actors : []).map(rec8);
         const key = str6(actors.find((a) => str6(a.identityKey))?.identityKey) || str6(decision.lorebook_prompt_key);
-        const label = idLabel(key) || str6(actors[0]?.identityName) || character.name;
+        const label = idLabel(key) || str6(actors[0]?.identityName) || character2.name;
         const assetName = createGeneratedAssetName({ label, kind: "chat", ...UUID_RE.test(imageId) ? { id: imageId } : {} });
         const width = Math.max(0, Math.round(Number(generation.width) || 0));
         const height = Math.max(0, Math.round(Number(generation.height) || 0));
@@ -53970,11 +54812,11 @@ async function generateOnce(deps, req, forms) {
           generationOrigin: origin,
           ...req.revision?.sourceEntryId ? { parentEntryId: req.revision.sourceEntryId } : {}
         };
-        const providerPrompt = rec7(image.providerPrompt);
-        const record = rec7(image.generationRecord);
-        const recordRequest = rec7(record.request);
-        const plan = rec7(image.promptPlan);
-        const novelAIConfig = image.novelAIConfig ? { ...rec7(image.novelAIConfig) } : undefined;
+        const providerPrompt = rec8(image.providerPrompt);
+        const record = rec8(image.generationRecord);
+        const recordRequest = rec8(record.request);
+        const plan = rec8(image.promptPlan);
+        const novelAIConfig = image.novelAIConfig ? { ...rec8(image.novelAIConfig) } : undefined;
         if (novelAIConfig)
           delete novelAIConfig.apiKey;
         const analysis = analysisRecordOf(image);
@@ -53997,7 +54839,7 @@ async function generateOnce(deps, req, forms) {
           positivePrompt: str6(recordRequest.positive) || str6(providerPrompt.positivePrompt),
           negativePrompt: str6(recordRequest.negative) || str6(providerPrompt.negativePrompt),
           characters: (Array.isArray(recordRequest.characters) ? recordRequest.characters : Array.isArray(providerPrompt.characterPrompts) ? providerPrompt.characterPrompts : []).map((c) => {
-            const r = rec7(c);
+            const r = rec8(c);
             return {
               prompt: str6(r.prompt),
               negativePrompt: str6(r.negativePrompt ?? r.uc),
@@ -54019,7 +54861,7 @@ async function generateOnce(deps, req, forms) {
           promptKey: key,
           presetId: str6(decision.preset_id ?? decision.composition_id),
           analyzerText: str6(decision.reason ?? decision.body_action),
-          sentParameters: rec7(meta.sentParameters),
+          sentParameters: rec8(meta.sentParameters),
           generationOrigin: origin,
           ...entry.parentEntryId ? { parentEntryId: entry.parentEntryId } : {},
           ...analysis ? { analysis } : {}
@@ -54031,11 +54873,11 @@ async function generateOnce(deps, req, forms) {
       signal: runAbort.signal,
       onEvent(e) {
         if (e.type === "jev-selection") {
-          req.onJevSelection?.(jevSelectionProgress(rec7(e.jevSelection)));
+          req.onJevSelection?.(jevSelectionProgress(rec8(e.jevSelection)));
           return;
         }
         if (e.type === "retry-errors") {
-          const retry = rec7(e.imageRetry);
+          const retry = rec8(e.imageRetry);
           const imageRetry = Number(retry.attempt) > 0 ? { attempt: Number(retry.attempt), total: Number(retry.total) || 0 } : undefined;
           req.onRetryErrors?.(Array.isArray(e.retryErrors) ? e.retryErrors : [], imageRetry);
           return;
@@ -54049,8 +54891,8 @@ async function generateOnce(deps, req, forms) {
         const phase = e.analysisComplete === false || e.phase === "analyzing-preset" ? "analyzing-preset" : e.phase === "analyzing-modifiers" ? "analyzing-modifiers" : e.phase === "planning" ? "planning" : e.phase === "generating" || e.phase === "saving" ? "generating" : e.phase === "applying-continuity" || e.phase === "complete" ? "committing" : null;
         if (phase === "planning" || phase === "generating" || phase === "committing")
           analyzerCompleted = true;
-        const session = rec7(e.session);
-        const progress = rec7(session.progress);
+        const session = rec8(e.session);
+        const progress = rec8(session.progress);
         if (phase)
           req.onPhase?.(phase, {
             imageIndex: Number.isFinite(Number(e.imageIndex)) ? Number(e.imageIndex) : undefined,
@@ -54071,17 +54913,17 @@ async function generateOnce(deps, req, forms) {
       ...req.ground ? { ground: req.ground } : {},
       ...req.infill ? { infill: req.infill } : {},
       analysisConfig
-    }, config);
+    }, config2);
     try {
       try {
         await runEngine(input);
       } catch (e) {
         if (!isLostSplitPlan(e) || !skipSlotIndexes.length || entries.length || req.signal.aborted)
           throw e;
-        const context = remainderAnalyzerContext(assembled.context, skipSlotIndexes, W.max);
-        services.log.append("warn", "pipeline", context ? `The saved analysis plan of this partial run is gone (the extension restarted, or the settings changed). Analyzing again for the ${context.targetImageCount} missing image(s); the saved ones are kept.` : "The saved analysis plan of this partial run is gone, and no image is missing; nothing to generate.");
-        if (context)
-          await runEngine({ ...input, skipSlotNumbers: [], analyzerInput: { ...rec7(input.analyzerInput), checkpointPolicy: "restart-analysis", context } });
+        const context2 = remainderAnalyzerContext(assembled.context, skipSlotIndexes, W.max);
+        services2.log.append("warn", "pipeline", context2 ? `The saved analysis plan of this partial run is gone (the extension restarted, or the settings changed). Analyzing again for the ${context2.targetImageCount} missing image(s); the saved ones are kept.` : "The saved analysis plan of this partial run is gone, and no image is missing; nothing to generate.");
+        if (context2)
+          await runEngine({ ...input, skipSlotNumbers: [], analyzerInput: { ...rec8(input.analyzerInput), checkpointPolicy: "restart-analysis", context: context2 } });
       }
       await req.assertTarget();
     } catch (e) {
@@ -54145,7 +54987,7 @@ function toMessageView(raw, fallbackIndex) {
   const isUser = raw.is_user === true;
   const role = raw.role === "system" || raw.role === "user" || raw.role === "assistant" ? raw.role : isUser ? "user" : "assistant";
   const content = typeof raw.content === "string" ? raw.content : "";
-  const swipes = Array.isArray(raw.swipes) && raw.swipes.length ? raw.swipes.map((s) => typeof s === "string" ? s : "") : [content];
+  const swipes = Array.isArray(raw.swipes) && raw.swipes.length ? raw.swipes.map((s3) => typeof s3 === "string" ? s3 : "") : [content];
   const swipeId = Number.isSafeInteger(raw.swipe_id) && raw.swipe_id >= 0 && raw.swipe_id < swipes.length ? raw.swipe_id : 0;
   return {
     id,
@@ -54174,8 +55016,8 @@ function swipeContent(view, swipeIndex) {
 function isIllustratableMessage(view, swipeIndex = view?.swipeId ?? 0) {
   if (!view || view.role !== "assistant" || view.isUser)
     return false;
-  const text = swipeContent(view, swipeIndex);
-  return !!text && !!text.trim();
+  const text5 = swipeContent(view, swipeIndex);
+  return !!text5 && !!text5.trim();
 }
 async function writeSwipeContent(host, chatId, view, swipeIndex, content) {
   if (swipeIndex === view.swipeId) {
@@ -54241,7 +55083,7 @@ class HostGenerationTracker {
 }
 
 // src/backend/pipeline/controller.ts
-var rec8 = (v) => v && typeof v === "object" && !Array.isArray(v) ? v : {};
+var rec9 = (v) => v && typeof v === "object" && !Array.isArray(v) ? v : {};
 var str7 = (v) => v == null ? "" : String(v).trim();
 var sleep3 = (ms, signal) => new Promise((resolve) => {
   const t = setTimeout(done, ms);
@@ -54261,21 +55103,21 @@ var STREAM_WAIT_MAX_MS = 5 * 60000;
 var STREAM_WAIT_POLL_MS = 250;
 var AUTO_GENERATION_TYPES = new Set(["", "normal", "swipe", "regenerate"]);
 var WEIGHT_OPEN = /^[-+]?(?:\d+(?:\.\d*)?|\.\d+)::/u;
-var promptTags = (text) => [...text.matchAll(/[^,\n]+/gu)].flatMap((m) => {
+var promptTags = (text5) => [...text5.matchAll(/[^,\n]+/gu)].flatMap((m) => {
   const body = m[0].trim();
   if (!body)
     return [];
   const start = m.index + m[0].length - m[0].trimStart().length;
   return [{ start, end: start + body.length, body, key: body.replace(WEIGHT_OPEN, "").replace(/\s*::$/u, "").replace(/\s+/gu, " ").trim().toLowerCase() }];
 });
-function findPromptSegment(text, segment) {
-  const exact = text.indexOf(segment);
+function findPromptSegment(text5, segment) {
+  const exact = text5.indexOf(segment);
   if (exact >= 0)
     return { start: exact, end: exact + segment.length };
   const wanted = new Set(promptTags(segment).map((t) => t.key).filter(Boolean));
   if (!wanted.size)
     return null;
-  const tags = promptTags(text);
+  const tags = promptTags(text5);
   let best = null;
   for (let i = 0;i < tags.length; i += 1) {
     if (!wanted.has(tags[i].key))
@@ -54304,7 +55146,7 @@ function findPromptSegment(text, segment) {
     from -= 1;
   return { start: tags[from].start, end: tags[best.to].end };
 }
-function createChatPipelineController(services, engine, options = {}) {
+function createChatPipelineController(services2, engine, options = {}) {
   const now = options.now ?? (() => Date.now());
   const tracker = new HostGenerationTracker({ now, maxAgeMs: STREAM_WAIT_MAX_MS });
   const publishDelays = options.publishRetry?.delaysMs?.length ? options.publishRetry.delaysMs : PUBLISH_RETRY_DELAYS;
@@ -54326,11 +55168,11 @@ function createChatPipelineController(services, engine, options = {}) {
   let seq = 0;
   const nextId = (prefix) => `${prefix}:${now().toString(36)}:${(++seq).toString(36)}`;
   const k = (chatId, key) => `${chatId}\x00${key}`;
-  const emitProgress = (job) => services.events.emit("generation.progress", jsonClone(job.snapshot));
-  const emitChanged = (chatId, messageKeys) => services.events.emit("chatData.changed", { chatId, messageKeys: [...new Set(messageKeys)] });
+  const emitProgress = (job) => services2.events.emit("generation.progress", jsonClone(job.snapshot));
+  const emitChanged = (chatId, messageKeys) => services2.events.emit("chatData.changed", { chatId, messageKeys: [...new Set(messageKeys)] });
   const log = (level, message, details) => {
     try {
-      services.log.append(level, "pipeline", message, details);
+      services2.log.append(level, "pipeline", message, details);
     } catch {}
   };
   const retainJobs = () => {
@@ -54411,22 +55253,22 @@ function createChatPipelineController(services, engine, options = {}) {
       attemptKind: job.snapshot.attemptKind,
       ...error ? { error } : {}
     });
-    services.events.emit("generation.finished", { jobId: job.snapshot.jobId, chatId: job.target.chatId, messageKey: job.planKey, result, ...error ? { error } : {} });
+    services2.events.emit("generation.finished", { jobId: job.snapshot.jobId, chatId: job.target.chatId, messageKey: job.planKey, result, ...error ? { error } : {} });
   };
-  const getChat = async (chatId) => services.sources.getChat(chatId);
+  const getChat = async (chatId) => services2.sources.getChat(chatId);
   const findMessage = (messages, messageId) => {
     const index = messages.findIndex((m) => m.id === messageId);
     return { index, view: index >= 0 ? messages[index] : undefined };
   };
   const targetGuard = (target) => async () => {
-    const messages = await loadMessages(services.host, target.chatId);
+    const messages = await loadMessages(services2.host, target.chatId);
     const { view } = findMessage(messages, target.messageId);
     if (!view || swipeContent(view, target.swipeIndex) === null)
       throw Object.assign(new Error(PIPELINE_TEXT.targetChanged.en), { name: "ChatResponseTargetChangedError", retryable: false });
   };
-  const nativeVisibility = async (config, characterId) => {
-    const document2 = await services.storage.loadCharacterDocument(characterId);
-    return { visibility: resolveEffectiveConfig(config, { characterId, document: document2 }).nativeAssetVisibility, document: document2 };
+  const nativeVisibility = async (config2, characterId) => {
+    const document2 = await services2.storage.loadCharacterDocument(characterId);
+    return { visibility: resolveEffectiveConfig(config2, { characterId, document: document2 }).nativeAssetVisibility, document: document2 };
   };
   const publishOnce = async (chatId, planKey) => {
     const historyId = planKey.replace(/^illustration:/u, "");
@@ -54435,15 +55277,15 @@ function createChatPipelineController(services, engine, options = {}) {
       return "missing";
     if (tracker.isStreaming(chatId, parsed.messageId))
       return "streaming";
-    const messages = await loadMessages(services.host, chatId);
+    const messages = await loadMessages(services2.host, chatId);
     const { view } = findMessage(messages, parsed.messageId);
     const content = view ? swipeContent(view, parsed.swipeIndex) : null;
     if (!view || view.role !== "assistant" || content === null)
       return "missing";
-    const [doc, config, chat] = await Promise.all([services.storage.loadChatData(chatId), services.storage.loadConfig(), getChat(chatId)]);
-    const characterId = await speakingCharacterId(services, chat, view);
-    const { visibility, document: document2 } = await nativeVisibility(config, characterId);
-    const selection = bakeSelection(doc, planKey, { chatId, messageId: parsed.messageId, swipeIndex: parsed.swipeIndex, widthPercent: config.runtime.chatImageWidthPercent });
+    const [doc, config2, chat2] = await Promise.all([services2.storage.loadChatData(chatId), services2.storage.loadConfig(), getChat(chatId)]);
+    const characterId = await speakingCharacterId(services2, chat2, view);
+    const { visibility, document: document2 } = await nativeVisibility(config2, characterId);
+    const selection = bakeSelection(doc, planKey, { chatId, messageId: parsed.messageId, swipeIndex: parsed.swipeIndex, widthPercent: config2.runtime.chatImageWidthPercent });
     const result = bakeMessage({
       content,
       messageKey: planKey,
@@ -54453,15 +55295,15 @@ function createChatPipelineController(services, engine, options = {}) {
     });
     if (!result.changed)
       return "published";
-    const fresh = findMessage(await loadMessages(services.host, chatId), parsed.messageId).view;
+    const fresh = findMessage(await loadMessages(services2.host, chatId), parsed.messageId).view;
     if (!fresh || swipeContent(fresh, parsed.swipeIndex) !== content)
       return tracker.isStreaming(chatId, parsed.messageId) ? "streaming" : "missing";
     if (tracker.isStreaming(chatId, parsed.messageId))
       return "streaming";
-    await writeSwipeContent(services.host, chatId, fresh, parsed.swipeIndex, result.text);
+    await writeSwipeContent(services2.host, chatId, fresh, parsed.swipeIndex, result.text);
     return "published";
   };
-  const publish = (chatId, planKey, attempt = 0) => {
+  const publish = (chatId, planKey, attempt2 = 0) => {
     const key = k(chatId, parseHistoryMessageId(planKey.replace(/^illustration:/u, ""))?.messageId ?? planKey);
     const run = (publishChains.get(key) ?? Promise.resolve()).then(() => publishOnce(chatId, planKey), () => publishOnce(chatId, planKey));
     const tail = run.catch(() => {
@@ -54478,21 +55320,21 @@ function createChatPipelineController(services, engine, options = {}) {
         return;
       const pending = publishRetries.get(retryKey);
       if (pending) {
-        pending.attempt = Math.min(pending.attempt, attempt + 1);
+        pending.attempt = Math.min(pending.attempt, attempt2 + 1);
         return;
       }
-      if (attempt >= publishMaxAttempts) {
+      if (attempt2 >= publishMaxAttempts) {
         log("warn", "Gave up updating the illustrated message (still streaming, or the host write failed); retrying when a generation in the chat ends.", { chatId, planKey });
         const keys = stalePublishes.get(chatId) ?? new Set;
         stalePublishes.set(chatId, keys.add(planKey));
         return;
       }
       const entry = {
-        attempt: attempt + 1,
+        attempt: attempt2 + 1,
         timer: setTimeout(() => {
           publishRetries.delete(retryKey);
           publish(chatId, planKey, entry.attempt).then((r) => r === "published" && emitChanged(chatId, [planKey])).catch((e) => log("warn", "Illustration publish retry failed", toRpcError(e)));
-        }, publishDelays[attempt] ?? publishDelays.at(-1))
+        }, publishDelays[attempt2] ?? publishDelays.at(-1))
       };
       publishRetries.set(retryKey, entry);
     };
@@ -54522,19 +55364,19 @@ function createChatPipelineController(services, engine, options = {}) {
   const autoRetryable = (error) => {
     if (!error || isCancellation(error))
       return false;
-    const r = rec8(error);
-    const inner = error instanceof RpcFailure ? rec8(error.error) : rec8(r.rpcError);
+    const r = rec9(error);
+    const inner = error instanceof RpcFailure ? rec9(error.error) : rec9(r.rpcError);
     const retryable = r.retryable ?? inner.retryable;
     if (retryable === false)
       return false;
     if (error instanceof RpcFailure && error.error.code === "timeout")
       return true;
-    const code = str7(r.code) || str7(inner.detailCode) || (error instanceof TypeError ? str7(rec8(r.cause).code) : "");
+    const code = str7(r.code) || str7(inner.detailCode) || (error instanceof TypeError ? str7(rec9(r.cause).code) : "");
     if (["ANALYZER_NETWORK", "ANALYZER_TIMEOUT", "ANALYZER_PROVIDER_INTERRUPTED", "REQUEST_TIMEOUT"].includes(code))
       return true;
     if (code && code !== "ANALYZER_HTTP")
       return false;
-    const details = rec8(inner.details);
+    const details = rec9(inner.details);
     const status = Number(r.httpStatus ?? r.status ?? details.httpStatus ?? details.status);
     return status === 408 || status === 429 || status >= 500 && status < 600;
   };
@@ -54545,7 +55387,7 @@ function createChatPipelineController(services, engine, options = {}) {
     return base.code === "internal" ? { ...base, code: "provider-error", retryable: base.retryable ?? true } : base;
   };
   const savePlan = async (chatId, plan) => {
-    await services.storage.updateChatData(chatId, (doc) => {
+    await services2.storage.updateChatData(chatId, (doc) => {
       storePlanAndTree(doc, plan);
       return doc;
     });
@@ -54580,14 +55422,14 @@ function createChatPipelineController(services, engine, options = {}) {
       if (signal.aborted)
         return { kind: "cancelled" };
       if (opts.automatic) {
-        const shown = findMessage(await loadMessages(services.host, chatId), messageId).view;
+        const shown = findMessage(await loadMessages(services2.host, chatId), messageId).view;
         if (shown && shown.swipeId !== swipeIndex)
           return { kind: "cancelled" };
       }
     }
-    const config = await services.storage.loadConfig();
-    const chat = await getChat(chatId);
-    const messages = await loadMessages(services.host, chatId);
+    const config2 = await services2.storage.loadConfig();
+    const chat2 = await getChat(chatId);
+    const messages = await loadMessages(services2.host, chatId);
     const { index: target, view } = findMessage(messages, messageId);
     const content = view ? swipeContent(view, swipeIndex) : null;
     if (!view || view.role !== "assistant" || content === null)
@@ -54596,7 +55438,7 @@ function createChatPipelineController(services, engine, options = {}) {
       return { kind: "blocked", error: labelError("bad-request", PIPELINE_TEXT.emptyContent) };
     if (tracker.isStreaming(chatId))
       return { kind: "blocked", error: labelError("busy", PIPELINE_TEXT.busy, { retryable: true }) };
-    const doc0 = await services.storage.loadChatData(chatId);
+    const doc0 = await services2.storage.loadChatData(chatId);
     let plan = ensurePlan(doc0, historyId, view.index);
     const previous = { status: plan.status, error: plan.error };
     const attemptKind = opts.automatic ? "automatic" : opts.attemptKind ?? nextIllustrationAttempt(plan);
@@ -54607,7 +55449,7 @@ function createChatPipelineController(services, engine, options = {}) {
       retryMemory.delete(skey);
     if (attemptKind === "retry" && !opts.settings && !memory?.settings)
       log("info", "No settings snapshot for this retry; it uses the current chat image settings.", { chatId, planKey });
-    const settings = opts.settings ?? memory?.settings ?? await services.storage.loadChatImageGenerationSettings();
+    const settings = opts.settings ?? memory?.settings ?? await services2.storage.loadChatImageGenerationSettings();
     const analysisConfig = opts.revision ? undefined : opts.analysisConfig ?? memory?.analysisConfig;
     const runSettings = opts.countPolicy ? { ...settings, countPolicy: opts.countPolicy } : settings;
     const split = runSettings.analysisMode === "split" && !opts.revision;
@@ -54644,46 +55486,46 @@ function createChatPipelineController(services, engine, options = {}) {
       }
     }
     try {
-      const characterId = await speakingCharacterId(services, chat, view);
-      const document2 = await services.storage.loadCharacterDocument(characterId);
-      const visibility = resolveEffectiveConfig(config, { characterId, document: document2 }).nativeAssetVisibility;
+      const characterId = await speakingCharacterId(services2, chat2, view);
+      const document2 = await services2.storage.loadCharacterDocument(characterId);
+      const visibility = resolveEffectiveConfig(config2, { characterId, document: document2 }).nativeAssetVisibility;
       const built = messageSlots(planKey, content, nativeDetectorsFor(characterId, "", document2));
-      const slots = built.slots.map((s) => ({ ...s }));
-      const revisionSlot = opts.revision ? slots.find((s) => s.slotId === opts.revision.slotId) : undefined;
+      const slots2 = built.slots.map((s3) => ({ ...s3 }));
+      const revisionSlot = opts.revision ? slots2.find((s3) => s3.slotId === opts.revision.slotId) : undefined;
       if (opts.revision && !revisionSlot)
         throw new RpcFailure(labelError("conflict", PIPELINE_TEXT.noSlots));
       const updateCount = opts.automatic || attemptKind === "initial" || attemptKind === "reroll" || attemptKind === "retry" && !analyzerDone;
-      plan = { ...plan, slots, ...updateCount ? { countPolicy, requestedCount: Math.max(1, countPolicy.max) } : {}, status: "generating", error: "" };
+      plan = { ...plan, slots: slots2, ...updateCount ? { countPolicy, requestedCount: Math.max(1, countPolicy.max) } : {}, status: "generating", error: "" };
       await savePlan(chatId, plan);
-      if (!slots.length)
+      if (!slots2.length)
         throw new RpcFailure(labelError("bad-request", PIPELINE_TEXT.noSlots, { retryable: false }));
       const requestedCount = opts.revision ? 1 : plan.requestedCount;
       job.snapshot.requestedCount = requestedCount;
       setPhase(job, "analyzing-preset", { imageCount: requestedCount });
       const hasEntries = plan.entries.length > 0 || plan.revisions.some((r) => r.entries.length > 0);
       const activityLabel = opts.automatic ? hasEntries ? "Regenerate" : "Chat" : attemptKind === "initial" ? "Previous" : "Regenerate";
-      const result = await generateMessageIllustrations({ services, engine, ...options.getModules ? { getModules: options.getModules } : {}, replayOutfits }, {
+      const result = await generateMessageIllustrations({ services: services2, engine, ...options.getModules ? { getModules: options.getModules } : {}, replayOutfits }, {
         chatId,
-        chat,
+        chat: chat2,
         messages,
         target,
         swipeIndex,
         historyId,
         planKey,
         clean: built.clean,
-        slots: revisionSlot ? [revisionSlot] : slots,
+        slots: revisionSlot ? [revisionSlot] : slots2,
         countPolicy: opts.revision ? fixedCountPolicy(1) : plan.countPolicy,
         attemptKind,
         automatic: opts.automatic,
         revisionId,
         existingEntries,
         deletedSlotIndices: attemptKind === "retry" ? plan.revisions.find((r) => r.revisionId === revisionId)?.deletedSlotIndices ?? [] : [],
-        ...split ? { splitAnalysis: { totalCount: countPolicy.max, batchSize: runSettings.splitAnalysis.batchSize, retries: config.runtime.generationAutoRetryCount, revision: revisionId } } : {},
+        ...split ? { splitAnalysis: { totalCount: countPolicy.max, batchSize: runSettings.splitAnalysis.batchSize, retries: config2.runtime.generationAutoRetryCount, revision: revisionId } } : {},
         ...opts.revision ? { revision: opts.revision } : {},
         ...analysisConfig !== undefined ? { analysisConfig } : {},
         jobId: job.snapshot.jobId,
         activityLabel,
-        config,
+        config: config2,
         settings: runSettings,
         chatData: doc0,
         signal,
@@ -54728,12 +55570,12 @@ function createChatPipelineController(services, engine, options = {}) {
       let finalPlan = plan;
       let errorText = "";
       let errorKo;
-      const written = await services.storage.updateChatData(chatId, async (doc) => {
+      const written = await services2.storage.updateChatData(chatId, async (doc) => {
         const base = reconcilePlanWithTree(plan, doc.history);
-        const current = base.revisions.find((r) => r.revisionId === revisionId);
-        const merged = revisionTarget || attemptKind === "retry" ? mergeEntries(current?.entries ?? revisionTarget?.entries ?? existingEntries, result.entries) : result.entries;
+        const current2 = base.revisions.find((r) => r.revisionId === revisionId);
+        const merged = revisionTarget || attemptKind === "retry" ? mergeEntries(current2?.entries ?? revisionTarget?.entries ?? existingEntries, result.entries) : result.entries;
         const resolved = revisionTarget ? Math.min(base.slots.length, distinctSlotCount(merged)) : Math.min(base.slots.length, Math.max(1, result.resolvedCount));
-        const deleted = (current?.deletedSlotIndices ?? []).filter((i) => !merged.some((e) => e.slotIndex === i)).length;
+        const deleted = (current2?.deletedSlotIndices ?? []).filter((i) => !merged.some((e) => e.slotIndex === i)).length;
         const missing = Math.max(0, resolved - distinctSlotCount(merged) - deleted);
         const status = missing > 0 || result.error ? "error" : "complete";
         if (missing > 0 || result.error) {
@@ -54749,9 +55591,9 @@ function createChatPipelineController(services, engine, options = {}) {
         const createdAt = now();
         let next;
         const patchRevision = (id, patch) => base.revisions.map((r) => r.revisionId === id ? { ...r, ...patch } : r);
-        if (current && attemptKind === "retry") {
+        if (current2 && attemptKind === "retry") {
           next = { ...base, status, requestedCount: resolved, entries: merged, assetHints, revisions: patchRevision(revisionId, { requestedCount: resolved, status, entries: merged, error: errorText }), activeRevisionId: revisionId, error: errorText };
-        } else if (current && revisionTarget) {
+        } else if (current2 && revisionTarget) {
           next = { ...base, status, entries: merged, assetHints, revisions: patchRevision(revisionId, { status, entries: merged, error: errorText }), activeRevisionId: revisionId, error: errorText };
         } else if (!merged.length) {
           next = { ...base, status, requestedCount: resolved, assetHints, error: errorText };
@@ -54782,9 +55624,9 @@ function createChatPipelineController(services, engine, options = {}) {
         return doc;
       });
       if (result.records.length)
-        await updateSidecar(services.storage, chatId, (s) => {
+        await updateSidecar(services2.storage, chatId, (s3) => {
           for (const r of result.records)
-            s.records[r.entryId] = r;
+            s3.records[r.entryId] = r;
         }, written.history).catch((e) => log("warn", "Generation records could not be saved", toRpcError(e)));
       const published = await publishCommitted(chatId, planKey);
       if (published === "missing")
@@ -54809,9 +55651,9 @@ function createChatPipelineController(services, engine, options = {}) {
         return { kind: "cancelled" };
       }
       const error = errorOf(e);
-      await services.storage.updateChatData(chatId, (doc) => {
-        const current = reconcilePlanWithTree(plan, doc.history);
-        storePlanAndTree(doc, { ...current, status: "error", error: error.message });
+      await services2.storage.updateChatData(chatId, (doc) => {
+        const current2 = reconcilePlanWithTree(plan, doc.history);
+        storePlanAndTree(doc, { ...current2, status: "error", error: error.message });
         return doc;
       }).catch((err) => log("error", "Illustration plan persistence failed", toRpcError(err)));
       emitChanged(chatId, [planKey]);
@@ -54820,13 +55662,13 @@ function createChatPipelineController(services, engine, options = {}) {
   };
   const runMessageJob = async (job, opts) => {
     const key = k(job.target.chatId, job.planKey);
-    let current = opts;
+    let current2 = opts;
     try {
-      const retries = Math.max(0, Math.min(10, (await services.storage.loadConfig()).runtime.generationAutoRetryCount));
-      for (let attempt = 0;; attempt += 1) {
+      const retries = Math.max(0, Math.min(10, (await services2.storage.loadConfig()).runtime.generationAutoRetryCount));
+      for (let attempt2 = 0;; attempt2 += 1) {
         if (job.controller.signal.aborted)
           return finishJob(job, "cancelled", "cancelled");
-        const outcome = await runMessageOnce(job, current);
+        const outcome = await runMessageOnce(job, current2);
         if (outcome.kind === "completed")
           return finishJob(job, "completed", "success");
         if (outcome.kind === "cancelled")
@@ -54835,12 +55677,12 @@ function createChatPipelineController(services, engine, options = {}) {
           return finishJob(job, "blocked", "error", outcome.error);
         const run = job.retryErrors?.run ?? [];
         setRetryErrors(job, { run: appendRetryError2(run, retryErrorRecord2({ ...outcome.error, code: outcome.error.detailCode ?? outcome.error.code }, (run.at(-1)?.attempt ?? 0) + 1, "분석·생성")) });
-        if (!outcome.autoRetryable || attempt >= retries)
+        if (!outcome.autoRetryable || attempt2 >= retries)
           return finishJob(job, "failed", outcome.partial ? "partial" : "error", outcome.error);
-        job.snapshot.progress = phaseProgress("planned", { retry: { attempt: attempt + 1, total: retries } });
+        job.snapshot.progress = phaseProgress("planned", { retry: { attempt: attempt2 + 1, total: retries } });
         emitProgress(job);
         await sleep3(AUTO_RETRY_DELAY_MS, job.controller.signal);
-        current = { ...current, automatic: false, attemptKind: current.revision ? current.attemptKind : "retry", settings: undefined, waitForChat: true };
+        current2 = { ...current2, automatic: false, attemptKind: current2.revision ? current2.attemptKind : "retry", settings: undefined, waitForChat: true };
       }
     } catch (e) {
       finishJob(job, isAbortLike(e) ? "cancelled" : "failed", isAbortLike(e) ? "cancelled" : "error", isAbortLike(e) ? undefined : errorOf(e));
@@ -54878,11 +55720,11 @@ function createChatPipelineController(services, engine, options = {}) {
     const t = targetOfKey(chatId, planKey);
     return toHistoryMessageId(t.messageId, t.swipeIndex);
   };
-  const recordFor = async (chatId, entryId) => (await readSidecar(services.storage, chatId)).records[entryId] ?? null;
+  const recordFor = async (chatId, entryId) => (await readSidecar(services2.storage, chatId)).records[entryId] ?? null;
   const charactersOf = (record) => {
     const configChars = Array.isArray(record.novelAIConfig?.characterPrompts) ? record.novelAIConfig.characterPrompts : [];
     return record.characters.map((c, i) => {
-      const cfg = rec8(configChars[i]);
+      const cfg = rec9(configChars[i]);
       return {
         prompt: c.prompt,
         uc: c.negativePrompt,
@@ -54920,45 +55762,45 @@ function createChatPipelineController(services, engine, options = {}) {
     en: "Editing made the artist prompt segment undetectable. Edit the artist part and the rest separately in the original.",
     ko: "편집으로 작가 프롬프트 구간을 확인할 수 없습니다. 원본에서 작가 구간과 나머지 내용을 나누어 편집해 주세요."
   };
-  const replaceSegment = (text, oldSegments, nextSegment) => {
-    const froms = [...new Set(oldSegments.map((s) => s.trim()).filter(Boolean))];
+  const replaceSegment = (text5, oldSegments, nextSegment) => {
+    const froms = [...new Set(oldSegments.map((s3) => s3.trim()).filter(Boolean))];
     if (!froms.length)
-      return nextSegment.trim() ? text.trim() ? `${text.trim()}, ${nextSegment.trim()}` : nextSegment.trim() : text;
-    const span = froms.reduce((found, from) => found ?? findPromptSegment(text, from), null);
+      return nextSegment.trim() ? text5.trim() ? `${text5.trim()}, ${nextSegment.trim()}` : nextSegment.trim() : text5;
+    const span = froms.reduce((found, from) => found ?? findPromptSegment(text5, from), null);
     if (!span)
       throw new RpcFailure(labelError("conflict", ARTIST_SEGMENT_LOST));
-    const next = `${text.slice(0, span.start)}${nextSegment.trim()}${text.slice(span.end)}`;
+    const next = `${text5.slice(0, span.start)}${nextSegment.trim()}${text5.slice(span.end)}`;
     return next.replace(/,\s*,/gu, ",").replace(/^\s*,\s*|\s*,\s*$/gu, "").trim();
   };
   const applyArtistAndOutfits = async (chatId, record, overrides) => {
     const out = { positive: record.positivePrompt, negative: record.negativePrompt, characters: charactersOf(record), configPatch: {}, artistId: record.artistId, actors: record.actors.map((a) => ({ ...a })), trackedArtist: undefined };
     if (!overrides)
       return out;
-    const config = await services.storage.loadConfig();
+    const config2 = await services2.storage.loadConfig();
     if (overrides.artistId && overrides.artistId !== record.artistId) {
       if (record.engineProvider === "novelai") {
-        const list = listNovelAIArtists(config.characterPrompt.artistPrompts);
+        const list = listNovelAIArtists(config2.characterPrompt.artistPrompts);
         const next = list.find((a) => a.id === overrides.artistId) ?? fail2("not-found", `Artist not found: ${overrides.artistId}`);
         const old = list.find((a) => a.id === record.artistId);
-        const tracked = rec8(rec8(record.novelAIConfig).nonArtistPromptWeightArtist);
+        const tracked = rec9(rec9(record.novelAIConfig).nonArtistPromptWeightArtist);
         const own = str7(tracked.id) === str7(record.artistId) || out.positive.includes(str7(tracked.positive));
         out.positive = replaceSegment(out.positive, [own && str7(tracked.positive) || "", str7(old?.prompt)], str7(next.prompt));
         out.negative = replaceSegment(out.negative, [own && str7(tracked.negative) || "", str7(old?.negativePrompt)], str7(next.negativePrompt));
         out.trackedArtist = { id: next.id, name: next.title, positive: str7(next.prompt), negative: str7(next.negativePrompt) };
-        const o = rec8(next.novelAIOverrides);
+        const o = rec9(next.novelAIOverrides);
         for (const key of ["sampler", "noiseSchedule"])
-          out.configPatch[key] = str7(o[key]) || config.novelai[key];
+          out.configPatch[key] = str7(o[key]) || config2.novelai[key];
         for (const key of ["steps", "scale", "cfgRescale"])
           if (Number.isFinite(Number(o[key])))
             out.configPatch[key] = Number(o[key]);
       } else {
-        const entries = config.animaArtists.entries;
+        const entries = config2.animaArtists.entries;
         const next = entries.find((a) => a.id === overrides.artistId) ?? fail2("not-found", `Artist not found: ${overrides.artistId}`);
         out.positive = replaceSegment(out.positive, [str7(entries.find((a) => a.id === record.artistId)?.text)], str7(next.text));
       }
       out.artistId = overrides.artistId;
     }
-    const choices = overrides.outfitByActor && Object.keys(overrides.outfitByActor).length ? await formsByActor(record, chatId, config) : new Map;
+    const choices = overrides.outfitByActor && Object.keys(overrides.outfitByActor).length ? await formsByActor(record, chatId, config2) : new Map;
     for (const [key, outfitId] of Object.entries(overrides.outfitByActor ?? {})) {
       const actor = out.actors.find((a) => a.identityKey === key);
       if (!actor || !outfitId || actor.selectedOutfitId === outfitId)
@@ -54969,22 +55811,22 @@ function createChatPipelineController(services, engine, options = {}) {
         fail2("not-found", `Outfit not found: ${outfitId}`);
       const oldTags = outfitTags(form?.outfits.find((x) => x.id === actor.selectedOutfitId));
       const newTags = outfitTags(next);
-      const ch = out.characters.find((c) => c.actorIndex === actor.actorIndex);
-      if (record.engineProvider === "novelai" && ch)
-        ch.prompt = swapOutfitTags(ch.prompt, oldTags, newTags);
+      const ch2 = out.characters.find((c) => c.actorIndex === actor.actorIndex);
+      if (record.engineProvider === "novelai" && ch2)
+        ch2.prompt = swapOutfitTags(ch2.prompt, oldTags, newTags);
       else
         out.positive = swapOutfitTags(out.positive, oldTags, newTags);
       actor.selectedOutfitId = outfitId;
     }
     return out;
   };
-  const regenerationRequest = (record, overrides, keepSeed, config, slotId, rebuilt, fromZoom = false) => {
+  const regenerationRequest = (record, overrides, keepSeed, config2, slotId, rebuilt, fromZoom = false) => {
     const o = overrides ?? {};
-    const sections = new Map((o.sections ?? []).map((s) => [s.id, s]));
+    const sections = new Map((o.sections ?? []).map((s3) => [s3.id, s3]));
     const main = sections.get("main") ?? sections.get("provider");
-    const size = o.sizeId ? resolveImageSize2(o.sizeId, config.runtime.customImageSizes ?? []) : undefined;
-    const width = size?.width ?? (record.width || config.novelai.width);
-    const height = size?.height ?? (record.height || config.novelai.height);
+    const size = o.sizeId ? resolveImageSize2(o.sizeId, config2.runtime.customImageSizes ?? []) : undefined;
+    const width = size?.width ?? (record.width || config2.novelai.width);
+    const height = size?.height ?? (record.height || config2.novelai.height);
     const positive = o.positivePrompt ?? main?.value ?? rebuilt?.positive ?? record.positivePrompt;
     const negative = o.negativePrompt ?? main?.negativeValue ?? rebuilt?.negative ?? record.negativePrompt;
     const excluded = new Set(o.excludedCharacterIndexes ?? []);
@@ -54996,15 +55838,15 @@ function createChatPipelineController(services, engine, options = {}) {
       return typeof x === "number" && Number.isFinite(x) && typeof y === "number" && Number.isFinite(y) && !(x === 0 && y === 0) ? { x, y } : null;
     };
     const characters = (rebuilt?.characters ?? charactersOf(record)).map((c, i) => {
-      const s = sections.get(`actor:${i}`);
+      const s3 = sections.get(`actor:${i}`);
       const center = o.centers?.[i];
       if (center)
         anyCenter = true;
       const kept = keepCoords ? sentCenter(i) : null;
       return {
         ...c,
-        prompt: s?.value ?? c.prompt,
-        uc: s?.negativeValue ?? c.uc,
+        prompt: s3?.value ?? c.prompt,
+        uc: s3?.negativeValue ?? c.uc,
         ...center ? { centerX: center.x, centerY: center.y, coordinateMode: "fixed" } : o.centers && o.centers[i] === null ? { coordinateMode: "automatic" } : {},
         ...keepCoords ? kept ? { centerX: kept.x, centerY: kept.y, coordinateMode: "fixed" } : { coordinateMode: "automatic" } : {}
       };
@@ -55012,7 +55854,7 @@ function createChatPipelineController(services, engine, options = {}) {
     const seed = keepSeed ? str7(o.seed) || record.seed : "";
     if (record.engineProvider === "comfy-ui")
       return { provider: "comfy-ui", prompt: positive, negativePrompt: negative, seed, width, height };
-    const cfg = { ...rec8(record.novelAIConfig) };
+    const cfg = { ...rec9(record.novelAIConfig) };
     cfg.effort = record.novelaiSampling?.effort === "medium" ? "medium" : "high";
     delete cfg.nonArtistPromptWeight;
     delete cfg.nonArtistPromptSource;
@@ -55046,10 +55888,10 @@ function createChatPipelineController(services, engine, options = {}) {
       next.centers = centers;
     else
       delete next.centers;
-    const sections = draft.sections?.flatMap((s) => {
-      const actor = /^actor:(\d+)$/u.exec(s.id);
+    const sections = draft.sections?.flatMap((s3) => {
+      const actor = /^actor:(\d+)$/u.exec(s3.id);
       const at = actor ? kept.indexOf(Number(actor[1])) : -1;
-      return !actor ? [s] : at < 0 ? [] : [{ ...s, id: `actor:${at}` }];
+      return !actor ? [s3] : at < 0 ? [] : [{ ...s3, id: `actor:${at}` }];
     });
     if (sections?.length)
       next.sections = sections;
@@ -55063,7 +55905,7 @@ function createChatPipelineController(services, engine, options = {}) {
     const signal = job.controller.signal;
     try {
       setPhase(job, "generating", { imageIndex: 0, imageCount: 1 });
-      const [doc, config, sidecar] = await Promise.all([services.storage.loadChatData(chatId), services.storage.loadConfig(), readSidecar(services.storage, chatId)]);
+      const [doc, config2, sidecar] = await Promise.all([services2.storage.loadChatData(chatId), services2.storage.loadConfig(), readSidecar(services2.storage, chatId)]);
       const resolved = resolveHistorySlot(doc.history, { slotId, messageKey: job.planKey });
       if (!resolved)
         throw new RpcFailure(labelError("not-found", PIPELINE_TEXT.messageMissing));
@@ -55076,7 +55918,7 @@ function createChatPipelineController(services, engine, options = {}) {
           messageKo: "더 이상 지원하지 않는 이미지 제공자로 만든 이미지라 다시 생성할 수 없습니다. NovelAI 또는 ComfyUI 연결로 메시지 전체를 다시 생성하세요.",
           retryable: false
         }));
-      const target = await services.images.resolveTarget();
+      const target = await services2.images.resolveTarget();
       if (engineProviderFor(target) !== record.engineProvider)
         throw new RpcFailure(rpcError("unsupported", "The image provider changed since this image was generated. Regenerate the whole message instead.", { retryable: false }));
       const draft = sidecar.drafts[slotId]?.overrides;
@@ -55084,15 +55926,15 @@ function createChatPipelineController(services, engine, options = {}) {
       const overrides = draft || explicit ? { ...draft ?? {}, ...explicit ?? {} } : undefined;
       const keepSeed = !!overrides?.seedFixed;
       const rebuilt = await applyArtistAndOutfits(chatId, record, overrides);
-      const request = regenerationRequest(record, overrides, keepSeed, config, slotId, rebuilt, !!explicit);
-      const chat = await getChat(chatId);
-      const messages = await loadMessages(services.host, chatId);
-      const characterId = await speakingCharacterId(services, chat, findMessage(messages, job.target.messageId).view);
-      const document2 = await services.storage.loadCharacterDocument(characterId);
-      const effective = resolveEffectiveConfig(config, { characterId, document: document2 });
-      const rating = resolveFixedRating2(effective);
-      if (request.provider === "novelai" && rec8(request.config).forceCharacterCoordinates !== true)
-        request.config.useCoords = effectiveAnalysisExecution(config.runtime, effective).aiCoordinates;
+      const request = regenerationRequest(record, overrides, keepSeed, config2, slotId, rebuilt, !!explicit);
+      const chat2 = await getChat(chatId);
+      const messages = await loadMessages(services2.host, chatId);
+      const characterId = await speakingCharacterId(services2, chat2, findMessage(messages, job.target.messageId).view);
+      const document2 = await services2.storage.loadCharacterDocument(characterId);
+      const effective = resolveEffectiveConfig(config2, { characterId, document: document2 });
+      const rating2 = resolveFixedRating2(effective);
+      if (request.provider === "novelai" && rec9(request.config).forceCharacterCoordinates !== true)
+        request.config.useCoords = effectiveAnalysisExecution(config2.runtime, effective).aiCoordinates;
       const result = await engine.dispatch(request, {
         engineProvider: record.engineProvider,
         purpose: "regenerate",
@@ -55101,12 +55943,12 @@ function createChatPipelineController(services, engine, options = {}) {
         ownerChatId: chatId,
         ownerCharacterId: characterId,
         comfyuiWorkflowId: target.comfyuiWorkflowId,
-        forceRating: () => rating,
+        forceRating: () => rating2,
         onProgress: (p) => {
           job.snapshot.progress = { ...phaseProgress("generating", { regenerate: true, imageIndex: 0, imageCount: 1 }), ...p.queue ? { queue: p.queue } : {} };
           emitProgress(job);
         }
-      }, config, {
+      }, config2, {
         signal,
         onRetry: (retry, errors) => {
           setRetryErrors(job, { engine: errors });
@@ -55118,7 +55960,7 @@ function createChatPipelineController(services, engine, options = {}) {
       if (signal.aborted)
         throw new DOMException("Regeneration was cancelled.", "AbortError");
       await targetGuard(job.target)();
-      const meta = rec8(result.providerMetadata);
+      const meta = rec9(result.providerMetadata);
       const imageId = str7(meta.imageId) || str7(result.requestId);
       if (!imageId)
         throw new Error("The image provider returned no image id.");
@@ -55141,31 +55983,31 @@ function createChatPipelineController(services, engine, options = {}) {
         parentEntryId: source.entryId
       };
       setPhase(job, "committing");
-      const written = await services.storage.updateChatData(chatId, (d) => {
+      const written = await services2.storage.updateChatData(chatId, (d) => {
         const tree = appendGeneratedEntry(d.history, { slotId, messageKey: job.planKey, revisionId: resolved.revision.revisionId, entry, selectAsDefault: true });
         const plan = findPlan(d, job.planKey);
         storePlanAndTree(d, plan, tree);
         return d;
       });
-      const finalized = rec8(result.finalizedPrompt);
+      const finalized = rec9(result.finalizedPrompt);
       const excluded = new Set(overrides?.excludedCharacterIndexes ?? []);
-      const cfg = rec8(record.novelAIConfig);
+      const cfg = rec9(record.novelAIConfig);
       const novelAIConfig = record.novelAIConfig && {
         ...cfg,
         ...rebuilt.configPatch,
         ...rebuilt.trackedArtist ? { nonArtistPromptWeightArtist: rebuilt.trackedArtist } : {},
         ...Array.isArray(cfg.characterPrompts) ? { characterPrompts: cfg.characterPrompts.filter((_c, i) => !excluded.has(i)) } : {}
       };
-      await updateSidecar(services.storage, chatId, (s) => {
-        const draft = s.drafts[slotId]?.overrides;
-        if (draft && excluded.size) {
-          const next = compactDraft(draft, record.characters.length, excluded);
+      await updateSidecar(services2.storage, chatId, (s3) => {
+        const draft2 = s3.drafts[slotId]?.overrides;
+        if (draft2 && excluded.size) {
+          const next = compactDraft(draft2, record.characters.length, excluded);
           if (Object.keys(next).length)
-            s.drafts[slotId] = { overrides: next, updatedAt: now() };
+            s3.drafts[slotId] = { overrides: next, updatedAt: now() };
           else
-            delete s.drafts[slotId];
+            delete s3.drafts[slotId];
         }
-        s.records[entry.entryId] = {
+        s3.records[entry.entryId] = {
           ...record,
           entryId: entry.entryId,
           imageId,
@@ -55178,20 +56020,20 @@ function createChatPipelineController(services, engine, options = {}) {
           sizeId: overrides?.sizeId ?? record.sizeId,
           positivePrompt: str7(result.effectivePrompt) || str7(finalized.positivePrompt) || String(request.prompt ?? ""),
           negativePrompt: String(request.negativePrompt ?? ""),
-          sentParameters: rec8(meta.sentParameters),
+          sentParameters: rec9(meta.sentParameters),
           ...meta.novelaiSampling ? { novelaiSampling: meta.novelaiSampling } : {},
           generationOrigin: "regenerate",
           parentEntryId: source.entryId,
           actors: rebuilt.actors,
           ...rebuilt.artistId ? { artistId: rebuilt.artistId } : {},
           ...novelAIConfig ? { novelAIConfig } : {},
-          characters: (request.config && Array.isArray(request.config.characterPrompts) ? request.config.characterPrompts : []).map((ch, i) => ({
-            prompt: str7(ch.prompt),
-            negativePrompt: str7(ch.uc),
-            actorIndex: Number.isFinite(Number(ch.actorIndex)) ? Number(ch.actorIndex) : i,
-            centerX: Number(ch.centerX ?? 0.5),
-            centerY: Number(ch.centerY ?? 0.5),
-            ...ch.coordinateMode ? { coordinateMode: String(ch.coordinateMode) } : {}
+          characters: (request.config && Array.isArray(request.config.characterPrompts) ? request.config.characterPrompts : []).map((ch2, i) => ({
+            prompt: str7(ch2.prompt),
+            negativePrompt: str7(ch2.uc),
+            actorIndex: Number.isFinite(Number(ch2.actorIndex)) ? Number(ch2.actorIndex) : i,
+            centerX: Number(ch2.centerX ?? 0.5),
+            centerY: Number(ch2.centerY ?? 0.5),
+            ...ch2.coordinateMode ? { coordinateMode: String(ch2.coordinateMode) } : {}
           }))
         };
       }, written.history).catch((e) => log("warn", "Generation records could not be saved", toRpcError(e)));
@@ -55232,12 +56074,12 @@ function createChatPipelineController(services, engine, options = {}) {
     if (toDelete.length) {
       let statuses;
       try {
-        statuses = await services.images.deleteImages(toDelete.map((r) => r.imageId));
+        statuses = await services2.images.deleteImages(toDelete.map((r) => r.imageId));
       } catch {
         statuses = toDelete.map((r) => ({ imageId: r.imageId, status: "failed" }));
       }
       for (const r of toDelete) {
-        const status = statuses.find((s) => s.imageId === r.imageId)?.status ?? "failed";
+        const status = statuses.find((s3) => s3.imageId === r.imageId)?.status ?? "failed";
         cleanup.push({ assetName: r.assetName, status });
         if (status === "failed")
           failed.push(r);
@@ -55250,19 +56092,19 @@ function createChatPipelineController(services, engine, options = {}) {
     return e && e.kind === "generated" && !after.entriesById[id] ? [{ assetName: e.assetName, imageId: imageIdFromResultUrl(e.savedPath) ?? "" }] : [];
   });
   const providerOf = (record) => !record ? "novelai" : record.engineProvider === "comfy-ui" ? "comfy-ui" : record.engineProvider === "chan-server" || record.engineProvider === "generic" ? "other" : "novelai";
-  const formsByActor = async (record, chatId, config) => {
+  const formsByActor = async (record, chatId, config2) => {
     const out = new Map;
-    const chat = await getChat(chatId).catch(() => null);
+    const chat2 = await getChat(chatId).catch(() => null);
     for (const actor of record.actors) {
       if (!actor.identityKey)
         continue;
       try {
         let forms;
         if (actor.identityKey.startsWith("persona::"))
-          forms = resolvePersonaForms(config.characterPrompt.personaSettings, config.characterPrompt.personaGender, actor.identityKey.slice(9));
+          forms = resolvePersonaForms(config2.characterPrompt.personaSettings, config2.characterPrompt.personaGender, actor.identityKey.slice(9));
         else {
-          const owner = actor.identityKey.includes("::") ? actor.identityKey.split("::")[0] : chat?.characterId ?? "";
-          const document2 = owner ? await services.storage.loadCharacterDocument(owner) : null;
+          const owner = actor.identityKey.includes("::") ? actor.identityKey.split("::")[0] : chat2?.characterId ?? "";
+          const document2 = owner ? await services2.storage.loadCharacterDocument(owner) : null;
           forms = resolveFormCollection(document2?.characterPrompt.characterForms ?? {}, actor.identityKey, {});
         }
         const form = forms.forms.find((f) => f.id === actor.selectedFormId) ?? forms.forms.find((f) => f.id === forms.defaultFormId) ?? forms.forms[0];
@@ -55275,10 +56117,10 @@ function createChatPipelineController(services, engine, options = {}) {
   const choicesFor = async (record, chatId) => {
     if (!record)
       return {};
-    const config = await services.storage.loadConfig();
-    const artists = record.engineProvider === "novelai" ? listNovelAIArtists(config.characterPrompt.artistPrompts).map((a) => ({ id: a.id, label: a.displayTitle || a.id })) : config.animaArtists.entries.map((a) => ({ id: a.id, label: a.title || a.id }));
+    const config2 = await services2.storage.loadConfig();
+    const artists = record.engineProvider === "novelai" ? listNovelAIArtists(config2.characterPrompt.artistPrompts).map((a) => ({ id: a.id, label: a.displayTitle || a.id })) : config2.animaArtists.entries.map((a) => ({ id: a.id, label: a.title || a.id }));
     const outfitsByActor = new Map;
-    const forms = await formsByActor(record, chatId, config);
+    const forms = await formsByActor(record, chatId, config2);
     for (const actor of record.actors) {
       const form = forms.get(actor.actorIndex);
       if (form)
@@ -55297,16 +56139,16 @@ function createChatPipelineController(services, engine, options = {}) {
       const actor = record.actors.find((a) => a.actorIndex === i);
       return { outfitChoices: o.choices, selectedOutfitId: draft?.outfitByActor?.[o.key] ?? actor?.selectedOutfitId ?? "", actorKey: o.key };
     };
-    const overrides = new Map((draft?.sections ?? []).map((s) => [s.id, s]));
-    const pick = (id, value, negativeValue) => {
+    const overrides = new Map((draft?.sections ?? []).map((s3) => [s3.id, s3]));
+    const pick3 = (id, value, negativeValue) => {
       const o = overrides.get(id);
       return { value: o?.value ?? value, negativeValue: o?.negativeValue ?? negativeValue };
     };
     if (record.engineProvider !== "novelai")
-      return [{ id: "provider", target: "provider", label: "Prompt", ...pick("provider", draft?.positivePrompt ?? record.positivePrompt, draft?.negativePrompt ?? record.negativePrompt), ...artist }];
+      return [{ id: "provider", target: "provider", label: "Prompt", ...pick3("provider", draft?.positivePrompt ?? record.positivePrompt, draft?.negativePrompt ?? record.negativePrompt), ...artist }];
     const chars = charactersOf(record);
     return [
-      { id: "main", target: "main", label: "Main prompt", ...pick("main", draft?.positivePrompt ?? record.positivePrompt, draft?.negativePrompt ?? record.negativePrompt), ...artist },
+      { id: "main", target: "main", label: "Main prompt", ...pick3("main", draft?.positivePrompt ?? record.positivePrompt, draft?.negativePrompt ?? record.negativePrompt), ...artist },
       ...chars.map((c, i) => {
         const center = draft?.centers?.[i];
         return {
@@ -55314,7 +56156,7 @@ function createChatPipelineController(services, engine, options = {}) {
           target: "actor",
           actorIndex: i,
           label: record.actors.find((a) => a.actorIndex === c.actorIndex)?.identityName || `Character ${i + 1}`,
-          ...pick(`actor:${i}`, c.prompt, c.uc),
+          ...pick3(`actor:${i}`, c.prompt, c.uc),
           centerX: center ? center.x : c.centerX,
           centerY: center ? center.y : c.centerY,
           ...outfitOf(c.actorIndex)
@@ -55323,7 +56165,7 @@ function createChatPipelineController(services, engine, options = {}) {
     ];
   };
   const zoomDetails = async (chatId, slotId, entryId) => {
-    const [doc, sidecar] = await Promise.all([services.storage.loadChatData(chatId), readSidecar(services.storage, chatId)]);
+    const [doc, sidecar] = await Promise.all([services2.storage.loadChatData(chatId), readSidecar(services2.storage, chatId)]);
     const resolved = resolveHistorySlot(doc.history, { slotId });
     if (!resolved)
       fail2("not-found", `Image History slot not found: ${slotId}`);
@@ -55373,15 +56215,15 @@ function createChatPipelineController(services, engine, options = {}) {
     };
   };
   const updateDraft = async (chatId, slotId, change) => {
-    const doc = await services.storage.loadChatData(chatId);
+    const doc = await services2.storage.loadChatData(chatId);
     if (!doc.history.slotsById[slotId])
       fail2("not-found", `Image History slot not found: ${slotId}`);
-    await updateSidecar(services.storage, chatId, (s) => {
-      const next = change(s.drafts[slotId]?.overrides);
+    await updateSidecar(services2.storage, chatId, (s3) => {
+      const next = change(s3.drafts[slotId]?.overrides);
       if (next && Object.keys(next).length)
-        s.drafts[slotId] = { overrides: next, updatedAt: now() };
+        s3.drafts[slotId] = { overrides: next, updatedAt: now() };
       else
-        delete s.drafts[slotId];
+        delete s3.drafts[slotId];
     });
   };
   const channelsOf = (record) => [
@@ -55453,7 +56295,7 @@ function createChatPipelineController(services, engine, options = {}) {
       return !!p && p.messageId === messageId && (swipe === undefined || p.swipeIndex === swipe);
     };
     const escaped = messageId.replace(/[.*+?^${}()|[\]\\]/gu, "\\$&");
-    const shift = (text) => swipe === undefined ? text : text.replace(new RegExp(`${escaped}@(\\d+)(?![0-9])`, "gu"), (m, n) => Number(n) > swipe ? `${messageId}@${Number(n) - 1}` : m);
+    const shift = (text5) => swipe === undefined ? text5 : text5.replace(new RegExp(`${escaped}@(\\d+)(?![0-9])`, "gu"), (m, n) => Number(n) > swipe ? `${messageId}@${Number(n) - 1}` : m);
     const fate = (key) => {
       const m = new RegExp(`${escaped}@(\\d+)(?![0-9])`, "u").exec(key);
       if (!m)
@@ -55468,7 +56310,7 @@ function createChatPipelineController(services, engine, options = {}) {
       job.controller.abort("message-removed");
     await Promise.allSettled(stopped.map((job) => job.done));
     forgetMessageState(chatId, fate);
-    const written = await services.storage.updateChatData(chatId, (doc) => {
+    const written = await services2.storage.updateChatData(chatId, (doc) => {
       const keys = Object.values(doc.history.messagesByKey).filter((m) => matches(m.messageId)).map((m) => m.messageKey);
       let tree = doc.history;
       if (keys.length)
@@ -55482,11 +56324,11 @@ function createChatPipelineController(services, engine, options = {}) {
       storePlanAndTree(doc, null, tree);
       return swipe === undefined ? doc : JSON.parse(shift(JSON.stringify(doc)));
     });
-    await services.storage.updateJson(sidecarPath(chatId), emptySidecar(), async (current) => pruneSidecar(JSON.parse(shift(JSON.stringify(current))), (await services.storage.loadChatData(chatId)).history)).catch(() => {
+    await services2.storage.updateJson(sidecarPath(chatId), emptySidecar(), async (current2) => pruneSidecar(JSON.parse(shift(JSON.stringify(current2))), (await services2.storage.loadChatData(chatId)).history)).catch(() => {
       return;
     });
     if (swipe !== undefined) {
-      const doc = await services.storage.loadChatData(chatId);
+      const doc = await services2.storage.loadChatData(chatId);
       const shifted = Object.values(doc.history.messagesByKey).map((m) => ({ key: m.messageKey, parsed: parseHistoryMessageId(m.messageId) })).filter((m) => m.parsed?.messageId === messageId && m.parsed.swipeIndex >= swipe);
       for (const m of shifted)
         await publish(chatId, m.key).catch((e) => log("warn", "Re-bake after swipe deletion failed", toRpcError(e)));
@@ -55494,7 +56336,7 @@ function createChatPipelineController(services, engine, options = {}) {
     emitChanged(chatId, []);
   };
   const handleGenerationEnded = async (raw) => {
-    const payload = rec8(raw);
+    const payload = rec9(raw);
     tracker.ended(payload);
     republishStale(str7(payload.chatId));
     if (disposed || payload.error)
@@ -55506,14 +56348,14 @@ function createChatPipelineController(services, engine, options = {}) {
     if (!AUTO_GENERATION_TYPES.has(str7(payload.generationType).toLowerCase()))
       return;
     try {
-      const [settings, config] = await Promise.all([services.storage.loadChatImageGenerationSettings(), services.storage.loadConfig()]);
-      if (!settings.autoGenerationEnabled || config.enabled === false)
+      const [settings, config2] = await Promise.all([services2.storage.loadChatImageGenerationSettings(), services2.storage.loadConfig()]);
+      if (!settings.autoGenerationEnabled || config2.enabled === false)
         return;
-      const active = await services.sources.getActiveChat();
+      const active = await services2.sources.getActiveChat();
       if (active && active.chatId !== chatId)
         return;
       await dropsSettled(chatId);
-      const messages = await loadMessages(services.host, chatId);
+      const messages = await loadMessages(services2.host, chatId);
       const { view } = findMessage(messages, messageId);
       if (!view || !isIllustratableMessage(view))
         return;
@@ -55527,8 +56369,8 @@ function createChatPipelineController(services, engine, options = {}) {
     }
   };
   const handleHostEvent = async (event, raw) => {
-    const payload = rec8(raw);
-    const chatId = str7(payload.chatId) || str7(rec8(payload.message).chat_id);
+    const payload = rec9(raw);
+    const chatId = str7(payload.chatId) || str7(rec9(payload.message).chat_id);
     switch (event) {
       case "GENERATION_STARTED":
         tracker.started(payload);
@@ -55540,14 +56382,14 @@ function createChatPipelineController(services, engine, options = {}) {
       case "GENERATION_ENDED":
         return handleGenerationEnded(raw);
       case "MESSAGE_DELETED": {
-        const ids = [str7(payload.messageId), str7(rec8(payload.message).id), ...Array.isArray(payload.messageIds) ? payload.messageIds.map(str7) : []].filter(Boolean);
+        const ids = [str7(payload.messageId), str7(rec9(payload.message).id), ...Array.isArray(payload.messageIds) ? payload.messageIds.map(str7) : []].filter(Boolean);
         for (const id of ids)
           if (chatId)
             await dropMessageData(chatId, id).catch((e) => log("warn", "Message data cleanup failed", toRpcError(e)));
         return;
       }
       case "MESSAGE_SWIPED": {
-        const message = rec8(payload.message);
+        const message = rec9(payload.message);
         if (payload.action === "deleted" && chatId && str7(message.id) && Number.isSafeInteger(payload.swipeId))
           await dropMessageData(chatId, str7(message.id), Number(payload.swipeId)).catch((e) => log("warn", "Swipe data cleanup failed", toRpcError(e)));
         else if (chatId)
@@ -55555,8 +56397,8 @@ function createChatPipelineController(services, engine, options = {}) {
         return;
       }
       case "CHARACTER_EDITED": {
-        const id = str7(payload.characterId) || str7(payload.id) || str7(rec8(payload.character).id);
-        services.sources.invalidate(id || undefined);
+        const id = str7(payload.characterId) || str7(payload.id) || str7(rec9(payload.character).id);
+        services2.sources.invalidate(id || undefined);
         return;
       }
       default:
@@ -55571,7 +56413,7 @@ function createChatPipelineController(services, engine, options = {}) {
     async recover() {
       let files = [];
       try {
-        files = await services.storage.list("chats/");
+        files = await services2.storage.list("chats/");
       } catch {
         return;
       }
@@ -55587,11 +56429,11 @@ function createChatPipelineController(services, engine, options = {}) {
       }))];
       for (const chatId of chatIds) {
         try {
-          const doc = await services.storage.loadChatData(chatId);
+          const doc = await services2.storage.loadChatData(chatId);
           const stale = Object.values(doc.plans).filter((p) => p.status === "generating" && !messageJobs.has(k(chatId, p.key)));
           if (!stale.length)
             continue;
-          await services.storage.updateChatData(chatId, (d) => {
+          await services2.storage.updateChatData(chatId, (d) => {
             for (const p of Object.values(d.plans))
               if (p.status === "generating" && !messageJobs.has(k(chatId, p.key)))
                 d.plans[p.key] = { ...p, status: "error", error: PIPELINE_TEXT.interrupted.en };
@@ -55627,7 +56469,7 @@ function createChatPipelineController(services, engine, options = {}) {
       if (messageBusy(chatId, planKey))
         throw new RpcFailure(labelError("busy", PIPELINE_TEXT.busy));
       await dropsSettled(chatId);
-      const messages = await loadMessages(services.host, chatId);
+      const messages = await loadMessages(services2.host, chatId);
       if (!isIllustratableMessage(findMessage(messages, messageId).view, swipeIndex))
         throw new RpcFailure(labelError("not-found", PIPELINE_TEXT.messageMissing));
       if (messageBusy(chatId, planKey) || messageLocked(chatId, messageId, planKey))
@@ -55651,9 +56493,9 @@ function createChatPipelineController(services, engine, options = {}) {
       if (job.snapshot.status === "queued" || job.snapshot.status === "running")
         throw new RpcFailure(labelError("busy", PIPELINE_TEXT.busy));
       if (job.kind === "regenerate") {
-        const next = await api.regenerateSlot({ chatId: job.target.chatId, messageKey: job.planKey, slotId: job.slotId, ...job.regenerate?.entryId ? { entryId: job.regenerate.entryId } : {}, ...job.regenerate?.overrides ? { overrides: job.regenerate.overrides } : {} });
+        const next2 = await api.regenerateSlot({ chatId: job.target.chatId, messageKey: job.planKey, slotId: job.slotId, ...job.regenerate?.entryId ? { entryId: job.regenerate.entryId } : {}, ...job.regenerate?.overrides ? { overrides: job.regenerate.overrides } : {} });
         job.dismissed = true;
-        return next;
+        return next2;
       }
       if (messageBusy(job.target.chatId, job.planKey) || messageLocked(job.target.chatId, job.target.messageId, job.planKey))
         throw new RpcFailure(labelError("busy", PIPELINE_TEXT.busy));
@@ -55693,7 +56535,7 @@ function createChatPipelineController(services, engine, options = {}) {
     async regenerateSlot(params) {
       const chatId = str7(params.chatId);
       await dropsSettled(chatId);
-      const doc = await services.storage.loadChatData(chatId);
+      const doc = await services2.storage.loadChatData(chatId);
       const resolved = resolveHistorySlot(doc.history, { slotId: params.slotId, messageKey: params.messageKey });
       if (!resolved)
         fail2("not-found", `Image History slot not found: ${params.slotId}`);
@@ -55716,7 +56558,7 @@ function createChatPipelineController(services, engine, options = {}) {
       return { jobId: job.snapshot.jobId };
     },
     async getHistory(chatId, messageKeys) {
-      const doc = await services.storage.loadChatData(chatId);
+      const doc = await services2.storage.loadChatData(chatId);
       const plans = {};
       const keys = new Set([...Object.keys(doc.plans), ...Object.values(doc.history.messagesByKey).filter((m) => m.mode === "illustration").map((m) => m.messageKey)]);
       for (const key of keys) {
@@ -55729,7 +56571,7 @@ function createChatPipelineController(services, engine, options = {}) {
       if (!messageKeys?.length)
         return { tree: doc.history, plans };
       const wanted = new Set(messageKeys);
-      const slotsById = Object.fromEntries(Object.entries(doc.history.slotsById).filter(([, s]) => wanted.has(s.messageKey)));
+      const slotsById = Object.fromEntries(Object.entries(doc.history.slotsById).filter(([, s3]) => wanted.has(s3.messageKey)));
       return {
         tree: {
           chatKey: doc.history.chatKey,
@@ -55742,7 +56584,7 @@ function createChatPipelineController(services, engine, options = {}) {
     },
     async selectEntry(chatId, slotId, entryId) {
       let messageKey = "";
-      await services.storage.updateChatData(chatId, (doc) => {
+      await services2.storage.updateChatData(chatId, (doc) => {
         const resolved = resolveHistorySlot(doc.history, { slotId });
         if (!resolved)
           fail2("not-found", `Image History slot not found: ${slotId}`);
@@ -55760,7 +56602,7 @@ function createChatPipelineController(services, engine, options = {}) {
       emitChanged(chatId, [messageKey]);
     },
     async selectRevision(chatId, messageKey, revisionId) {
-      await services.storage.updateChatData(chatId, (doc) => {
+      await services2.storage.updateChatData(chatId, (doc) => {
         const message = doc.history.messagesByKey[messageKey];
         if (!message || !message.revisions.some((r) => r.revisionId === revisionId))
           fail2("not-found", `Image History revision not found: ${revisionId}`);
@@ -55778,7 +56620,7 @@ function createChatPipelineController(services, engine, options = {}) {
       let before = null;
       let messageKey = "";
       let fallbackEntryId = null;
-      const written = await services.storage.updateChatData(chatId, (doc) => {
+      const written = await services2.storage.updateChatData(chatId, (doc) => {
         const entry = doc.history.entriesById[entryId];
         if (!entry)
           fail2("not-found", `Image History entry not found: ${entryId}`);
@@ -55795,7 +56637,7 @@ function createChatPipelineController(services, engine, options = {}) {
         return doc;
       });
       const removed = removedFrom(before, written.history, [entryId]);
-      await updateSidecar(services.storage, chatId, () => {
+      await updateSidecar(services2.storage, chatId, () => {
         return;
       }, written.history).catch(() => {
         return;
@@ -55812,7 +56654,7 @@ function createChatPipelineController(services, engine, options = {}) {
       const target = targetOfKey(chatId, messageKey);
       if (tracker.isStreaming(chatId, target.messageId))
         throw new RpcFailure(labelError("busy", PIPELINE_TEXT.deleteBusy));
-      const doc = await services.storage.loadChatData(chatId);
+      const doc = await services2.storage.loadChatData(chatId);
       const message = doc.history.messagesByKey[messageKey];
       const resolved = message ? resolveHistorySlot(doc.history, { slotId, messageKey, revisionId: message.activeRevisionId }) : null;
       if (!message || !resolved)
@@ -55851,7 +56693,7 @@ function createChatPipelineController(services, engine, options = {}) {
       try {
         let before = null;
         let entryIds = [];
-        const written = await services.storage.updateChatData(preview.chatId, (doc) => {
+        const written = await services2.storage.updateChatData(preview.chatId, (doc) => {
           const resolved = resolveHistorySlot(doc.history, { slotId: preview.slotId, messageKey: preview.messageKey, revisionId: preview.revisionId });
           if (!resolved || JSON.stringify(resolved.revisionSlot.entryIds) !== preview.membership)
             fail2("conflict", "The slot changed after the deletion preview. Open the dialog again.");
@@ -55862,7 +56704,7 @@ function createChatPipelineController(services, engine, options = {}) {
           return doc;
         });
         previews.delete(previewToken);
-        await updateSidecar(services.storage, preview.chatId, () => {
+        await updateSidecar(services2.storage, preview.chatId, () => {
           return;
         }, written.history).catch(() => {
           return;
@@ -55880,7 +56722,7 @@ function createChatPipelineController(services, engine, options = {}) {
     },
     async retryCleanup(cleanupId) {
       const record = cleanups.get(cleanupId) ?? fail2("not-found", "No pending image cleanup for this id.");
-      const doc = await services.storage.loadChatData(record.chatId);
+      const doc = await services2.storage.loadChatData(record.chatId);
       const { cleanup, failed } = await cleanupImages(record.chatId, record.imageIds, doc.history);
       if (failed.length)
         cleanups.set(cleanupId, { ...record, imageIds: failed });
@@ -55890,14 +56732,14 @@ function createChatPipelineController(services, engine, options = {}) {
     },
     getZoomDetails: (chatId, slotId, entryId) => zoomDetails(chatId, slotId, entryId),
     async saveDraft(chatId, slotId, overrides) {
-      await updateDraft(chatId, slotId, (current) => ({ ...current ?? {}, ...jsonClone(overrides) }));
+      await updateDraft(chatId, slotId, (current2) => ({ ...current2 ?? {}, ...jsonClone(overrides) }));
       return zoomDetails(chatId, slotId);
     },
     async clearDraft(chatId, slotId, part) {
-      await updateDraft(chatId, slotId, (current) => {
-        if (!current || part === "all")
+      await updateDraft(chatId, slotId, (current2) => {
+        if (!current2 || part === "all")
           return;
-        const next = { ...current };
+        const next = { ...current2 };
         if (part === "prompts") {
           delete next.positivePrompt;
           delete next.negativePrompt;
@@ -55912,15 +56754,15 @@ function createChatPipelineController(services, engine, options = {}) {
     },
     async importViewed(chatId, slotId, entryId, what) {
       const record = await recordFor(chatId, entryId) ?? fail2("not-found", "The viewed image has no stored generation record.");
-      await updateDraft(chatId, slotId, (current) => {
-        const next = { ...current ?? {} };
+      await updateDraft(chatId, slotId, (current2) => {
+        const next = { ...current2 ?? {} };
         if (what === "seed")
           Object.assign(next, { seed: record.seed, seedFixed: true });
         else
           Object.assign(next, {
             positivePrompt: record.positivePrompt,
             negativePrompt: record.negativePrompt,
-            sections: sectionsOf(record, undefined).map((s) => ({ id: s.id, value: s.value, negativeValue: s.negativeValue }))
+            sections: sectionsOf(record, undefined).map((s3) => ({ id: s3.id, value: s3.value, negativeValue: s3.negativeValue }))
           });
         return next;
       });
@@ -55932,7 +56774,7 @@ function createChatPipelineController(services, engine, options = {}) {
         throw new RpcFailure(labelError("bad-request", PIPELINE_TEXT.editInstructionEmpty));
       if (instruction.length > 2000)
         throw new RpcFailure(rpcError("bad-request", "The AI image edit request must be 2,000 characters or less.", { messageKo: "AI 이미지 수정 요청은 2,000자 이하여야 합니다." }));
-      const doc = await services.storage.loadChatData(chatId);
+      const doc = await services2.storage.loadChatData(chatId);
       const resolved = resolveHistorySlot(doc.history, { slotId });
       if (!resolved || !resolved.entries.some((e) => e.entryId === entryId))
         fail2("not-found", `Image History entry not found: ${entryId}`);
@@ -55960,7 +56802,7 @@ function createChatPipelineController(services, engine, options = {}) {
       if (!proposal || proposal.chatId !== chatId || proposal.slotId !== slotId)
         fail2("not-found", "The AI edit proposal expired. Create it again.");
       await dropsSettled(chatId);
-      const doc = await services.storage.loadChatData(chatId);
+      const doc = await services2.storage.loadChatData(chatId);
       const resolved = resolveHistorySlot(doc.history, { slotId });
       if (!resolved || !resolved.entries.some((e) => e.entryId === proposal.entryId))
         throw new RpcFailure(rpcError("conflict", "The image or prompt target changed before the AI edit was applied.", { messageKo: "AI 수정 요청을 적용하기 전에 이미지 또는 prompt 대상이 변경되었습니다." }));
@@ -55974,7 +56816,7 @@ function createChatPipelineController(services, engine, options = {}) {
       const entry = resolved.entries.find((e) => e.entryId === proposal.entryId);
       const imageId = imageIdFromResultUrl(entry.savedPath) ?? record.imageId;
       const imageRef = entry.savedPath?.startsWith("/api/") ? { url: entry.savedPath } : imageId ? { url: imageResultUrl(imageId) } : { imageId };
-      const draft = (await readSidecar(services.storage, chatId)).drafts[slotId]?.overrides;
+      const draft = (await readSidecar(services2.storage, chatId)).drafts[slotId]?.overrides;
       const req = proposal.request;
       const revision = {
         slotId,
@@ -55985,9 +56827,9 @@ function createChatPipelineController(services, engine, options = {}) {
         seed: record.seed,
         seedFixed: !!draft?.seedFixed,
         evidenceKey: [proposal.entryId, entry.assetName, record.positivePrompt.length.toString(36)].join(":"),
-        image: async () => ({ type: "image", ...await services.imageBytes.getImage(imageRef) }),
+        image: async () => ({ type: "image", ...await services2.imageBytes.getImage(imageRef) }),
         ...req.imageToImage ? {
-          imageToImage: async () => (await services.imageBytes.getImage(imageRef)).data,
+          imageToImage: async () => (await services2.imageBytes.getImage(imageRef)).data,
           imageToImageStrength: Math.min(1, Math.max(0.4, Number(req.strength) || 0.4)),
           imageToImageNoise: Math.min(1, Math.max(0, Number(req.noise) || 0))
         } : {}
@@ -55999,7 +56841,7 @@ function createChatPipelineController(services, engine, options = {}) {
       return { jobId: job.snapshot.jobId };
     },
     async getMessageStates(chatId, messageIds) {
-      const [messages, stored] = await Promise.all([loadMessages(services.host, chatId), services.storage.loadChatData(chatId)]);
+      const [messages, stored] = await Promise.all([loadMessages(services2.host, chatId), services2.storage.loadChatData(chatId)]);
       const stale = Object.values(stored.plans).filter((p) => p.status === "generating" && !messageJobs.has(k(chatId, p.key)));
       const doc = stale.length ? { ...stored, plans: { ...stored.plans, ...Object.fromEntries(stale.map((p) => [p.key, { ...p, status: "error", error: PIPELINE_TEXT.interrupted.en }])) } } : stored;
       const wanted = messageIds?.length ? new Set(messageIds) : null;
@@ -56049,10 +56891,10 @@ var SCOPE_PREFIX = "inlay-run:";
 class ProviderRunRegistry {
   runs = new Map;
   counter = 0;
-  register(context) {
+  register(context2) {
     this.counter += 1;
     const runId = `${Date.now().toString(36)}-${this.counter.toString(36)}`;
-    this.runs.set(runId, context);
+    this.runs.set(runId, context2);
     return runId;
   }
   release(runId) {
@@ -56069,7 +56911,7 @@ class ProviderRunRegistry {
     return this.runs.size;
   }
 }
-var rec9 = (v) => v && typeof v === "object" && !Array.isArray(v) ? v : {};
+var rec10 = (v) => v && typeof v === "object" && !Array.isArray(v) ? v : {};
 var str8 = (v) => v == null ? "" : String(v).trim();
 var num2 = (v, fallback, min, max) => {
   const n = Number(v);
@@ -56102,7 +56944,7 @@ function toImageBytes(value, fallbackMime = "image/png") {
   }
   if (value instanceof Uint8Array)
     return value.length ? { data: bytesToBase642(value), mimeType: fallbackMime } : null;
-  const r = rec9(value);
+  const r = rec10(value);
   if (typeof r.data === "string" && r.data)
     return { data: r.data, mimeType: str8(r.mimeType) || str8(r.mime_type) || fallbackMime };
   if (r.bytes instanceof Uint8Array && r.bytes.length)
@@ -56115,7 +56957,7 @@ function toProviderError(error) {
   if (isAbortLike(error) || !(error instanceof RpcFailure))
     return error;
   const e = error.error;
-  const details = rec9(e.details);
+  const details = rec10(e.details);
   const status = Number(details.status ?? details.httpStatus);
   return Object.assign(new Error(e.message, { cause: error }), {
     code: e.detailCode || (e.code === "timeout" ? "REQUEST_TIMEOUT" : e.code === "cancelled" ? "REQUEST_ABORTED" : e.code),
@@ -56124,9 +56966,9 @@ function toProviderError(error) {
     rpcError: e
   });
 }
-async function generateImage(services, request, options) {
+async function generateImage(services2, request, options) {
   try {
-    return await services.images.generate(request, options);
+    return await services2.images.generate(request, options);
   } catch (error) {
     throw toProviderError(error);
   }
@@ -56166,13 +57008,13 @@ function engineResult(provider, result, extra = {}) {
       attempts: result.attempts,
       sentParameters: result.sentParameters,
       ...result.sampling ? { novelaiSampling: result.sampling } : {},
-      ...rec9(extra.providerMetadata)
+      ...rec10(extra.providerMetadata)
     }
   };
 }
 function normalizeCharacterPrompts(value) {
   return (Array.isArray(value) ? value : []).map((raw) => {
-    const r = rec9(raw);
+    const r = rec10(raw);
     return {
       prompt: str8(r.prompt),
       uc: str8(r.uc),
@@ -56186,12 +57028,12 @@ function normalizeCharacterPrompts(value) {
 function buildNovelAIRequest(given, ctx, extras = {}) {
   const request = onGround(given, ctx.ground);
   const rawPrompt = typeof request.prompt === "string" ? request.prompt : "";
-  const rating = request.forceRating ?? ctx.forceRating() ?? false;
-  const prompt = rating && rawPrompt.trim() ? prependRatingTag2(rawPrompt, rating) : rawPrompt;
-  const baseConfig = rec9(request.config);
-  const config = {
+  const rating2 = request.forceRating ?? ctx.forceRating() ?? false;
+  const prompt = rating2 && rawPrompt.trim() ? prependRatingTag2(rawPrompt, rating2) : rawPrompt;
+  const baseConfig = rec10(request.config);
+  const config2 = {
     ...baseConfig,
-    ...rating && Array.isArray(baseConfig.characterPrompts) ? { characterPrompts: baseConfig.characterPrompts.map((c) => ({ ...rec9(c), prompt: stripPromptTags(str8(rec9(c).prompt)) })) } : {},
+    ...rating2 && Array.isArray(baseConfig.characterPrompts) ? { characterPrompts: baseConfig.characterPrompts.map((c) => ({ ...rec10(c), prompt: stripPromptTags(str8(rec10(c).prompt)) })) } : {},
     width: request.width,
     height: request.height,
     negativePrompt: request.negativePrompt,
@@ -56200,44 +57042,44 @@ function buildNovelAIRequest(given, ctx, extras = {}) {
   const input = str8(prompt);
   if (!input)
     throw Object.assign(new Error("NovelAI prompt is empty."), { code: "NOVELAI_PROMPT_EMPTY", retryable: false });
-  const model = str8(ctx.model) || str8(config.naiModel) || "nai-diffusion-5-full";
+  const model = str8(ctx.model) || str8(config2.naiModel) || "nai-diffusion-5-full";
   const v4 = /^nai-diffusion-(?:4|5)(?:-|$)/u.test(model);
-  const v5Profile = config.analysisProfile === "v5-hybrid";
+  const v5Profile = config2.analysisProfile === "v5-hybrid";
   if (v5Profile && !v4)
     throw Object.assign(new Error(`The NovelAI V5 analysis profile needs a V4 or later model (character captions); ${model} has none.`), { code: "NOVELAI_V5_PROFILE_MODEL", retryable: false });
-  const forced = config.forceCharacterCoordinates === true;
-  const characters = normalizeCharacterPrompts(config.characterPrompts);
+  const forced = config2.forceCharacterCoordinates === true;
+  const characters = normalizeCharacterPrompts(config2.characterPrompts);
   const anyFixed = characters.some((c) => c.coordinateMode !== "automatic");
-  const useCoords = forced ? characters.length > 0 && anyFixed : v5Profile ? !!config.useCoords && characters.length > 0 && anyFixed : !!config.useCoords && characters.length > 1 && anyFixed;
-  const negative = str8(config.negativePrompt);
+  const useCoords = forced ? characters.length > 0 && anyFixed : v5Profile ? !!config2.useCoords && characters.length > 0 && anyFixed : !!config2.useCoords && characters.length > 1 && anyFixed;
+  const negative = str8(config2.negativePrompt);
   const parameters = { negative_prompt: negative };
   if (v4) {
-    parameters.v4_prompt = { caption: { base_caption: input, char_captions: toNovelAICharacterCaptions2(characters, "prompt", v5Profile || forced) }, use_coords: useCoords, use_order: config.useOrder !== false };
+    parameters.v4_prompt = { caption: { base_caption: input, char_captions: toNovelAICharacterCaptions2(characters, "prompt", v5Profile || forced) }, use_coords: useCoords, use_order: config2.useOrder !== false };
     parameters.v4_negative_prompt = { caption: { base_caption: negative, char_captions: toNovelAICharacterCaptions2(characters, "uc", v5Profile || forced) }, legacy_uc: false };
   }
-  const weighted = applyNonArtistWeightToRequest2({ input, model, action: "generate", parameters }, config);
+  const weighted = applyNonArtistWeightToRequest2({ input, model, action: "generate", parameters }, config2);
   const body = weighted.body;
-  const seedText = normalizeSeed(config.seed);
+  const seedText = normalizeSeed(config2.seed);
   const seed = seedText ? Number(seedText) : randomSeed2();
   const pos = body.parameters.v4_prompt?.caption.char_captions ?? [];
   const neg = body.parameters.v4_negative_prompt?.caption.char_captions ?? [];
   const novelai = {
-    sampler: str8(config.sampler) || "k_euler_ancestral",
-    noiseSchedule: str8(config.noiseSchedule) || "karras",
-    steps: Math.round(num2(config.steps, 28, 1, 50)),
-    scale: Number(config.scale) || 6,
-    cfgRescale: Number.isFinite(Number(config.cfgRescale)) ? Number(config.cfgRescale) : 0.5,
-    qualityToggle: config.qualityToggle !== false,
-    ...config.effort === "medium" || config.effort === "high" ? { effort: config.effort } : {},
+    sampler: str8(config2.sampler) || "k_euler_ancestral",
+    noiseSchedule: str8(config2.noiseSchedule) || "karras",
+    steps: Math.round(num2(config2.steps, 28, 1, 50)),
+    scale: Number(config2.scale) || 6,
+    cfgRescale: Number.isFinite(Number(config2.cfgRescale)) ? Number(config2.cfgRescale) : 0.5,
+    qualityToggle: config2.qualityToggle !== false,
+    ...config2.effort === "medium" || config2.effort === "high" ? { effort: config2.effort } : {},
     useCoords,
-    useOrder: config.useOrder !== false,
+    useOrder: config2.useOrder !== false,
     characters: v4 ? pos.map((c, i) => ({
       prompt: c.char_caption,
       negativePrompt: neg[i]?.char_caption ?? "",
       ...useCoords && c.centers[0] ? { center: { x: c.centers[0].x, y: c.centers[0].y } } : {}
     })) : []
   };
-  if (extras.characterReferences?.length && config.characterReferenceEnabled !== false && /^nai-diffusion-4-5/u.test(model))
+  if (extras.characterReferences?.length && config2.characterReferenceEnabled !== false && /^nai-diffusion-4-5/u.test(model))
     novelai.characterReferences = extras.characterReferences;
   if (extras.imageToImage)
     novelai.imageToImage = extras.imageToImage;
@@ -56245,8 +57087,8 @@ function buildNovelAIRequest(given, ctx, extras = {}) {
     purpose: ctx.purpose,
     prompt: body.input,
     negativePrompt: body.parameters.negative_prompt,
-    width: dim(config.width, 832),
-    height: dim(config.height, 1216),
+    width: dim(config2.width, 832),
+    height: dim(config2.height, 1216),
     seed,
     novelai,
     ...ctx.connectionId ? { connectionId: ctx.connectionId } : {},
@@ -56268,25 +57110,25 @@ function onInfill(request, infill) {
     model: infill.model,
     width: infill.width,
     height: infill.height,
-    novelai: { ...novelai, rawOverride: { ...raw, action: "infill", parameters: { ...rec9(raw.parameters), image: infill.image, mask: infill.mask, add_original_image: true, inpaintImg2ImgStrength: 1 } } }
+    novelai: { ...novelai, rawOverride: { ...raw, action: "infill", parameters: { ...rec10(raw.parameters), image: infill.image, mask: infill.mask, add_original_image: true, inpaintImg2ImgStrength: 1 } } }
   };
 }
 var DEFAULT_CONTEXT = { purpose: "chat", forceRating: () => false };
 function withCrop(reference) {
-  const asset = rec9(reference.asset);
+  const asset = rec10(reference.asset);
   return reference.cropReference === undefined ? asset : { ...asset, cropReference: reference.cropReference };
 }
-async function prepareReferences(services, refs, signal) {
+async function prepareReferences(services2, refs, signal) {
   const references = [];
   const failures = [];
   for (const raw of refs) {
-    const r = rec9(raw);
+    const r = rec10(raw);
     const asset = withCrop(r);
     try {
-      const prepared = toImageBytes(r.image) ?? await services.imageBytes.getAsset(asset, { signal });
+      const prepared2 = toImageBytes(r.image) ?? await services2.imageBytes.getAsset(asset, { signal });
       const type = str8(r.type);
       references.push({
-        ...prepared,
+        ...prepared2,
         strength: num2(r.strength, 0.6, 0, 1),
         fidelity: num2(r.fidelity, 1, 0, 1),
         type: type === "style" || type === "character&style" ? type : "character"
@@ -56299,7 +57141,7 @@ async function prepareReferences(services, refs, signal) {
   }
   return { references, failures };
 }
-function createNovelAIAdapter(services, registry) {
+function createNovelAIAdapter(services2, registry) {
   return {
     provider: "novelai",
     serializesRequests: true,
@@ -56309,33 +57151,33 @@ function createNovelAIAdapter(services, registry) {
       const signal = request.signal ?? options.signal;
       onEvent?.({ type: "stage", provider: "novelai", requestId: "", stage: "queued" });
       const refs = Array.isArray(request.references) ? request.references : [];
-      const refModel = str8(ctx.model) || str8(rec9(request.config).naiModel);
-      const sendsRefs = rec9(request.config).characterReferenceEnabled !== false && /^nai-diffusion-4-5/u.test(refModel);
-      const prepared = refs.length && sendsRefs ? await prepareReferences(services, refs, signal) : { references: [], failures: [] };
-      const i2iRaw = rec9(request.imageToImage);
+      const refModel = str8(ctx.model) || str8(rec10(request.config).naiModel);
+      const sendsRefs = rec10(request.config).characterReferenceEnabled !== false && /^nai-diffusion-4-5/u.test(refModel);
+      const prepared2 = refs.length && sendsRefs ? await prepareReferences(services2, refs, signal) : { references: [], failures: [] };
+      const i2iRaw = rec10(request.imageToImage);
       const i2iImage = request.imageToImage ? toImageBytes(i2iRaw.image) : null;
       if (request.imageToImage && !i2iImage)
         throw Object.assign(new Error("NovelAI img2img source image is empty."), { code: "NOVELAI_IMG2IMG_EMPTY", retryable: false });
       const build = buildNovelAIRequest(request, ctx, {
-        characterReferences: prepared.references,
+        characterReferences: prepared2.references,
         ...i2iImage ? { imageToImage: { ...i2iImage, strength: num2(i2iRaw.strength, 0.4, 0.4, 1), noise: num2(i2iRaw.noise, 0, 0, 1) } } : {}
       });
       onEvent?.({ type: "stage", provider: "novelai", requestId: "", stage: "generating" });
-      const result = await generateImage(services, onInfill(build.request, ctx.infill), { signal, onProgress: (p) => emitProgress("novelai", onEvent, ctx, p) });
+      const result = await generateImage(services2, onInfill(build.request, ctx.infill), { signal, onProgress: (p) => emitProgress("novelai", onEvent, ctx, p) });
       onEvent?.({ type: "stage", provider: "novelai", requestId: "", stage: "completed" });
       return engineResult("novelai", result, {
         effectivePrompt: build.effectivePrompt,
         finalizedPrompt: build.finalizedPrompt,
         providerMetadata: {
-          nonArtistPromptWeight: rec9(build.finalizedPrompt).weight,
-          referenceFailures: prepared.failures,
+          nonArtistPromptWeight: rec10(build.finalizedPrompt).weight,
+          referenceFailures: prepared2.failures,
           requestBody: build.body
         }
       });
     }
   };
 }
-function createComfyAdapter(services, registry) {
+function createComfyAdapter(services2, registry) {
   return {
     provider: "comfy-ui",
     async generate(given, options = {}) {
@@ -56345,7 +57187,7 @@ function createComfyAdapter(services, registry) {
       options.onEvent?.({ type: "stage", provider: "comfy-ui", requestId: "", stage: "connecting" });
       const source = toImageBytes(request.outfitReference) ?? toImageBytes(request.characterReference);
       const seedText = normalizeSeed(request.seed);
-      const result = await generateImage(services, {
+      const result = await generateImage(services2, {
         purpose: ctx.purpose,
         prompt: str8(request.prompt),
         negativePrompt: str8(request.negativePrompt),
@@ -56364,24 +57206,24 @@ function createComfyAdapter(services, registry) {
     }
   };
 }
-function createImageProviderAdapters(services, registry) {
+function createImageProviderAdapters(services2, registry) {
   return {
-    novelai: createNovelAIAdapter(services, registry),
-    "comfy-ui": createComfyAdapter(services, registry)
+    novelai: createNovelAIAdapter(services2, registry),
+    "comfy-ui": createComfyAdapter(services2, registry)
   };
 }
-function createComfyReferencePreparer(services) {
+function createComfyReferencePreparer(services2) {
   return {
     async prepare(reference, options = {}) {
       const asset = withCrop(reference);
-      const bytes = await services.imageBytes.getAsset(asset, { signal: options.signal });
+      const bytes = await services2.imageBytes.getAsset(asset, { signal: options.signal });
       return { bytes: base64ToBytes2(bytes.data), mimeType: bytes.mimeType, extension: extensionFor(bytes.mimeType) };
     }
   };
 }
 
 // src/backend/pipeline/outfit-visibility.ts
-var rec10 = (v) => v && typeof v === "object" && !Array.isArray(v) ? v : {};
+var rec11 = (v) => v && typeof v === "object" && !Array.isArray(v) ? v : {};
 var arr4 = (v) => Array.isArray(v) ? v : [];
 var str9 = (v) => typeof v === "string" ? v : "";
 var WEIGHT_PREFIX = /^(-?\d+(?:\.\d+)?)::/;
@@ -56397,11 +57239,11 @@ function chunkAt(segment, pos, chunk) {
   }
   return null;
 }
-function partAt(segment, pos, text) {
-  const whole = chunkAt(segment, pos, text);
+function partAt(segment, pos, text5) {
+  const whole = chunkAt(segment, pos, text5);
   if (whole)
     return whole;
-  const chunks = text.split(",").map((c) => c.trim()).filter(Boolean);
+  const chunks = text5.split(",").map((c) => c.trim()).filter(Boolean);
   if (chunks.length < 2)
     return null;
   let at = pos;
@@ -56423,11 +57265,11 @@ function parseOutfitSegment(segment, parts) {
   while (pos < segment.length) {
     let matched = false;
     for (let i = next;i < expected.length && !matched; i += 1) {
-      const { part, text } = expected[i];
-      const hit = partAt(segment, pos, text);
+      const { part, text: text5 } = expected[i];
+      const hit = partAt(segment, pos, text5);
       if (!hit)
         continue;
-      out.push({ part, text, weight: hit[0] });
+      out.push({ part, text: text5, weight: hit[0] });
       pos = hit[1];
       matched = true;
       next = i + 1;
@@ -56450,8 +57292,8 @@ function genderOf(tags) {
   const first = tags.split(",")[0]?.trim().toLowerCase() ?? "";
   return first === "female" || first === "girl" || first === "1girl" ? "female" : first === "male" || first === "boy" || first === "1boy" ? "male" : "";
 }
-function foreignOrNegated(text, index, gender) {
-  const before = text.slice(Math.max(0, index - 40), index).split(/[.;!?\n]/).at(-1) ?? "";
+function foreignOrNegated(text5, index, gender) {
+  const before = text5.slice(Math.max(0, index - 40), index).split(/[.;!?\n]/).at(-1) ?? "";
   const words = before.trim().split(/\s+/).slice(-3).join(" ");
   if (/\b(?:not|no longer|never)\b/i.test(words))
     return true;
@@ -56460,21 +57302,21 @@ function foreignOrNegated(text, index, gender) {
   const foreign = FOREIGN_PRONOUNS[gender];
   return !!foreign && foreign.test(words);
 }
-function matchesOwn(text, re, gender) {
+function matchesOwn(text5, re, gender) {
   const g = new RegExp(re.source, re.flags.includes("g") ? re.flags : `${re.flags}g`);
-  for (const m of text.matchAll(g))
-    if (!foreignOrNegated(text, m.index ?? 0, gender))
+  for (const m of text5.matchAll(g))
+    if (!foreignOrNegated(text5, m.index ?? 0, gender))
       return true;
   return false;
 }
 var OWN_PRONOUNS = { female: /\bher\b/i, male: /\bhis\b/i, "": /\b(?:her|his|their)\b/i };
-function matchesOwnNoun(text, re, gender) {
+function matchesOwnNoun(text5, re, gender) {
   const g = new RegExp(re.source, re.flags.includes("g") ? re.flags : `${re.flags}g`);
-  for (const m of text.matchAll(g)) {
+  for (const m of text5.matchAll(g)) {
     const index = m.index ?? 0;
-    if (foreignOrNegated(text, index, gender))
+    if (foreignOrNegated(text5, index, gender))
       continue;
-    const words = (text.slice(Math.max(0, index - 40), index).split(/[.;!?\n]/).at(-1) ?? "").trim().split(/\s+/).slice(-3).join(" ");
+    const words = (text5.slice(Math.max(0, index - 40), index).split(/[.;!?\n]/).at(-1) ?? "").trim().split(/\s+/).slice(-3).join(" ");
     if (OWN_PRONOUNS[gender].test(words) || /\b(?:with|in|on)\b/i.test(words))
       return true;
   }
@@ -56498,13 +57340,13 @@ var OWN_FOOT_RECEIVED = /\b(?:(?:sucking|licking|kissing|biting|nibbling|ticklin
 var interactionCue = (tag) => SOURCE_TAG.test(tag) ? OWN_FOOT_ACTION.test(tag) : TARGET_TAG.test(tag) ? OWN_FOOT_RECEIVED.test(tag) : true;
 var HANDLED_BY = /\b(?:hold(?:s|ing)?|held|grip(?:s|ping|ped)?|grab(?:s|bing|bed)?|gather(?:s|ing|ed)?|cradl(?:e|es|ing|ed)|clutch(?:es|ing|ed)?|cup(?:s|ping|ped)?|kiss(?:es|ing|ed)?|lick(?:s|ing|ed)?|suck(?:s|ing|ed)?|nibbl\w*|bit(?:es?|ing)|massag\w*|knead\w*|rub(?:s|bing|bed)?|strok\w*|caress\w*|tickl\w*|touch(?:es|ing|ed)?|squeez\w*|lift(?:s|ing|ed)?|pin(?:s|ning|ned)?|wip(?:e|es|ing|ed)|wash(?:es|ing|ed)?|worship\w*|sniff\w*|smell\w*|wrap\w*|around|against|between)\b/i;
 var FOOTWEAR_OFF_CUE = /\b(?:footjob|(?<!(?:shoe|boot|sneaker|loafer|slipper|sandal|heel) )soles?|(?<!tip)toes|toe (?:sucking|licking|curl\w*)|(?:sucking|licking|kissing|curl(?:s|ing|ed)?|spread(?:s|ing)?|wiggl\w*) (?:her |his |their )?(?:big )?toes?|(?:foot|feet) (?:worship|licking|massage|sniffing|smelling|on face)|feet on (?:his|her|their) face)\b/i;
-function matchesOwnCue(text, re, gender) {
+function matchesOwnCue(text5, re, gender) {
   const g = new RegExp(re.source, re.flags.includes("g") ? re.flags : `${re.flags}g`);
-  for (const m of text.matchAll(g)) {
+  for (const m of text5.matchAll(g)) {
     const index = m.index ?? 0;
-    if (foreignOrNegated(text, index, gender))
+    if (foreignOrNegated(text5, index, gender))
       continue;
-    const clause = (text.slice(Math.max(0, index - 80), index).split(/[.;!?\n,]/).at(-1) ?? "").trim().split(/\s+/);
+    const clause = (text5.slice(Math.max(0, index - 80), index).split(/[.;!?\n,]/).at(-1) ?? "").trim().split(/\s+/);
     const near = clause.slice(-3).join(" ");
     if (OWN_PRONOUNS[gender].test(near))
       return true;
@@ -56579,11 +57421,11 @@ ${nl}`;
     const raise = (p, visible) => {
       if (!visible || removed.has(p) || !parts[p]?.trim() || isAbsencePart(parts[p]))
         return;
-      const current = want.get(p) ?? 0;
-      if (current >= 1)
+      const current2 = want.get(p) ?? 0;
+      if (current2 >= 1)
         return;
       want.set(p, 1);
-      changes.push(`${p}: ${current ? `weight ${current}` : "dropped"} -> 1 (${p === "feet" ? "feet" : "legs"} visible)`);
+      changes.push(`${p}: ${current2 ? `weight ${current2}` : "dropped"} -> 1 (${p === "feet" ? "feet" : "legs"} visible)`);
     };
     raise("legs", legsVisible);
     raise("feet", feetVisible && !footwearOff);
@@ -56652,7 +57494,7 @@ function replaceInStrings(value, replacements) {
     return value;
   const walk = (v) => {
     if (typeof v === "string")
-      return replacements.reduce((s, [from, to]) => s.includes(from) ? s.split(from).join(to) : s, v);
+      return replacements.reduce((s3, [from, to]) => s3.includes(from) ? s3.split(from).join(to) : s3, v);
     if (Array.isArray(v))
       return v.map(walk);
     if (v && typeof v === "object" && Object.getPrototypeOf(v) === Object.prototype)
@@ -56665,20 +57507,20 @@ function repairBatchItems(items, index, onRepair) {
   if (!index)
     return [...items];
   return items.map((item) => {
-    const it = rec10(item);
-    const plan = rec10(it.promptPlan);
-    const characters = arr4(plan.characters).map(rec10);
+    const it2 = rec11(item);
+    const plan = rec11(it2.promptPlan);
+    const characters = arr4(plan.characters).map(rec11);
     if (!characters.length)
       return item;
-    const segments = rec10(it.promptSegments);
-    const outfits = { ...rec10(segments.outfits) };
-    const actors = arr4(it.actors).map(rec10);
+    const segments = rec11(it2.promptSegments);
+    const outfits = { ...rec11(segments.outfits) };
+    const actors = arr4(it2.actors).map(rec11);
     const replacements = [];
     const nextCharacters = characters.map((c, i) => {
       const actor = actors.find((a) => Number(a.actorIndex) === i) ?? actors[i] ?? {};
       const parts = index.parts(str9(actor.identityKey) || str9(c.identityKey), str9(actor.selectedFormId), str9(actor.selectedOutfitId) || str9(c.selectedOutfitId));
       const key = `actor_${i + 1}`;
-      const span = rec10(outfits[key]);
+      const span = rec11(outfits[key]);
       const segment = Number.isInteger(span.start) && Number.isInteger(span.end) ? { start: Number(span.start), end: Number(span.end) } : undefined;
       const prompt = str9(c.prompt);
       const repair = prompt ? repairActorPrompt({ prompt, segment, parts, framing: str9(plan.selectedFraming), globalPositive: str9(plan.globalPositive) }) : null;
@@ -56689,15 +57531,15 @@ function repairBatchItems(items, index, onRepair) {
         outfits[key] = Object.freeze({ ...repair.segment });
       else
         delete outfits[key];
-      onRepair?.({ sourceImageToken: str9(it.sourceImageToken), actorId: str9(actor.actorId) || key, changes: repair.changes });
+      onRepair?.({ sourceImageToken: str9(it2.sourceImageToken), actorId: str9(actor.actorId) || key, changes: repair.changes });
       return Object.freeze({ ...c, prompt: repair.prompt });
     });
     if (!replacements.length)
       return item;
-    const createNovelAIConfig = it.createNovelAIConfig;
-    const prepareProviderPrompt = it.prepareProviderPrompt;
+    const createNovelAIConfig = it2.createNovelAIConfig;
+    const prepareProviderPrompt = it2.prepareProviderPrompt;
     return {
-      ...it,
+      ...it2,
       promptPlan: Object.freeze({ ...plan, characters: Object.freeze(nextCharacters) }),
       promptSegments: Object.freeze({ ...segments, outfits: Object.freeze(outfits) }),
       ...createNovelAIConfig ? { createNovelAIConfig: (seed) => replaceInStrings(createNovelAIConfig(seed), replacements) } : {},
@@ -56708,54 +57550,54 @@ function repairBatchItems(items, index, onRepair) {
 
 // src/backend/pipeline/engine-port.ts
 function preparedAnalysisFor(engine, snapshot) {
-  const prepared = engine.prepareAnalysisFor(snapshot);
-  const config = snapshot ?? {};
-  const atelier = config.presetCatalog?.atelier !== undefined || config.runtime?.instructionChanges !== undefined;
-  return atelier ? prepared : { analyzer: prepared.analyzer };
+  const prepared2 = engine.prepareAnalysisFor(snapshot);
+  const config2 = snapshot ?? {};
+  const atelier3 = config2.presetCatalog?.atelier !== undefined || config2.runtime?.instructionChanges !== undefined;
+  return atelier3 ? prepared2 : { analyzer: prepared2.analyzer };
 }
-function createEnginePort(services, options = {}) {
+function createEnginePort(services2, options = {}) {
   const registry = new ProviderRunRegistry;
-  const adapters = createImageProviderAdapters(services, registry);
-  const references = createComfyReferencePreparer(services);
-  let current = null;
+  const adapters = createImageProviderAdapters(services2, registry);
+  const references = createComfyReferencePreparer(services2);
+  let current2 = null;
   let snapshot = null;
   const runConfigs = new Map;
   const outfitRuns = new OutfitIndexRegistry;
   const formRuns = new FormWatchRegistry;
   const repairItems = (input, items) => {
     try {
-      return repairBatchItems(items, input.outfitIndex, (log) => services.log.append("info", "pipeline", `Outfit repair ${log.actorId} (${log.sourceImageToken}): ${log.changes.join("; ")}`));
+      return repairBatchItems(items, input.outfitIndex, (log) => services2.log.append("info", "pipeline", `Outfit repair ${log.actorId} (${log.sourceImageToken}): ${log.changes.join("; ")}`));
     } catch (e) {
-      services.log.append("warn", "pipeline", `Outfit repair skipped: ${e instanceof Error ? e.message : String(e)}`);
+      services2.log.append("warn", "pipeline", `Outfit repair skipped: ${e instanceof Error ? e.message : String(e)}`);
       return [...items];
     }
   };
   const engineFor = () => {
-    if (current)
-      return current;
+    if (current2)
+      return current2;
     const engine = (options.createEngine ?? createAssetMaidEngine)({
-      analyzerClient: withFormAwareness(withOutfitAwareness(services.llm.analyzerClient({ purpose: "analyzer" }), outfitRuns, (n) => services.log.append("info", "pipeline", `Analyzer request: outfit parts of ${n} registered outfit(s) added.`), (repairs) => services.log.append("warn", "pipeline", `Analyzer reply: ${repairs.length} outfit proposal problem(s) repaired instead of failing the analysis.`, repairs.map((r) => `${r.proposalKey || "inline proposal"} for ${r.candidateKey || "(no character)"}: ${r.action}, ${r.reason}`).join("; "))), formRuns, (proposals, rejected) => services.log.append("info", "pipeline", `Analyzer reply: ${proposals.length} new appearance form(s) proposed for a lasting body change; the analysis starts again with them.`, [...proposals.map((p) => `${p.candidateKey}: "${p.label}"${p.copyFrom ? ` (look of ${p.copyFrom.candidateKey})` : ""}${p.evidence ? `, ${p.evidence}` : ""}`), ...rejected.map((r) => `not used, ${r}`)].join("; "))),
+      analyzerClient: withFormAwareness(withOutfitAwareness(services2.llm.analyzerClient({ purpose: "analyzer" }), outfitRuns, (n) => services2.log.append("info", "pipeline", `Analyzer request: outfit parts of ${n} registered outfit(s) added.`), (repairs) => services2.log.append("warn", "pipeline", `Analyzer reply: ${repairs.length} outfit proposal problem(s) repaired instead of failing the analysis.`, repairs.map((r) => `${r.proposalKey || "inline proposal"} for ${r.candidateKey || "(no character)"}: ${r.action}, ${r.reason}`).join("; "))), formRuns, (proposals, rejected) => services2.log.append("info", "pipeline", `Analyzer reply: ${proposals.length} new appearance form(s) proposed for a lasting body change; the analysis starts again with them.`, [...proposals.map((p) => `${p.candidateKey}: "${p.label}"${p.copyFrom ? ` (look of ${p.copyFrom.candidateKey})` : ""}${p.evidence ? `, ${p.evidence}` : ""}`), ...rejected.map((r) => `not used, ${r}`)].join("; "))),
       imageProviders: adapters,
       comfyUIReferences: references,
       getRetryCount: () => snapshot?.runtime.generationAutoRetryCount ?? 5,
       getIntervalMs: (ref) => {
-        const config = (typeof ref?.queueScopeKey === "string" ? runConfigs.get(ref.queueScopeKey) : undefined) ?? snapshot;
-        return Math.max(0, Math.min(30, Number(config?.runtime.novelaiParallelIntervalSec) || 0)) * 1000;
+        const config2 = (typeof ref?.queueScopeKey === "string" ? runConfigs.get(ref.queueScopeKey) : undefined) ?? snapshot;
+        return Math.max(0, Math.min(30, Number(config2?.runtime.novelaiParallelIntervalSec) || 0)) * 1000;
       },
-      jev: services.decisions ? services.decisions.createJevAdapter(() => snapshot?.jevConnection ?? { rosterSelectionDefault: false, model: "jev-latest" }, { userId: services.userId }) : undefined,
+      jev: services2.decisions ? services2.decisions.createJevAdapter(() => snapshot?.jevConnection ?? { rosterSelectionDefault: false, model: "jev-latest" }, { userId: services2.userId }) : undefined,
       onAnalyzerDiagnostic: (event) => options.onAnalyzerDiagnostic?.(event),
       prepareBatchItems: repairItems
     });
-    current = engine;
+    current2 = engine;
     return engine;
   };
   return {
-    async run(input, context, config) {
-      snapshot = config;
+    async run(input, context2, config2) {
+      snapshot = config2;
       const engine = engineFor();
-      const runId = registry.register(context);
-      const ref = { providerId: context.engineProvider, queueScopeKey: registry.queueScopeKey(runId) };
-      runConfigs.set(ref.queueScopeKey, config);
+      const runId = registry.register(context2);
+      const ref = { providerId: context2.engineProvider, queueScopeKey: registry.queueScopeKey(runId) };
+      runConfigs.set(ref.queueScopeKey, config2);
       const outfitIndex = input.outfitIndex;
       const releaseOutfits = outfitIndex ? outfitRuns.register(outfitIndex) : undefined;
       const formWatch = input.formWatch;
@@ -56784,7 +57626,7 @@ function createEnginePort(services, options = {}) {
       try {
         return await engine.run({
           ...input,
-          ...context.analysisConfig !== undefined && !input.prepareAnalysis ? { prepareAnalysis: () => preparedAnalysisFor(engine, context.analysisConfig) } : {},
+          ...context2.analysisConfig !== undefined && !input.prepareAnalysis ? { prepareAnalysis: () => preparedAnalysisFor(engine, context2.analysisConfig) } : {},
           onEvent: (e) => {
             if (e?.session)
               session = e.session;
@@ -56800,23 +57642,23 @@ function createEnginePort(services, options = {}) {
         registry.release(runId);
       }
     },
-    async dispatch(request, context, config, opts = {}) {
-      snapshot = config;
+    async dispatch(request, context2, config2, opts = {}) {
+      snapshot = config2;
       const engine = engineFor();
-      const runId = registry.register(context);
+      const runId = registry.register(context2);
       const providerRef = { providerId: request.provider, queueScopeKey: registry.queueScopeKey(runId) };
-      runConfigs.set(providerRef.queueScopeKey, config);
+      runConfigs.set(providerRef.queueScopeKey, config2);
       const dispatcher = engine.parts.dispatcher;
       try {
-        return await dispatcher.generate({ ...request, providerRef, ...opts.signal ? { signal: opts.signal } : {} }, { retryCount: config.runtime.generationAutoRetryCount, ...opts.onRetry ? { onRetry: opts.onRetry } : {} });
+        return await dispatcher.generate({ ...request, providerRef, ...opts.signal ? { signal: opts.signal } : {} }, { retryCount: config2.runtime.generationAutoRetryCount, ...opts.onRetry ? { onRetry: opts.onRetry } : {} });
       } finally {
         runConfigs.delete(providerRef.queueScopeKey);
         registry.release(runId);
       }
     },
     dispose() {
-      current?.dispose();
-      current = null;
+      current2?.dispose();
+      current2 = null;
     }
   };
 }
@@ -56915,7 +57757,7 @@ var READER_STYLE_ARTIST_ID = "shared-picture-style";
 var PICTURE_END = "* * *";
 var RETRY_FAILED_MS = 60000;
 var PICTURE_DIRECTIONS = ["parley", "cutin", "figure", "scene", "intimate"];
-var rec11 = (v) => v && typeof v === "object" && !Array.isArray(v) ? v : {};
+var rec12 = (v) => v && typeof v === "object" && !Array.isArray(v) ? v : {};
 var GAMBIT_PARLEY_NAME = "Gambit: Parley";
 var GAMBIT_CUTIN_NAME = "Gambit: Cut-in";
 var GAMBIT_FIGURE_NAME = "Gambit: Figure";
@@ -57001,9 +57843,9 @@ function gambitGuidelines(_library, ids) {
   return { parley, cutin, figure, scene, intimate };
 }
 var GUIDELINE_NAME = { parley: GAMBIT_PARLEY_NAME, cutin: GAMBIT_CUTIN_NAME, figure: GAMBIT_FIGURE_NAME, scene: GAMBIT_SCENE_NAME, intimate: GAMBIT_INTIMATE_NAME };
-var nameOf = (item) => String(rec11(item).name ?? "").trim();
-function selectGambitGuideline(runtime, direction, onBase = false) {
-  const library = resolveStoredLibrary(runtime);
+var nameOf = (item) => String(rec12(item).name ?? "").trim();
+function selectGambitGuideline(runtime2, direction, onBase = false) {
+  const library = resolveStoredLibrary(runtime2);
   const own = Object.entries(library.scene.items).find(([, item]) => nameOf(item) === GUIDELINE_NAME[direction])?.[0];
   let sceneId = own;
   if (!sceneId) {
@@ -57013,8 +57855,8 @@ function selectGambitGuideline(runtime, direction, onBase = false) {
   }
   library.scene.selected = sceneId;
   if (onBase) {
-    const item = rec11(library.scene.items[sceneId]);
-    const system = rec11(item.system);
+    const item = rec12(library.scene.items[sceneId]);
+    const system = rec12(item.system);
     const rules = Array.isArray(system.rules) ? system.rules : [];
     library.scene.items[sceneId] = { ...item, system: { options: [], values: {}, ...system, rules: [...rules, ...noPlace("gambit-base", sceneId)] } };
   }
@@ -57025,7 +57867,7 @@ function selectGambitGuideline(runtime, direction, onBase = false) {
   if (!ownRatio)
     library.imageRatio.items[ratioId] = { name: ratioName, instruction: tall ? GAMBIT_TALL_RATIO_INSTRUCTION : GAMBIT_RATIO_INSTRUCTION, allowedSizeIds: tall ? [1] : [2] };
   library.imageRatio.selected = ratioId;
-  return commitLibrary(runtime, library);
+  return commitLibrary(runtime2, library);
 }
 function sharedPicturesChannel(userId) {
   return `${SHARED_PICTURES_CHANNEL}.${sharedArtistsChannel(userId).slice("artists.".length)}`;
@@ -57033,37 +57875,37 @@ function sharedPicturesChannel(userId) {
 function picturesEndpoint(readerExtensionId, userId) {
   return `${readerExtensionId}.inlay.pictures.${sharedArtistsChannel(userId).slice("artists.".length)}`;
 }
-var text4 = (v, max) => typeof v === "string" ? v.replace(/[ \t]+/g, " ").trim().slice(0, max) : "";
+var text5 = (v, max) => typeof v === "string" ? v.replace(/[ \t]+/g, " ").trim().slice(0, max) : "";
 function pictureStyle(raw) {
-  const s = rec11(raw);
-  const artist = text4(s.artist, 120);
-  const positive = text4(s.positive, 1500);
+  const s3 = rec12(raw);
+  const artist = text5(s3.artist, 120);
+  const positive = text5(s3.positive, 1500);
   if (ARTIST_ID_RE.test(artist))
     return { artist };
-  return positive ? { positive, negative: text4(s.negative, 1500) } : undefined;
+  return positive ? { positive, negative: text5(s3.negative, 1500) } : undefined;
 }
-function withPictureStyle(runtime, style) {
+function withPictureStyle(runtime2, style) {
   if (!style)
-    return runtime;
-  const cp = rec11(runtime.characterPrompt);
+    return runtime2;
+  const cp = rec12(runtime2.characterPrompt);
   if ("artist" in style)
-    return listNovelAIArtists(cp.artistPrompts).some((a) => a.id === style.artist) ? { ...runtime, characterPrompt: { ...cp, selectedArtistId: style.artist } } : runtime;
-  const entries = (Array.isArray(cp.artistPrompts) ? cp.artistPrompts : []).filter((e) => rec11(e).id !== READER_STYLE_ARTIST_ID);
+    return listNovelAIArtists(cp.artistPrompts).some((a) => a.id === style.artist) ? { ...runtime2, characterPrompt: { ...cp, selectedArtistId: style.artist } } : runtime2;
+  const entries = (Array.isArray(cp.artistPrompts) ? cp.artistPrompts : []).filter((e) => rec12(e).id !== READER_STYLE_ARTIST_ID);
   const entry = { id: READER_STYLE_ARTIST_ID, title: "Requested style", prompt: style.positive, negativePrompt: style.negative };
-  return { ...runtime, characterPrompt: { ...cp, artistPrompts: [...entries, entry], selectedArtistId: READER_STYLE_ARTIST_ID } };
+  return { ...runtime2, characterPrompt: { ...cp, artistPrompts: [...entries, entry], selectedArtistId: READER_STYLE_ARTIST_ID } };
 }
 function parsePictureRequests(raw) {
-  const o = rec11(raw);
+  const o = rec12(raw);
   if (o.version !== 1 || !Array.isArray(o.pictures))
     return [];
   const out = [];
   for (const p of o.pictures) {
-    const x = rec11(p);
-    const id = text4(x.id, 160);
-    const chatId = text4(x.chatId, 80);
+    const x = rec12(p);
+    const id = text5(x.id, 160);
+    const chatId = text5(x.chatId, 80);
     const direction = PICTURE_DIRECTIONS.find((d) => d === x.direction) ?? null;
-    const body = text4(x.text, 2000);
-    const base = text4(x.base, 80);
+    const body = text5(x.text, 2000);
+    const base = text5(x.base, 80);
     const style = pictureStyle(x.style);
     if (!ID_RE.test(id) || !LUMIVERSE_ID_RE.test(chatId) || !direction || !body)
       continue;
@@ -57080,12 +57922,12 @@ function pictureSlot(messageId, content, detectors) {
   const before = built.clean.slice(0, built.clean.lastIndexOf(PICTURE_END)).trim();
   return { ...built, slots: last ? [{ ...last, beforeText: before }] : [] };
 }
-function sharePictures(services, engine, getModules) {
-  const host = services.host;
+function sharePictures(services2, engine, getModules) {
+  const host = services2.host;
   const pool = host.rpcPool;
   if (!pool?.handle)
     return { dispose() {} };
-  const channel = sharedPicturesChannel(services.userId);
+  const channel = sharedPicturesChannel(services2.userId);
   const kept = new Map;
   const queue = [];
   const abort = new AbortController;
@@ -57097,10 +57939,10 @@ function sharePictures(services, engine, getModules) {
       kept.delete(kept.keys().next().value);
   };
   async function infillFor(imageId) {
-    const target = await services.images.resolveTarget();
+    const target = await services2.images.resolveTarget();
     if (target.generationProvider !== "novelai")
       return null;
-    return infillOn(await services.imageBytes.getImage({ imageId }, { signal: abort.signal }), target.model);
+    return infillOn(await services2.imageBytes.getImage({ imageId }, { signal: abort.signal }), target.model);
   }
   async function draw(reader, req) {
     if (!req.base)
@@ -57109,7 +57951,7 @@ function sharePictures(services, engine, getModules) {
     const infill = await infillFor(req.base).catch((err) => {
       if (abort.signal.aborted)
         throw err;
-      services.log.append("warn", "pictures", `${reader}: base ${req.base} of picture ${req.id} can't be read (${why(err)}); drawn on its own`, { chatId: req.chatId });
+      services2.log.append("warn", "pictures", `${reader}: base ${req.base} of picture ${req.id} can't be read (${why(err)}); drawn on its own`, { chatId: req.chatId });
       return null;
     });
     if (!infill)
@@ -57119,38 +57961,38 @@ function sharePictures(services, engine, getModules) {
     } catch (err) {
       if (abort.signal.aborted)
         throw err;
-      services.log.append("warn", "pictures", `${reader}: picture ${req.id} couldn't be drawn into its base (${why(err)}); drawn on its own`, { chatId: req.chatId });
+      services2.log.append("warn", "pictures", `${reader}: picture ${req.id} couldn't be drawn into its base (${why(err)}); drawn on its own`, { chatId: req.chatId });
       return drawOn(reader, req, null);
     }
   }
   async function drawOn(reader, req, infill) {
-    const chat = await services.sources.getChat(req.chatId);
-    const characterId = chat.characterId || chat.groupCharacterIds[0] || "";
-    const character = characterId ? await services.sources.getCharacter(characterId) : { name: "" };
-    const messages = await loadMessages(services.host, req.chatId);
+    const chat2 = await services2.sources.getChat(req.chatId);
+    const characterId = chat2.characterId || chat2.groupCharacterIds[0] || "";
+    const character2 = characterId ? await services2.sources.getCharacter(characterId) : { name: "" };
+    const messages = await loadMessages(services2.host, req.chatId);
     const messageId = `${reader}:${req.id}`.replace(/[^A-Za-z0-9_.:-]/gu, "_");
     const content = `${req.text}
 
 ${PICTURE_END}`;
-    const view = { id: messageId, index: messages.length, role: "assistant", isUser: false, name: character.name, swipeId: 0, swipes: [content], content, extra: {} };
+    const view = { id: messageId, index: messages.length, role: "assistant", isUser: false, name: character2.name, swipeId: 0, swipes: [content], content, extra: {} };
     const all = [...messages, view];
-    const document2 = characterId ? await services.storage.loadCharacterDocument(characterId) : null;
+    const document2 = characterId ? await services2.storage.loadCharacterDocument(characterId) : null;
     const built = pictureSlot(messageId, content, characterId ? nativeDetectorsFor(characterId, "", document2) : []);
-    const slots = built.slots;
-    if (!slots.length)
+    const slots2 = built.slots;
+    if (!slots2.length)
       throw new Error("Nothing to draw in the request text.");
-    const config = await services.storage.loadConfig();
-    const settings = { ...await services.storage.loadChatImageGenerationSettings(), analysisMode: "single", countPolicy: fixedCountPolicy(1) };
-    const result = await generateMessageIllustrations({ services, engine, ...getModules ? { getModules } : {} }, {
+    const config2 = await services2.storage.loadConfig();
+    const settings = { ...await services2.storage.loadChatImageGenerationSettings(), analysisMode: "single", countPolicy: fixedCountPolicy(1) };
+    const result = await generateMessageIllustrations({ services: services2, engine, ...getModules ? { getModules } : {} }, {
       chatId: req.chatId,
-      chat,
+      chat: chat2,
       messages: all,
       target: all.length - 1,
       swipeIndex: 0,
       historyId: `${messageId}@0`,
       planKey: messageId,
       clean: built.clean,
-      slots,
+      slots: slots2,
       countPolicy: fixedCountPolicy(1),
       attemptKind: "initial",
       automatic: false,
@@ -57159,14 +58001,14 @@ ${PICTURE_END}`;
       deletedSlotIndices: [],
       jobId: `picture:${messageId}`,
       activityLabel: reader,
-      config,
+      config: config2,
       settings,
-      chatData: await services.storage.loadChatData(req.chatId),
+      chatData: await services2.storage.loadChatData(req.chatId),
       signal: abort.signal,
       assertTarget: async () => {
         return;
       },
-      directing: (runtime) => withPictureStyle(selectGambitGuideline(runtime, req.direction, !!infill), req.style),
+      directing: (runtime2) => withPictureStyle(selectGambitGuideline(runtime2, req.direction, !!infill), req.style),
       ...req.direction === "figure" || req.direction === "cutin" ? { ground: CUT_OUT_GROUND } : {},
       ...infill ? { infill } : {}
     });
@@ -57187,11 +58029,11 @@ ${PICTURE_END}`;
         try {
           const done = await draw(reader, req);
           keep(key, done);
-          services.log.append("info", "pictures", `${reader}: ${req.direction} picture ${req.id} ready`, { chatId: req.chatId, imageId: done.imageId });
+          services2.log.append("info", "pictures", `${reader}: ${req.direction} picture ${req.id} ready`, { chatId: req.chatId, imageId: done.imageId });
         } catch (err) {
           const error = err instanceof Error ? err.message : String(err);
           keep(key, { status: "failed", error, at: Date.now() });
-          services.log.append("warn", "pictures", `${reader}: ${req.direction} picture ${req.id} failed: ${error}`, { chatId: req.chatId });
+          services2.log.append("warn", "pictures", `${reader}: ${req.direction} picture ${req.id} failed: ${error}`, { chatId: req.chatId });
         }
       }
     } finally {
@@ -57204,7 +58046,7 @@ ${PICTURE_END}`;
   }, 500);
   starter.unref?.();
   async function answer(reader) {
-    const raw = await pool.read(picturesEndpoint(reader, services.userId)).catch(() => null);
+    const raw = await pool.read(picturesEndpoint(reader, services2.userId)).catch(() => null);
     const pictures = {};
     let added = 0;
     for (const req of parsePictureRequests(raw)) {
@@ -57221,7 +58063,7 @@ ${PICTURE_END}`;
       keep(key, status);
       queue.push({ reader, req });
       pictures[req.id] = status;
-      services.log.append("info", "pictures", `${reader} asked for a ${req.direction} picture (${req.id})`, { chatId: req.chatId });
+      services2.log.append("info", "pictures", `${reader} asked for a ${req.direction} picture (${req.id})`, { chatId: req.chatId });
     }
     return { version: SHARED_PICTURES_VERSION, pictures };
   }
@@ -57243,17 +58085,17 @@ ${PICTURE_END}`;
 }
 
 // src/backend/pipeline/index.ts
-function createPipelineModule(services, getModules, options = {}) {
-  const engine = options.engine ?? createEnginePort(services, {
+function createPipelineModule(services2, getModules, options = {}) {
+  const engine = options.engine ?? createEnginePort(services2, {
     onAnalyzerDiagnostic: (event) => {
       try {
-        const text = event.detail === undefined ? "" : JSON.stringify(event.detail);
-        services.log.append("debug", "analyzer", event.event, text.length > 2000 ? { size: text.length } : event.detail);
+        const text6 = event.detail === undefined ? "" : JSON.stringify(event.detail);
+        services2.log.append("debug", "analyzer", event.event, text6.length > 2000 ? { size: text6.length } : event.detail);
       } catch {}
     }
   });
-  const pipeline = createChatPipelineController(services, engine, { ...getModules ? { getModules } : {}, ...options });
-  const pictures = options.engine ? null : sharePictures(services, engine, getModules);
+  const pipeline = createChatPipelineController(services2, engine, { ...getModules ? { getModules } : {}, ...options });
+  const pictures = options.engine ? null : sharePictures(services2, engine, getModules);
   if (pictures) {
     const dispose = pipeline.dispose.bind(pipeline);
     pipeline.dispose = () => {
@@ -57320,15 +58162,15 @@ function createRouter(options) {
         const result = await handler(params, ctx);
         send(userId, frontendSessionId, okResponse({ requestId, method }, result ?? { ok: true }));
       } catch (error) {
-        const rpc = toRpcError(error);
+        const rpc2 = toRpcError(error);
         let logged = false;
         try {
-          if (rpc.code !== "cancelled" && ctx) {
-            ctx.log.append(rpc.code === "internal" ? "error" : "warn", "rpc", `${method} failed: ${rpc.message}`, { code: rpc.code, detailCode: rpc.detailCode });
+          if (rpc2.code !== "cancelled" && ctx) {
+            ctx.log.append(rpc2.code === "internal" ? "error" : "warn", "rpc", `${method} failed: ${rpc2.message}`, { code: rpc2.code, detailCode: rpc2.detailCode });
             logged = true;
           }
         } catch {}
-        reply(rpc, logged);
+        reply(rpc2, logged);
       }
       return true;
     }
@@ -57398,13 +58240,13 @@ function nullsToDefaults(value, defaults) {
   }
   return out;
 }
-function applyScopeToConfig(config, scope) {
+function applyScopeToConfig(config2, scope) {
   return {
-    ...config,
-    runtime: { ...config.runtime, ...typeof scope.runtime.nsfwAlwaysEnabled === "boolean" ? { nsfwAlwaysEnabled: scope.runtime.nsfwAlwaysEnabled } : {} },
-    novelai: { ...config.novelai, ...typeof scope.novelai.negativePrompt === "string" ? { negativePrompt: scope.novelai.negativePrompt } : {} },
+    ...config2,
+    runtime: { ...config2.runtime, ...typeof scope.runtime.nsfwAlwaysEnabled === "boolean" ? { nsfwAlwaysEnabled: scope.runtime.nsfwAlwaysEnabled } : {} },
+    novelai: { ...config2.novelai, ...typeof scope.novelai.negativePrompt === "string" ? { negativePrompt: scope.novelai.negativePrompt } : {} },
     characterPrompt: {
-      ...config.characterPrompt,
+      ...config2.characterPrompt,
       ...typeof scope.characterPrompt.fixedPositivePrompt === "string" ? { fixedPositivePrompt: scope.characterPrompt.fixedPositivePrompt } : {},
       charxGenerationDefaults: scope.characterPrompt.charxGenerationDefaults
     }
@@ -57417,14 +58259,14 @@ function dirtyFieldsOf(scope, characterId) {
   const dirty = asRecord3(asRecord3(scope.characterPrompt.charxGenerationDefaults).dirtyFieldsBySourceId)[characterId];
   return (Array.isArray(dirty) ? dirty : []).filter((f) => CHARX_SETTING_FIELDS.includes(f));
 }
-async function updateCharx(ctx, characterId, op, reason) {
-  const config = await ctx.storage.loadConfig();
-  const doc = await ctx.storage.updateCharacterDocument(characterId, (d) => applyScopeToDocument(d, op(charxScopeFor(config, d))), { reason });
+async function updateCharx(ctx, characterId, op2, reason) {
+  const config2 = await ctx.storage.loadConfig();
+  const doc = await ctx.storage.updateCharacterDocument(characterId, (d) => applyScopeToDocument(d, op2(charxScopeFor(config2, d))), { reason });
   const next = await ctx.storage.updateConfig((c) => applyScopeToConfig(c, recomputeCharxDirtyFields(charxScopeFor(c, doc), characterId)));
   return charxScopeFor(next, doc);
 }
 async function backendStatus(ctx) {
-  const [config, chat] = await Promise.all([ctx.storage.loadConfig(), ctx.sources.getActiveChat()]);
+  const [config2, chat2] = await Promise.all([ctx.storage.loadConfig(), ctx.sources.getActiveChat()]);
   let missingPermissions = [];
   try {
     const perms = ctx.host.permissions;
@@ -57440,11 +58282,11 @@ async function backendStatus(ctx) {
   return {
     ready: true,
     extensionVersion: EXTENSION_VERSION,
-    activeChatId: chat?.chatId ?? null,
-    activeCharacterId: chat?.characterId || null,
-    activeGroupCharacterIds: chat?.groupCharacterIds ?? [],
+    activeChatId: chat2?.chatId ?? null,
+    activeCharacterId: chat2?.characterId || null,
+    activeGroupCharacterIds: chat2?.groupCharacterIds ?? [],
     missingPermissions,
-    generationProvider: config.runtime.generationProvider
+    generationProvider: config2.runtime.generationProvider
   };
 }
 function personaAvatarUrl(imageId) {
@@ -57459,17 +58301,17 @@ var coreHandlers = {
   },
   "session.getStatus": (_params, ctx) => backendStatus(ctx),
   async "session.closeHostDrawer"(_params, ctx) {
-    const ui = ctx.host.ui;
+    const ui2 = ctx.host.ui;
     try {
-      await ui?.closeDrawer?.(ctx.userId ? { userId: ctx.userId } : undefined);
+      await ui2?.closeDrawer?.(ctx.userId ? { userId: ctx.userId } : undefined);
     } catch (error) {
       ctx.log.append("debug", "ui", `closeDrawer failed: ${error instanceof Error ? error.message : String(error)}`);
     }
     return { ok: true };
   },
   async "config.get"(_params, ctx) {
-    const [config, chatImageGeneration, uiState] = await Promise.all([ctx.storage.loadConfig(), ctx.storage.loadChatImageGenerationSettings(), ctx.storage.loadUiState()]);
-    return { config, chatImageGeneration, uiState };
+    const [config2, chatImageGeneration, uiState] = await Promise.all([ctx.storage.loadConfig(), ctx.storage.loadChatImageGenerationSettings(), ctx.storage.loadUiState()]);
+    return { config: config2, chatImageGeneration, uiState };
   },
   async "config.update"(params, ctx) {
     const patch = asRecord3(params.patch);
@@ -57491,13 +58333,13 @@ var coreHandlers = {
         providerHint = found.provider;
     }
     const before = (await ctx.storage.loadConfig()).runtime.generationProvider;
-    const config = await ctx.storage.updateConfig((current) => {
-      const merged = nullsToDefaults(deepMergePatch(current, patch), createDefaultConfig());
+    const config2 = await ctx.storage.updateConfig((current2) => {
+      const merged = nullsToDefaults(deepMergePatch(current2, patch), createDefaultConfig());
       return providerHint !== null ? { ...merged, image: { ...merged.image, provider: providerHint } } : merged;
     });
-    if (config.runtime.generationProvider !== before)
+    if (config2.runtime.generationProvider !== before)
       ctx.events.emit("status.changed", await backendStatus(ctx));
-    return { config };
+    return { config: config2 };
   },
   async "config.factoryReset"(params, ctx) {
     requireConfirm(params);
@@ -57524,12 +58366,12 @@ var coreHandlers = {
   "workspace.listCharacters": async (_p, ctx) => ({ characters: await ctx.sources.listCharacters() }),
   async "charxSettings.get"(params, ctx) {
     if (typeof params.characterId === "string" && !params.characterId.trim()) {
-      const scope = charxScopeFor(await ctx.storage.loadConfig(), null);
-      return { effective: resolveEffectiveCharxSettings(scope, ""), all: resolveAllCharxSettings(scope), dirtyFields: [] };
+      const scope2 = charxScopeFor(await ctx.storage.loadConfig(), null);
+      return { effective: resolveEffectiveCharxSettings(scope2, ""), all: resolveAllCharxSettings(scope2), dirtyFields: [] };
     }
     const characterId = requireId(params.characterId, "characterId");
-    const [config, doc] = await Promise.all([ctx.storage.loadConfig(), ctx.storage.loadCharacterDocument(characterId)]);
-    let scope = charxScopeFor(config, doc);
+    const [config2, doc] = await Promise.all([ctx.storage.loadConfig(), ctx.storage.loadCharacterDocument(characterId)]);
+    let scope = charxScopeFor(config2, doc);
     const refreshed = refreshCharxDirtyFields(scope, characterId);
     if (refreshed !== scope) {
       const next = await ctx.storage.updateConfig((c) => applyScopeToConfig(c, refreshCharxDirtyFields(charxScopeFor(c, doc), characterId)));
@@ -57539,20 +58381,20 @@ var coreHandlers = {
   },
   async "charxSettings.setOverride"(params, ctx) {
     const characterId = requireId(params.characterId, "characterId");
-    const scope = await updateCharx(ctx, characterId, (s) => setCharxOverride(s, characterId, asRecord3(params.patch)), "charx-settings");
+    const scope = await updateCharx(ctx, characterId, (s3) => setCharxOverride(s3, characterId, asRecord3(params.patch)), "charx-settings");
     return { effective: resolveEffectiveCharxSettings(scope, characterId), dirtyFields: dirtyFieldsOf(scope, characterId) };
   },
   async "charxSettings.setDefaults"(params, ctx) {
-    const config = await ctx.storage.updateConfig((c) => applyScopeToConfig(c, setCharxDefaults(charxScopeFor(c, null), asRecord3(params.patch))));
-    return { all: resolveAllCharxSettings(charxScopeFor(config, null)) };
+    const config2 = await ctx.storage.updateConfig((c) => applyScopeToConfig(c, setCharxDefaults(charxScopeFor(c, null), asRecord3(params.patch))));
+    return { all: resolveAllCharxSettings(charxScopeFor(config2, null)) };
   },
   async "charxSettings.resetAll"(_params, ctx) {
-    const config = await ctx.storage.updateConfig((c) => applyScopeToConfig(c, resetAllCharxOverrides(charxScopeFor(c, null))));
-    return { all: resolveAllCharxSettings(charxScopeFor(config, null)) };
+    const config2 = await ctx.storage.updateConfig((c) => applyScopeToConfig(c, resetAllCharxOverrides(charxScopeFor(c, null))));
+    return { all: resolveAllCharxSettings(charxScopeFor(config2, null)) };
   },
   async "charxSettings.clearOverrides"(params, ctx) {
     const characterId = requireId(params.characterId, "characterId");
-    const scope = await updateCharx(ctx, characterId, (s) => clearCharxOverrides(s, characterId), "charx-settings-reset");
+    const scope = await updateCharx(ctx, characterId, (s3) => clearCharxOverrides(s3, characterId), "charx-settings-reset");
     return { effective: resolveEffectiveCharxSettings(scope, characterId) };
   },
   async "character.reset"(params, ctx) {
@@ -57570,15 +58412,15 @@ var coreHandlers = {
     return { ok: true };
   },
   async "artists.list"(params, ctx) {
-    const config = await ctx.storage.loadConfig();
+    const config2 = await ctx.storage.loadConfig();
     const characterId = str3(params.characterId);
     const doc = characterId ? await ctx.storage.loadCharacterDocument(characterId) : null;
-    const anima = normalizeAnimaArtists(config.animaArtists);
+    const anima = normalizeAnimaArtists(config2.animaArtists);
     if (characterId && doc?.animaArtistId)
       anima.selection.bySourceId[characterId] = doc.animaArtistId;
-    const novelai = resolveNovelAIArtistSelection(config.characterPrompt, doc?.characterPrompt.selectedArtistId);
+    const novelai = resolveNovelAIArtistSelection(config2.characterPrompt, doc?.characterPrompt.selectedArtistId);
     return {
-      novelai: listNovelAIArtists(config.characterPrompt.artistPrompts),
+      novelai: listNovelAIArtists(config2.characterPrompt.artistPrompts),
       anima,
       selectedNovelAIId: novelai.id,
       globalNovelAIId: novelai.globalId,
@@ -57591,8 +58433,8 @@ var coreHandlers = {
   async "artists.upsertNovelAI"(params, ctx) {
     const input = asRecord3(params.entry);
     let saved;
-    await ctx.storage.updateConfig((config) => {
-      const list = [...config.characterPrompt.artistPrompts];
+    await ctx.storage.updateConfig((config2) => {
+      const list = [...config2.characterPrompt.artistPrompts];
       if (DEFAULT_ARTIST_PRESETS.some((p) => p.id === str3(input.id)) || str3(input.id) === NO_ARTIST_ID)
         fail2("bad-request", "The 'no artist' entry cannot be edited.");
       const taken = new Set(list.map((e) => str3(e.id)).concat(DEFAULT_ARTIST_PRESETS.map((p) => p.id)));
@@ -57606,49 +58448,49 @@ var coreHandlers = {
         list[index] = saved;
       else
         list.push(saved);
-      return { ...config, characterPrompt: { ...config.characterPrompt, artistPrompts: list } };
+      return { ...config2, characterPrompt: { ...config2.characterPrompt, artistPrompts: list } };
     });
     return { entry: saved };
   },
   async "artists.deleteNovelAI"(params, ctx) {
     const id = requireId(params.id, "id");
-    await ctx.storage.updateConfig((config) => ({
-      ...config,
-      characterPrompt: { ...config.characterPrompt, artistPrompts: config.characterPrompt.artistPrompts.filter((e) => str3(e.id) !== id), defaultArtistId: config.characterPrompt.defaultArtistId === id ? NO_ARTIST_ID : config.characterPrompt.defaultArtistId }
+    await ctx.storage.updateConfig((config2) => ({
+      ...config2,
+      characterPrompt: { ...config2.characterPrompt, artistPrompts: config2.characterPrompt.artistPrompts.filter((e) => str3(e.id) !== id), defaultArtistId: config2.characterPrompt.defaultArtistId === id ? NO_ARTIST_ID : config2.characterPrompt.defaultArtistId }
     }));
     return { ok: true };
   },
   async "artists.upsertAnima"(params, ctx) {
     const input = asRecord3(params.entry);
-    const text = str3(input.text);
-    if (!text)
+    const text6 = str3(input.text);
+    if (!text6)
       fail2("bad-request", "The artist prompt text is required.");
     let saved;
-    await ctx.storage.updateConfig((config) => {
-      const entries = [...config.animaArtists.entries];
+    await ctx.storage.updateConfig((config2) => {
+      const entries = [...config2.animaArtists.entries];
       const id = str3(input.id) && str3(input.id) !== NO_ARTIST_ID ? str3(input.id) : prefixedId("anima", new Set(entries.map((e) => e.id)));
-      saved = { id, title: str3(input.title) || id, text, ...str3(input.portableOrigin) ? { portableOrigin: str3(input.portableOrigin) } : {} };
+      saved = { id, title: str3(input.title) || id, text: text6, ...str3(input.portableOrigin) ? { portableOrigin: str3(input.portableOrigin) } : {} };
       const index = entries.findIndex((e) => e.id === id);
       if (index >= 0)
         entries[index] = saved;
       else
         entries.push(saved);
-      return { ...config, animaArtists: { ...config.animaArtists, entries } };
+      return { ...config2, animaArtists: { ...config2.animaArtists, entries } };
     });
     return { entry: saved };
   },
   async "artists.deleteAnima"(params, ctx) {
     const id = requireId(params.id, "id");
-    await ctx.storage.updateConfig((config) => ({ ...config, animaArtists: { ...config.animaArtists, entries: config.animaArtists.entries.filter((e) => e.id !== id) } }));
+    await ctx.storage.updateConfig((config2) => ({ ...config2, animaArtists: { ...config2.animaArtists, entries: config2.animaArtists.entries.filter((e) => e.id !== id) } }));
     return { ok: true };
   },
   async "artists.select"(params, ctx) {
     const artistId = str3(params.artistId);
     const characterId = str3(params.characterId);
-    const config = await ctx.storage.loadConfig();
+    const config2 = await ctx.storage.loadConfig();
     if (params.list === "novelai") {
       const followGlobal = !artistId && !!characterId;
-      if (!followGlobal && !listNovelAIArtists(config.characterPrompt.artistPrompts).some((a) => a.id === artistId))
+      if (!followGlobal && !listNovelAIArtists(config2.characterPrompt.artistPrompts).some((a) => a.id === artistId))
         fail2("not-found", `Unknown artist: ${artistId}`);
       if (characterId)
         await ctx.storage.updateCharacterDocument(characterId, (d) => ({ ...d, characterPrompt: { ...d.characterPrompt, selectedArtistId: artistId } }), { reason: "artists" });
@@ -57663,7 +58505,7 @@ var coreHandlers = {
       return { ok: true };
     }
     const id = artistId || NO_ARTIST_ID;
-    if (id !== NO_ARTIST_ID && !config.animaArtists.entries.some((e) => e.id === id))
+    if (id !== NO_ARTIST_ID && !config2.animaArtists.entries.some((e) => e.id === id))
       fail2("not-found", `Unknown artist: ${id}`);
     if (characterId)
       await ctx.storage.updateCharacterDocument(characterId, (d) => ({ ...d, animaArtistId: id }), { reason: "artists" });
@@ -57672,10 +58514,10 @@ var coreHandlers = {
     return { ok: true };
   },
   async "personas.list"(params, ctx) {
-    const [config, personas, active, chat] = await Promise.all([ctx.storage.loadConfig(), ctx.sources.listPersonas(), ctx.sources.getActivePersona(), ctx.sources.getActiveChat()]);
-    const settings = normalizePersonaSettings(config.characterPrompt.personaSettings);
+    const [config2, personas, active, chat2] = await Promise.all([ctx.storage.loadConfig(), ctx.sources.listPersonas(), ctx.sources.getActivePersona(), ctx.sources.getActiveChat()]);
+    const settings = normalizePersonaSettings(config2.characterPrompt.personaSettings);
     const characterId = str3(params.characterId);
-    const boundId = chat && (!characterId || chat.characterId === characterId || chat.groupCharacterIds.includes(characterId)) ? chat.personaId : null;
+    const boundId = chat2 && (!characterId || chat2.characterId === characterId || chat2.groupCharacterIds.includes(characterId)) ? chat2.personaId : null;
     return {
       personas: personas.map((p) => ({
         personaId: p.personaId,
@@ -57685,28 +58527,28 @@ var coreHandlers = {
         isActive: active?.personaId === p.personaId,
         isBound: boundId === p.personaId,
         profile: settings.profiles[p.personaId] ?? null,
-        forms: resolvePersonaForms(settings, config.characterPrompt.personaGender, p.personaId)
+        forms: resolvePersonaForms(settings, config2.characterPrompt.personaGender, p.personaId)
       }))
     };
   },
   async "personas.saveForms"(params, ctx) {
     const personaId = requireId(params.personaId, "personaId");
     let collection;
-    await ctx.storage.updateConfig((config) => {
-      const settings = normalizePersonaSettings(config.characterPrompt.personaSettings);
-      const current = resolvePersonaForms(settings, config.characterPrompt.personaGender, personaId);
-      if (formCollectionRevision(current) !== str3(params.baseRevision)) {
-        fail2("conflict", "The persona appearance was changed elsewhere. Reload it, then apply your edit again.", { detailCode: "FORM_COLLECTION_BASE_CHANGED", details: { expected: params.baseRevision, actual: formCollectionRevision(current) } });
+    await ctx.storage.updateConfig((config2) => {
+      const settings = normalizePersonaSettings(config2.characterPrompt.personaSettings);
+      const current2 = resolvePersonaForms(settings, config2.characterPrompt.personaGender, personaId);
+      if (formCollectionRevision(current2) !== str3(params.baseRevision)) {
+        fail2("conflict", "The persona appearance was changed elsewhere. Reload it, then apply your edit again.", { detailCode: "FORM_COLLECTION_BASE_CHANGED", details: { expected: params.baseRevision, actual: formCollectionRevision(current2) } });
       }
-      collection = normalizeFormCollection(params.collection, { fallbackGender: config.characterPrompt.personaGender === "female" ? "female" : "male" });
+      collection = normalizeFormCollection(params.collection, { fallbackGender: config2.characterPrompt.personaGender === "female" ? "female" : "male" });
       const profile = { ...settings.profiles[personaId] ?? {}, forms: collection };
-      return { ...config, characterPrompt: { ...config.characterPrompt, personaSettings: { ...settings, profiles: { ...settings.profiles, [personaId]: profile } } } };
+      return { ...config2, characterPrompt: { ...config2.characterPrompt, personaSettings: { ...settings, profiles: { ...settings.profiles, [personaId]: profile } } } };
     });
     return { collection, revision: formCollectionRevision(collection) };
   },
   async "personas.setSettings"(params, ctx) {
-    await ctx.storage.updateConfig((config) => {
-      const cp = { ...config.characterPrompt };
+    await ctx.storage.updateConfig((config2) => {
+      const cp = { ...config2.characterPrompt };
       if (params.personaGender === "male" || params.personaGender === "female")
         cp.personaGender = params.personaGender;
       if (typeof params.malePersonaPrompt === "string")
@@ -57715,7 +58557,7 @@ var coreHandlers = {
         cp.malePersonaNegativePrompt = params.malePersonaNegativePrompt;
       if (typeof params.selectedPersonaKey === "string")
         cp.personaSettings = { ...normalizePersonaSettings(cp.personaSettings), selectedPersonaKey: params.selectedPersonaKey.trim() };
-      return { ...config, characterPrompt: cp };
+      return { ...config2, characterPrompt: cp };
     });
     return { ok: true };
   }
@@ -57741,10 +58583,10 @@ Labels (only the ones that exist; one part per instance):
 - "appendage": wings, tails, antennae, animal ears not covered by the head, ribbons, capes. Add "kind" (wing, tail, antenna, ear, ribbon, cape). pivot: where it attaches to the body. attached_to: the head or torso it grows from. List every one of these as its own part even when it overlaps the head or torso box; the head outline excludes them.
 Skip parts that are not visible. Do not include the background. Return {"comic": false, "parts": []} when no character is visible.`;
 var byUser = new WeakMap;
-function puppetService(services) {
-  let service = byUser.get(services.storage);
+function puppetService(services2) {
+  let service = byUser.get(services2.storage);
   if (!service)
-    byUser.set(services.storage, service = createPuppetService(services));
+    byUser.set(services2.storage, service = createPuppetService(services2));
   return service;
 }
 function needId(value) {
@@ -57767,7 +58609,7 @@ function normalize2(imageId, raw) {
   return { ...r, imageId, status: r.status, enabled: r.status === "ready" && r.enabled === true, updatedAt: String(r.updatedAt ?? "") };
 }
 var FILTERED = /safety|prohibited|blocked|blocklist|content[ _-]?filter|recitation/iu;
-function createPuppetService(services, options = {}) {
+function createPuppetService(services2, options = {}) {
   const now = options.now ?? (() => new Date().toISOString());
   const inflight = new Map;
   let running = 0;
@@ -57777,16 +58619,16 @@ function createPuppetService(services, options = {}) {
     running--;
     waiting.shift()?.();
   };
-  const read = async (imageId) => normalize2(imageId, await services.storage.readJson(STORAGE_PATHS.puppet(imageId), null));
-  const update = (imageId, mutate) => services.storage.updateJson(STORAGE_PATHS.puppet(imageId), null, (raw) => mutate(normalize2(imageId, raw))).then((saved) => normalize2(imageId, saved));
+  const read = async (imageId) => normalize2(imageId, await services2.storage.readJson(STORAGE_PATHS.puppet(imageId), null));
+  const update = (imageId, mutate) => services2.storage.updateJson(STORAGE_PATHS.puppet(imageId), null, (raw) => mutate(normalize2(imageId, raw))).then((saved) => normalize2(imageId, saved));
   const failed = (imageId, code) => update(imageId, () => ({ imageId, status: "failed", enabled: false, failure: { code, message: PUPPET_FAILURE_MESSAGES[code] }, updatedAt: now() }));
   async function runRig(imageId, signal) {
-    if (!await services.llm.supportsVision())
+    if (!await services2.llm.supportsVision())
       fail2("unsupported", "The analysis model can't read images. Choose a model with vision in the analysis settings to animate images.");
-    const image = await services.imageBytes.getImage({ url: imageResultUrl(imageId) }, signal ? { signal } : {});
+    const image = await services2.imageBytes.getImage({ url: imageResultUrl(imageId) }, signal ? { signal } : {});
     let result;
     try {
-      result = await services.llm.complete({
+      result = await services2.llm.complete({
         purpose: "image-puppet",
         messages: [
           { role: "system", content: PUPPET_SYSTEM },
@@ -57799,8 +58641,8 @@ function createPuppetService(services, options = {}) {
     } catch (error) {
       if (isAbortLike(error))
         throw error;
-      const rpc = toRpcError(error);
-      if (rpc.detailCode === "ANALYZER_CONTENT_FILTERED" || rpc.code !== "unsupported" && FILTERED.test(rpc.message))
+      const rpc2 = toRpcError(error);
+      if (rpc2.detailCode === "ANALYZER_CONTENT_FILTERED" || rpc2.code !== "unsupported" && FILTERED.test(rpc2.message))
         return failed(imageId, "declined");
       throw error;
     }
@@ -57808,10 +58650,10 @@ function createPuppetService(services, options = {}) {
       return failed(imageId, "declined");
     const cleaned = sanitizePuppetRig(result.parsed);
     if ("failure" in cleaned) {
-      services.log.append("info", "puppet", `No rig for ${imageId}: ${cleaned.failure}`);
+      services2.log.append("info", "puppet", `No rig for ${imageId}: ${cleaned.failure}`);
       return failed(imageId, cleaned.failure);
     }
-    services.log.append("info", "puppet", `Rigged ${imageId}: ${cleaned.parts.map((p) => p.kind ?? p.label).join(", ")} (${result.model}, ${Math.round(result.latencyMs / 1000)} s)`);
+    services2.log.append("info", "puppet", `Rigged ${imageId}: ${cleaned.parts.map((p) => p.kind ?? p.label).join(", ")} (${result.model}, ${Math.round(result.latencyMs / 1000)} s)`);
     const at = now();
     return update(imageId, () => ({ imageId, status: "ready", enabled: true, rig: { version: 1, parts: cleaned.parts, model: result.model, createdAt: at }, updatedAt: at }));
   }
@@ -57825,24 +58667,24 @@ function createPuppetService(services, options = {}) {
         try {
           states[id] = await read(needId(id));
         } catch (error) {
-          services.log.append("warn", "puppet", `Unreadable puppet state ${id}: ${toRpcError(error).message}`);
+          services2.log.append("warn", "puppet", `Unreadable puppet state ${id}: ${toRpcError(error).message}`);
           states[id] = emptyPuppetState(id);
         }
       }));
       return states;
     },
-    async rig(rawId, options = {}) {
+    async rig(rawId, options2 = {}) {
       const imageId = needId(rawId);
-      const running = inflight.get(imageId);
-      if (running)
-        return running;
+      const running2 = inflight.get(imageId);
+      if (running2)
+        return running2;
       const task = (async () => {
-        const current = await read(imageId);
-        if (current.status === "ready" && !options.force)
-          return update(imageId, (s) => ({ ...s, enabled: true, updatedAt: now() }));
+        const current2 = await read(imageId);
+        if (current2.status === "ready" && !options2.force)
+          return update(imageId, (s3) => ({ ...s3, enabled: true, updatedAt: now() }));
         await acquire();
         try {
-          return await runRig(imageId, options.signal);
+          return await runRig(imageId, options2.signal);
         } finally {
           release();
         }
@@ -57852,13 +58694,13 @@ function createPuppetService(services, options = {}) {
     },
     async setEnabled(rawId, enabled) {
       const imageId = needId(rawId);
-      const current = await read(imageId);
-      if (current.status !== "ready") {
+      const current2 = await read(imageId);
+      if (current2.status !== "ready") {
         if (enabled)
           fail2("not-found", "This image has no animation rig yet.");
-        return current;
+        return current2;
       }
-      return update(imageId, (s) => ({ ...s, enabled, updatedAt: now() }));
+      return update(imageId, (s3) => ({ ...s3, enabled, updatedAt: now() }));
     }
   };
 }
@@ -57937,12 +58779,12 @@ var AM_FILTER = {
   outfit: "outfit-generated",
   original: "original"
 };
-async function listAssets(services, params) {
+async function listAssets(services2, params) {
   const { characterId } = params;
-  const [parts, images] = await Promise.all([loadAmConfigParts(services, characterId), services.sources.listCharacterImages(characterId, { includeGenerated: true }).catch(() => [])]);
-  const rawSource = await services.sources.buildSource(characterId, parts.document);
+  const [parts, images] = await Promise.all([loadAmConfigParts(services2, characterId), services2.sources.listCharacterImages(characterId, { includeGenerated: true }).catch(() => [])]);
+  const rawSource = await services2.sources.buildSource(characterId, parts.document);
   const source = amFn("r5")(rawSource, parts.document.customCharacters, "all") ?? rawSource;
-  const store = new AmConfigStore(services, characterId, parts, "assets");
+  const store = new AmConfigStore(services2, characterId, parts, "assets");
   const index = createAmPriorityAssets(store, (id) => id === source.id ? source : null);
   const promptKey = params.promptKey ?? "";
   const memberKey = params.memberKey ?? memberKeyOf(source, promptKey) ?? source.members[0]?.key ?? characterId;
@@ -57990,36 +58832,36 @@ function memberKeyOf(source, promptKey) {
 function selectionTarget(characterId, promptKey) {
   return { kind: "asset-selection", sourceId: characterId, memberKey: "", lorebookId: "", promptKey, formId: "form_default", personaKey: "", outfitId: "" };
 }
-async function setSelection(services, characterId, promptKey, assets) {
+async function setSelection(services2, characterId, promptKey, assets) {
   if (!promptKey)
     fail2("bad-request", "promptKey is required.");
-  await mutateAmConfig(services, characterId, (c) => AM.Nb(c, selectionTarget(characterId, promptKey), assets.map((a) => AM.cn(a))), { reason: "asset-selection" });
+  await mutateAmConfig(services2, characterId, (c) => AM.Nb(c, selectionTarget(characterId, promptKey), assets.map((a) => AM.cn(a))), { reason: "asset-selection" });
 }
-async function clearSelections(services, characterId, promptKeys) {
-  await mutateAmConfig(services, characterId, (c) => {
+async function clearSelections(services2, characterId, promptKeys) {
+  await mutateAmConfig(services2, characterId, (c) => {
     const keys = promptKeys?.length ? promptKeys : Object.keys(c.characterPrompt.assetSelections ?? {});
     return keys.reduce((acc, pk) => {
-      const current = AM.pf(acc, selectionTarget(characterId, pk));
-      return current.assets.length || current.assetNames.length ? AM.Nb(acc, selectionTarget(characterId, pk), []) : acc;
+      const current2 = AM.pf(acc, selectionTarget(characterId, pk));
+      return current2.assets.length || current2.assetNames.length ? AM.Nb(acc, selectionTarget(characterId, pk), []) : acc;
     }, c);
   }, { reason: "asset-selection" });
 }
-async function setReference(services, target, asset) {
+async function setReference(services2, target, asset) {
   const list = asset ? [AM.cn(asset)] : [];
   if (target.kind === "persona") {
-    const characterId = target.characterId || (await services.sources.getActiveChat())?.characterId;
-    if (!characterId)
+    const characterId2 = target.characterId || (await services2.sources.getActiveChat())?.characterId;
+    if (!characterId2)
       fail2("bad-request", "Open a chat (or pass characterId) to set a persona reference: persona references are stored per character.");
-    const amTarget = target.outfitId ? { kind: "persona-outfit-reference", sourceId: characterId, personaKey: target.personaId, formId: target.formId ?? "form_default", outfitId: target.outfitId } : { kind: "persona-reference", sourceId: characterId, personaKey: target.personaId, formId: target.formId ?? "" };
-    await mutateAmConfig(services, characterId, (c) => AM.Nb(c, amTarget, list), { reason: "persona-reference" });
+    const amTarget2 = target.outfitId ? { kind: "persona-outfit-reference", sourceId: characterId2, personaKey: target.personaId, formId: target.formId ?? "form_default", outfitId: target.outfitId } : { kind: "persona-reference", sourceId: characterId2, personaKey: target.personaId, formId: target.formId ?? "" };
+    await mutateAmConfig(services2, characterId2, (c) => AM.Nb(c, amTarget2, list), { reason: "persona-reference" });
     return;
   }
   const characterId = target.characterId;
   const amTarget = target.kind === "artist-extraction" ? { kind: "artist-reference", sourceId: characterId, memberKey: "", promptKey: "", formId: "", outfitId: "" } : target.kind === "character-form" ? { kind: "character-reference", sourceId: characterId, promptKey: target.promptKey, formId: target.formId, outfitId: "" } : { kind: "outfit-reference", sourceId: characterId, promptKey: target.promptKey, formId: target.formId, outfitId: target.outfitId };
-  await mutateAmConfig(services, characterId, (c) => AM.Nb(c, amTarget, list), { reason: "reference" });
+  await mutateAmConfig(services2, characterId, (c) => AM.Nb(c, amTarget, list), { reason: "reference" });
 }
-async function inspectMetadata(services, characterId, asset) {
-  const session = await openAnalysisSession(services, characterId, { reason: "metadata" });
+async function inspectMetadata(services2, characterId, asset) {
+  const session = await openAnalysisSession(services2, characterId, { reason: "metadata" });
   try {
     const result = await session.metadata.inspect(AM.cn(asset));
     return { hasMetadata: result.hasMetadata === true, summary: result.summary ?? null, ...result.raw ? { raw: result.raw } : {} };
@@ -58027,18 +58869,18 @@ async function inspectMetadata(services, characterId, asset) {
     session.dispose();
   }
 }
-async function clearMetadataRecords(services, characterId, recordKeys) {
-  await services.storage.updateJson(metadataCachePath(characterId), {}, (current) => {
+async function clearMetadataRecords(services2, characterId, recordKeys) {
+  await services2.storage.updateJson(metadataCachePath(characterId), {}, (current2) => {
     if (!recordKeys?.length)
       return {};
-    const next = { ...current ?? {} };
+    const next = { ...current2 ?? {} };
     for (const key of recordKeys)
       delete next[key];
     return next;
   });
 }
 var EXT_BY_MIME = { "image/png": "png", "image/jpeg": "jpg", "image/webp": "webp", "image/avif": "avif", "image/gif": "gif" };
-async function uploadAsset(services, params) {
+async function uploadAsset(services2, params) {
   const data = base64ToBytes(params.dataBase64.replace(/^data:[^,]*,/u, ""));
   if (!data.length)
     fail2("bad-request", "The uploaded image is empty.");
@@ -58046,22 +58888,22 @@ async function uploadAsset(services, params) {
   const name = params.fileName || `upload.${extension}`;
   const target = params.characterId ? { characterTarget: { chaId: params.characterId } } : {};
   try {
-    const image = await services.host.images.upload({ data, filename: name, mime_type: params.mimeType, ...params.characterId ? { owner_character_id: params.characterId } : {} }, services.userId);
+    const image = await services2.host.images.upload({ data, filename: name, mime_type: params.mimeType, ...params.characterId ? { owner_character_id: params.characterId } : {} }, services2.userId);
     return { asset: { name, key: image.id, extension, sourceType: "upload", moduleId: "", moduleName: "", ...target } };
   } catch (error) {
-    services.log.append("warn", "assets", `Image upload through the host failed, storing the upload in extension storage: ${error instanceof Error ? error.message : String(error)}`);
+    services2.log.append("warn", "assets", `Image upload through the host failed, storing the upload in extension storage: ${error instanceof Error ? error.message : String(error)}`);
   }
   const path = STORAGE_PATHS.upload(randomUuid(), extension);
-  await services.storage.writeBinary(path, data);
+  await services2.storage.writeBinary(path, data);
   return { asset: { name, key: `${STORAGE_ASSET_PREFIX}${path}`, extension, sourceType: "upload", moduleId: "", moduleName: "", ...target } };
 }
-async function saveCrop(services, params) {
+async function saveCrop(services2, params) {
   const data = base64ToBytes(params.dataBase64.replace(/^data:[^,]*,/u, ""));
   if (!data.length)
     fail2("bad-request", "The crop image is empty.");
   const cropName = `${CROP_ASSET_NAME_PREFIX}${randomUuid()}`;
   const path = STORAGE_PATHS.characterReferenceCrop(params.characterId, cropName);
-  await services.storage.writeBinary(path, data);
+  await services2.storage.writeBinary(path, data);
   const cropReference = {
     version: 1,
     assetName: `${cropName}.png`,
@@ -58072,19 +58914,19 @@ async function saveCrop(services, params) {
   };
   return { asset: { ...normalizeAssetRef(params.asset), cropReference } };
 }
-async function assetUrl(services, asset) {
+async function assetUrl(services2, asset) {
   if (asset.key?.startsWith(STORAGE_ASSET_PREFIX)) {
-    const bytes = await readAssetBytes(services, { ...asset, cropReference: undefined });
+    const bytes = await readAssetBytes(services2, { ...asset, cropReference: undefined });
     return { url: `data:${bytes.mimeType};base64,${bytesToBase64(bytes.data)}` };
   }
   try {
-    const image = await services.host.images.get(asset.key, services.userId);
+    const image = await services2.host.images.get(asset.key, services2.userId);
     if (image?.url)
       return { url: image.url };
   } catch {}
   const chaId = asset.characterTarget?.chaId;
   if (chaId) {
-    const images = await services.sources.listCharacterImages(chaId, { includeGenerated: true }).catch(() => []);
+    const images = await services2.sources.listCharacterImages(chaId, { includeGenerated: true }).catch(() => []);
     const hit = images.find((i) => i.imageId === asset.key || i.asset?.key === asset.key);
     if (hit)
       return { url: hit.url };
@@ -58127,12 +58969,12 @@ var workspaceHandlers = {
     return loadWorkspaceSnapshot(ctx, p.characterId);
   },
   "customCharacters.create": async (p, ctx) => {
-    const character = await createCustomCharacterEntry(ctx, requireId2(p.characterId, "characterId"), p.input ?? { title: "", recognitionKeys: "" }, base(p));
-    return { character, snapshot: await loadWorkspaceSnapshot(ctx, p.characterId) };
+    const character2 = await createCustomCharacterEntry(ctx, requireId2(p.characterId, "characterId"), p.input ?? { title: "", recognitionKeys: "" }, base(p));
+    return { character: character2, snapshot: await loadWorkspaceSnapshot(ctx, p.characterId) };
   },
   "customCharacters.update": async (p, ctx) => {
-    const character = await updateCustomCharacterEntry(ctx, requireId2(p.characterId, "characterId"), requireId2(p.customId, "customId"), p.input ?? { title: "", recognitionKeys: "" }, base(p));
-    return { character, snapshot: await loadWorkspaceSnapshot(ctx, p.characterId) };
+    const character2 = await updateCustomCharacterEntry(ctx, requireId2(p.characterId, "characterId"), requireId2(p.customId, "customId"), p.input ?? { title: "", recognitionKeys: "" }, base(p));
+    return { character: character2, snapshot: await loadWorkspaceSnapshot(ctx, p.characterId) };
   },
   "customCharacters.remove": async (p, ctx) => {
     await removeCustomCharacterEntry(ctx, requireId2(p.characterId, "characterId"), requireId2(p.customId, "customId"), base(p));
@@ -58281,15 +59123,1018 @@ var atelierHandlers = {
   }
 };
 
+// src/backend/fork/render-hook.ts
+var installer = null;
+var wanted = false;
+function setRenderHookInstaller(install) {
+  installer = install;
+  if (wanted)
+    install();
+}
+function ensureRenderHook() {
+  wanted = true;
+  installer?.();
+}
+
+// src/backend/fork/stream-markup.ts
+var BLANK_RUN = new RegExp(`[${BLANK_CHARS}]+`, "gu");
+var STREAM_MARKER = "<!-- inlay_stream -->";
+var STREAM_BLOCK_ATTR = "data-inlay-stream";
+var STREAM_TAG_ATTR = "data-inlay-stream-tag";
+var IMAGE_TAG = /\{\[([^\]{}\n]{0,400})\]([^{}]{0,4000}?)\}/g;
+var PROFILE = /<inlay-char\b([^>]{0,400})>([\s\S]{0,4000}?)<\/inlay-char\s*>/gi;
+var PROFILE_ATTR = /\b(name|aliases|tag)\s*=\s*(?:"([^"]*)"|'([^']*)')/gi;
+var BAKED_BLOCK = /<!-- inlay_stream -->[ \t]*\r?\n?<div\b[^>]*\bdata-inlay-stream="[^"]*"[^>]*>[\s\S]*?<\/div>/g;
+var BAKED_TAG = /\bdata-inlay-stream-tag="([^"]*)"/;
+function tagKey(raw) {
+  return raw.replace(/\s+/gu, " ").trim();
+}
+function cleanTagText(value) {
+  let s3 = trimBlank(value);
+  if (s3.startsWith("<") && s3.endsWith(">"))
+    s3 = trimBlank(s3.slice(1, -1));
+  return s3.replace(/\s+/gu, " ");
+}
+function bakedRanges(text6) {
+  if (!text6.includes("inlay_stream"))
+    return [];
+  const ranges = [];
+  BAKED_BLOCK.lastIndex = 0;
+  for (let m = BAKED_BLOCK.exec(text6);m; m = BAKED_BLOCK.exec(text6))
+    ranges.push([m.index, m.index + m[0].length]);
+  return ranges;
+}
+function findImageTags(text6) {
+  const out = [];
+  if (!text6.includes("{["))
+    return out;
+  const baked = bakedRanges(text6);
+  IMAGE_TAG.lastIndex = 0;
+  for (let m = IMAGE_TAG.exec(text6);m; m = IMAGE_TAG.exec(text6)) {
+    const at = m.index;
+    if (baked.some(([s3, e]) => at >= s3 && at < e))
+      continue;
+    const names = m[1].split(",").map(trimBlank).filter(Boolean);
+    out.push({ start: m.index, end: m.index + m[0].length, raw: m[0], key: tagKey(m[0]), names, tags: cleanTagText(m[2]) });
+  }
+  return out;
+}
+function findProfiles(text6) {
+  const out = [];
+  if (!/<inlay-char/i.test(text6))
+    return out;
+  PROFILE.lastIndex = 0;
+  for (let m = PROFILE.exec(text6);m; m = PROFILE.exec(text6)) {
+    let name = "";
+    let tag = "";
+    let aliases = [];
+    PROFILE_ATTR.lastIndex = 0;
+    for (let a = PROFILE_ATTR.exec(m[1]);a; a = PROFILE_ATTR.exec(m[1])) {
+      const value = trimBlank(a[2] ?? a[3] ?? "");
+      const attr = a[1].toLowerCase();
+      if (attr === "name")
+        name = value;
+      else if (attr === "tag")
+        tag = value.toLowerCase();
+      else
+        aliases = value.split(",").map(trimBlank).filter(Boolean);
+    }
+    const tags = cleanTagText(m[2]);
+    const paren = /^(.+?)\s*\(([^()]+)\)$/u.exec(name);
+    if (paren) {
+      if (!tag)
+        tag = name.toLowerCase();
+      name = trimBlank(paren[1]);
+    }
+    if (name && tags)
+      out.push({ start: m.index, end: m.index + m[0].length, name, aliases, tag: trimBlank(tag).replace(BLANK_RUN, " "), tags });
+  }
+  return out;
+}
+function stripProfiles(text6) {
+  if (!/<inlay-char/i.test(text6))
+    return text6;
+  PROFILE.lastIndex = 0;
+  return text6.replace(PROFILE, "").replace(/^[ \t]*\r?\n/u, "");
+}
+function hideIncomplete(text6) {
+  let out = text6;
+  const openProfile = out.search(/<inlay-char\b(?![\s\S]*<\/inlay-char\s*>)[\s\S]*$/i);
+  if (openProfile >= 0)
+    out = out.slice(0, openProfile);
+  out = out.replace(/<(?:i|in|inl|inla|inlay|inlay-|inlay-c|inlay-ch|inlay-cha|inlay-char)$/i, "");
+  const open2 = out.lastIndexOf("{[");
+  if (open2 >= 0 && !out.slice(open2).includes("}"))
+    out = out.slice(0, open2);
+  if (out.endsWith("{"))
+    out = out.slice(0, -1);
+  return out;
+}
+function splitCsv(value) {
+  return value.split(",").map(trimBlank).filter(Boolean);
+}
+function matchKey(value) {
+  return trimBlank(value).replace(BLANK_RUN, " ").toLowerCase();
+}
+function dedupeTags(tags) {
+  const seen = new Set;
+  let depth = 0;
+  const out = [];
+  for (const tag of tags) {
+    const inGroup = depth > 0 || /[()[\]{}]/u.test(tag);
+    for (const ch2 of tag)
+      depth += ch2 === "(" || ch2 === "[" ? 1 : ch2 === ")" || ch2 === "]" ? -1 : 0;
+    if (depth < 0)
+      depth = 0;
+    if (!inGroup) {
+      const key = matchKey(tag);
+      if (seen.has(key))
+        continue;
+      seen.add(key);
+    }
+    out.push(tag);
+  }
+  return out;
+}
+function joinCsv(parts) {
+  return parts.join(", ");
+}
+function findProfile(name, profiles) {
+  const n = matchKey(name);
+  if (!n)
+    return null;
+  const exact = profiles.find((p) => matchKey(p.name) === n || p.aliases.some((a) => matchKey(a) === n));
+  if (exact)
+    return exact;
+  const first = n.split(" ")[0];
+  return profiles.find((p) => matchKey(p.name).split(" ")[0] === first || p.aliases.some((a) => matchKey(a) === first)) ?? null;
+}
+function isUserName(name, userName) {
+  const n = matchKey(name);
+  const u = matchKey(userName);
+  if (!n || !u)
+    return false;
+  return n === u || n.split(" ")[0] === u.split(" ")[0] || n === "{{user}}" || n === "user";
+}
+var COUNT_TAG = /^(?:\d+\+?(?:girls?|boys?|others?)|solo|solo focus|multiple (?:girls|boys|others)|no humans)$/u;
+function countPrefix(tags) {
+  let n = 0;
+  while (n < tags.length && COUNT_TAG.test(matchKey(tags[n])))
+    n += 1;
+  return n;
+}
+function withoutCountTags(tags) {
+  return joinCsv(splitCsv(tags).filter((t) => !COUNT_TAG.test(matchKey(t))));
+}
+var COMPOSE_PART = /\{(quality|before|rating|artist|characters|character_tags|appearance|after|description)\}/gu;
+var DESCRIPTION_START = new RegExp(`\\.[${BLANK_CHARS}]+(?=[\\p{Lu}"'“‘«])`, "u");
+function splitDescription(text6) {
+  const m = DESCRIPTION_START.exec(text6);
+  if (!m)
+    return { tags: text6, description: "" };
+  return { tags: text6.slice(0, m.index), description: trimBlank(text6.slice(m.index + m[0].length)) };
+}
+function escapeTagParens(tag) {
+  if (!/^[^()\\]+?[\s\u2800]\([^()]+\)$/u.test(tag))
+    return tag;
+  return tag.replace(/(?<!\\)\(/gu, "\\(").replace(/(?<!\\)\)/gu, "\\)");
+}
+function composeStreamPrompt(tag, settings, profiles, options = {}) {
+  const split = splitDescription(tag.tags);
+  const tags = splitCsv(split.tags);
+  const ratings = new Set(splitCsv(settings.ratingTags).map(matchKey));
+  const ratingIndex = tags.findIndex((t) => ratings.has(matchKey(t)));
+  const leadingCounts = ratingIndex >= 0 ? ratingIndex : countPrefix(tags);
+  const before = tags.slice(0, leadingCounts);
+  const rating2 = ratingIndex >= 0 ? tags[ratingIndex] : "";
+  const after = tags.slice(ratingIndex >= 0 ? ratingIndex + 1 : leadingCounts);
+  const sceneCounts = tags.some((t) => COUNT_TAG.test(matchKey(t)));
+  const missing = [];
+  const characterParts = [];
+  const characterTags = [];
+  const appearances = [];
+  for (const name of tag.names) {
+    if (options.userName && isUserName(name, options.userName))
+      continue;
+    const profile = findProfile(name, profiles);
+    if (!profile || !profile.tags && !profile.tag) {
+      missing.push(name);
+      continue;
+    }
+    const look = sceneCounts ? withoutCountTags(profile.tags) : profile.tags;
+    if (profile.tag)
+      characterTags.push(profile.tag);
+    if (look)
+      appearances.push(look);
+    characterParts.push(settings.characterTemplate.replace(/\{name\}/gu, profile.name).replace(/\{tag\}/gu, profile.tag).replace(/\{tags\}/gu, look));
+  }
+  const parts = {
+    quality: settings.qualityTags.trim(),
+    before: joinCsv(before),
+    rating: rating2,
+    artist: settings.artistTags.trim(),
+    characters: joinCsv(characterParts),
+    character_tags: joinCsv(characterTags),
+    appearance: joinCsv(appearances),
+    after: joinCsv(after),
+    description: split.description
+  };
+  const DESC = "\x00description\x00";
+  const filled2 = settings.composeTemplate.replace(COMPOSE_PART, (_m2, key) => key === "description" ? DESC : parts[key]);
+  let pieces = dedupeTags(filled2.split(",").map(trimBlank).filter(Boolean));
+  if (settings.escapeParentheses)
+    pieces = pieces.map(escapeTagParens);
+  let prompt = pieces.join(", ");
+  if (prompt.includes(DESC)) {
+    prompt = parts.description ? prompt.split(DESC).join(parts.description) : prompt.split(DESC).join("").replace(/[\s.,]+$/u, "").replace(/\.\s*,/gu, ",");
+  } else if (parts.description) {
+    prompt = `${prompt.replace(/[\s.,]+$/u, "")}. ${parts.description}`;
+  }
+  return { prompt: prompt.trim(), negativePrompt: settings.negativePrompt.trim(), missingProfiles: missing, parts };
+}
+function escapeHtml(value) {
+  return value.replace(/&/gu, "&amp;").replace(/"/gu, "&quot;").replace(/</gu, "&lt;").replace(/>/gu, "&gt;").replace(/\r\n?|\n/gu, "&#10;");
+}
+function escapeTagAttribute(value) {
+  return escapeHtml(value).replace(/\{/gu, "&#123;").replace(/\}/gu, "&#125;").replace(/\[/gu, "&#91;").replace(/\]/gu, "&#93;");
+}
+function unescapeHtml(value) {
+  return value.replace(/&#10;/gu, `
+`).replace(/&#123;/gu, "{").replace(/&#125;/gu, "}").replace(/&#91;/gu, "[").replace(/&#93;/gu, "]").replace(/&lt;/gu, "<").replace(/&gt;/gu, ">").replace(/&quot;/gu, '"').replace(/&#39;/gu, "'").replace(/&amp;/gu, "&");
+}
+function renderStreamImage(block) {
+  const w = Math.max(1, Math.round(block.width) || 832);
+  const h = Math.max(1, Math.round(block.height) || 1216);
+  const ratio = `${w}/${h}`;
+  return `${STREAM_MARKER}
+<div class="inlay-stream-image" ${STREAM_BLOCK_ATTR}="true" data-no-island ${STREAM_TAG_ATTR}="${escapeTagAttribute(block.tag)}" data-inlay-stream-image-id="${escapeHtml(block.imageId)}"` + ` style="display:flex;flex-direction:column;align-items:center;margin:10px 0;width:100%;">` + `<span class="inlay-stream-frame" style="position:relative;display:block;width:min(var(--ii-am-chat-image-width,70%),calc(min(994px,85vh)*${ratio}));max-width:100%;aspect-ratio:${ratio};overflow:hidden;border-radius:8px;">` + `<img class="inlay-stream-img" src="${escapeHtml(block.url)}" width="${w}" height="${h}" alt="Illustration" title="${escapeHtml(block.prompt)}" loading="lazy" decoding="async"` + ` style="display:block;width:100%;height:auto;max-width:100%;max-height:none;aspect-ratio:${ratio};object-fit:contain;border-radius:8px;"/></span></div>`;
+}
+var PLACEHOLDER_TEXT = {
+  queued: "Illustration queued",
+  rendering: "Rendering illustration…",
+  review: "Waiting for your prompt review",
+  failed: "Illustration failed",
+  cancelled: "Illustration cancelled",
+  missing: "Illustration not rendered"
+};
+function renderPlaceholder(state2, names, detail = "", width = 832, height = 1216) {
+  const ratio = `${Math.max(1, width)}/${Math.max(1, height)}`;
+  const who = names.length ? ` · ${names.join(", ")}` : "";
+  const tone = state2 === "failed" ? "var(--lumiverse-danger,#ef7f86)" : "var(--lumiverse-text-muted,#bca98c)";
+  const info = detail ? `<br><small style="opacity:.75;">${escapeHtml(detail.slice(0, 200))}</small>` : "";
+  const active = state2 === "queued" || state2 === "rendering" || state2 === "review";
+  return `<div class="inlay-stream-placeholder" data-no-island data-inlay-stream-state="${state2}" style="display:flex;justify-content:center;margin:10px 0;width:100%;">` + `<span style="display:flex;align-items:center;justify-content:center;text-align:center;width:min(var(--ii-am-chat-image-width,70%),calc(min(420px,45vh)*${ratio}));max-width:100%;aspect-ratio:${active ? ratio : "auto"};min-height:56px;padding:12px;box-sizing:border-box;border:1px dashed ${tone};border-radius:8px;color:${tone};font-size:.85em;background:color-mix(in srgb,${tone} 7%,transparent);">` + `${escapeHtml(PLACEHOLDER_TEXT[state2] + who)}${info}</span></div>`;
+}
+function restoreStreamBlocks(text6, keepTags) {
+  if (!text6.includes("inlay_stream"))
+    return text6;
+  BAKED_BLOCK.lastIndex = 0;
+  return text6.replace(BAKED_BLOCK, (block) => {
+    if (!keepTags)
+      return "";
+    const m = BAKED_TAG.exec(block);
+    return m ? unescapeHtml(m[1]) : "";
+  });
+}
+function removeImageTags(text6, keys) {
+  return mapImageTags(text6, (tag) => keys && !keys.has(tag.key) ? tag.raw : "");
+}
+function mapImageTags(text6, replace) {
+  const tags = findImageTags(text6);
+  if (!tags.length)
+    return text6;
+  let out = "";
+  let at = 0;
+  for (const tag of tags) {
+    out += text6.slice(at, tag.start) + replace(tag);
+    at = tag.end;
+  }
+  return out + text6.slice(at);
+}
+function bakedStreamBlocks(text6) {
+  const out = [];
+  if (!text6.includes("inlay_stream"))
+    return out;
+  BAKED_BLOCK.lastIndex = 0;
+  for (let m = BAKED_BLOCK.exec(text6);m; m = BAKED_BLOCK.exec(text6)) {
+    const tag = BAKED_TAG.exec(m[0]);
+    const id = /\bdata-inlay-stream-image-id="([^"]*)"/.exec(m[0]);
+    out.push({ start: m.index, end: m.index + m[0].length, tag: tag ? unescapeHtml(tag[1]) : "", imageId: id ? unescapeHtml(id[1]) : "" });
+  }
+  return out;
+}
+function renderInstruction(settings, profiles, userName = "") {
+  const shown = userName ? profiles.filter((p) => !isUserName(p.name, userName)) : profiles;
+  const known = shown.length ? shown.map((p) => settings.knownWithTags && (p.tags || p.tag) ? `${p.name} (${[p.tag, p.tags].filter(Boolean).join(", ")})` : p.name).join(settings.knownWithTags ? "; " : ", ") : "none yet";
+  const ratings = splitCsv(settings.ratingTags).join(", ") || "sfw, nsfw";
+  return settings.instruction.replace(/\{\{known_characters\}\}/gu, known).replace(/\{\{rating_tags\}\}/gu, ratings).replace(/\{\{max_images\}\}/gu, String(settings.maxImagesPerReply)).replace(/\{\{user\}\}/giu, userName || "the user");
+}
+
+// src/backend/fork/streaming.ts
+function rec13(value) {
+  return value && typeof value === "object" && !Array.isArray(value) ? value : {};
+}
+function str10(value) {
+  return typeof value === "string" ? value : "";
+}
+function cancelledNow(job) {
+  return job.state === "cancelled";
+}
+function errorText(error) {
+  return error instanceof Error ? error.message : String(error);
+}
+function isAbort(error) {
+  return !!error && typeof error === "object" && error.name === "AbortError";
+}
+var GEN_MAX_AGE_MS = 30 * 60000;
+var STOP_FINALIZE_DELAY_MS = 1500;
+function createStreamingController(services2) {
+  const fork2 = services2.fork;
+  const { host, log } = services2;
+  const gens = new Map;
+  const jobsByChat = new Map;
+  const scopeCache = new Map;
+  const userNameCache = new Map;
+  const writeChains = new Map;
+  let queue = Promise.resolve();
+  let disposed = false;
+  const settings = () => fork2.settings.cached().streaming;
+  const info = (message, details) => log.append("info", "stream", message, details);
+  const warn = (message, details) => log.append("warn", "stream", message, details);
+  function chatJobs(chatId) {
+    let map = jobsByChat.get(chatId);
+    if (!map)
+      jobsByChat.set(chatId, map = new Map);
+    return map;
+  }
+  function scopeFor(chatId) {
+    const id = chatId ?? "";
+    const cached = id ? scopeCache.get(id) : undefined;
+    if (cached)
+      return cached;
+    const promise = (async () => {
+      const chat2 = id ? await services2.sources.getChat(id) : await services2.sources.getActiveChat();
+      if (!chat2)
+        return { key: profileScopeKey(null, null), label: "No chat" };
+      const key = profileScopeKey(null, chat2.chatId);
+      if (chat2.groupCharacterIds.length)
+        return { key, label: "this group chat" };
+      let name = "";
+      try {
+        name = (await services2.sources.getCharacter(chat2.characterId)).name;
+      } catch {}
+      return { key, label: name ? `this chat with ${name}` : "this chat" };
+    })();
+    if (id) {
+      scopeCache.set(id, promise);
+      promise.catch(() => scopeCache.delete(id));
+    }
+    return promise;
+  }
+  function userNameFor(chatId) {
+    const id = chatId ?? "";
+    const hit = userNameCache.get(id);
+    if (hit && Date.now() - hit.at < 60000)
+      return hit.name;
+    const name = services2.sources.getActivePersona(id || undefined).then((p) => p?.name ?? "").catch(() => "");
+    userNameCache.set(id, { at: Date.now(), name });
+    return name;
+  }
+  function prune() {
+    const now = Date.now();
+    for (const [id, gen] of gens)
+      if (now - gen.startedAt > GEN_MAX_AGE_MS)
+        gens.delete(id);
+    for (const [chatId, map] of jobsByChat) {
+      for (const [key, job] of map)
+        if ((job.state === "done" || job.state === "failed" || job.state === "cancelled") && map.size > 200)
+          map.delete(key);
+      if (!map.size)
+        jobsByChat.delete(chatId);
+    }
+  }
+  function newGen(generationId, chatId, type, targetMessageId) {
+    const s3 = normalizeStreamingSettings(settings());
+    const scopeKey = scopeFor(chatId).then((scope) => scope.key);
+    const gen = {
+      generationId,
+      chatId,
+      type,
+      targetMessageId,
+      buffer: "",
+      scanned: 0,
+      seenTags: new Set,
+      seenProfiles: new Set,
+      overCap: new Set,
+      scopeKey,
+      userName: userNameFor(chatId),
+      profiles: [],
+      profilesReady: Promise.resolve(),
+      settings: s3,
+      count: 0,
+      ended: false,
+      stopped: false,
+      messageId: null,
+      swipeId: null,
+      startedAt: Date.now()
+    };
+    gen.profilesReady = scopeKey.then((key) => fork2.profiles.load(key)).then((list) => {
+      const names = new Set(gen.profiles.map((p) => p.name.toLowerCase()));
+      gen.profiles = [...gen.profiles, ...list.filter((p) => !names.has(p.name.toLowerCase()))];
+    }).catch((error) => {
+      warn(`Profiles unavailable: ${errorText(error)}`);
+    });
+    gens.set(generationId, gen);
+    prune();
+    return gen;
+  }
+  function cancelJob(job, reason) {
+    if (job.state === "done" || job.state === "failed" || job.state === "cancelled")
+      return;
+    job.state = "cancelled";
+    job.error = reason;
+    job.abort.abort();
+  }
+  function scan(gen, text6) {
+    const profiles = findProfiles(text6);
+    const fresh = profiles.filter((p) => !gen.seenProfiles.has(p.name.toLowerCase()));
+    if (fresh.length)
+      storeProfiles(gen, fresh);
+    for (const tag of findImageTags(text6)) {
+      if (gen.seenTags.has(tag.key))
+        continue;
+      gen.seenTags.add(tag.key);
+      if (gen.count >= gen.settings.maxImagesPerReply) {
+        gen.overCap.add(tag.key);
+        continue;
+      }
+      gen.count += 1;
+      startJob(gen, tag);
+    }
+  }
+  function storeProfiles(gen, found) {
+    for (const p of found)
+      gen.seenProfiles.add(p.name.toLowerCase());
+    const work = gen.userName.then(async (userName) => {
+      const fresh = userName ? found.filter((p) => !isUserName(p.name, userName)) : found;
+      if (!fresh.length)
+        return;
+      for (const p of fresh) {
+        const idx = gen.profiles.findIndex((q) => q.name.toLowerCase() === p.name.toLowerCase());
+        const entry = { name: p.name, aliases: p.aliases, tag: p.tag, tags: p.tags, source: "llm", updatedAt: new Date().toISOString() };
+        if (idx >= 0) {
+          if (gen.profiles[idx].source !== "user")
+            gen.profiles[idx] = entry;
+        } else
+          gen.profiles.push(entry);
+      }
+      try {
+        await fork2.profiles.upsertFromModel(await gen.scopeKey, fresh.map((p) => ({ name: p.name, aliases: p.aliases, tag: p.tag, tags: p.tags })));
+        info(`Stored ${fresh.length} character profile(s): ${fresh.map((p) => p.name).join(", ")}`);
+      } catch (error) {
+        warn(`Could not store profiles: ${errorText(error)}`);
+      }
+    });
+    gen.profilesReady = Promise.all([gen.profilesReady, work]).then(() => {
+      return;
+    }, () => {
+      return;
+    });
+  }
+  function startJob(gen, tag, itemIndex) {
+    const map = chatJobs(gen.chatId);
+    const previous = map.get(tag.key);
+    if (previous && itemIndex === undefined && previous.state !== "cancelled" && previous.state !== "failed")
+      return previous;
+    if (previous)
+      cancelJob(previous, "replaced");
+    const job = {
+      key: tag.key,
+      chatId: gen.chatId,
+      generationId: gen.generationId,
+      messageId: gen.messageId,
+      swipeId: gen.swipeId,
+      tag,
+      state: "queued",
+      width: gen.settings.width,
+      height: gen.settings.height,
+      prompt: "",
+      result: null,
+      error: "",
+      abort: new AbortController,
+      ...itemIndex !== undefined ? { itemIndex } : {}
+    };
+    map.set(tag.key, job);
+    queue = queue.then(() => runJob(gen, job)).catch(() => {
+      return;
+    });
+    return job;
+  }
+  async function runJob(gen, job) {
+    if (disposed || job.state === "cancelled")
+      return;
+    await gen.profilesReady;
+    if (cancelledNow(job))
+      return;
+    const s3 = gen.settings;
+    const composed = composeStreamPrompt(job.tag, s3, gen.profiles, { userName: await gen.userName });
+    if (composed.missingProfiles.length)
+      warn(`No profile for ${composed.missingProfiles.join(", ")}; rendering without their appearance.`);
+    const cleanBlanks = fork2.settings.cached().blankToSpace;
+    let prompt = cleanBlanks ? blankToSpace(composed.prompt) : composed.prompt;
+    let negativePrompt = cleanBlanks ? blankToSpace(composed.negativePrompt) : composed.negativePrompt;
+    job.prompt = prompt;
+    try {
+      if (s3.reviewPrompts) {
+        job.state = "review";
+        const decision = await fork2.review.request({ purpose: "stream", chatId: job.chatId, prompt, negativePrompt, characters: [], width: s3.width, height: s3.height, sourceTag: job.tag.raw }, job.abort.signal);
+        if (decision.action === "skip") {
+          job.state = "cancelled";
+          job.error = "Skipped in review.";
+          await afterJob(gen, job);
+          return;
+        }
+        prompt = decision.prompt ?? prompt;
+        negativePrompt = decision.negativePrompt ?? negativePrompt;
+        job.prompt = prompt;
+      }
+      job.state = "rendering";
+      const request = {
+        purpose: "chat",
+        prompt,
+        negativePrompt,
+        width: s3.width,
+        height: s3.height,
+        ownerChatId: job.chatId,
+        ...s3.connectionId ? { connectionId: s3.connectionId } : {},
+        forkPurpose: "stream",
+        forkReview: false,
+        forkSource: { tag: job.tag.raw, names: job.tag.names, missingProfiles: composed.missingProfiles }
+      };
+      const result = await services2.images.generate(request, { signal: job.abort.signal });
+      if (job.state !== "rendering")
+        return;
+      job.result = { imageId: result.imageId, url: result.url, width: result.width || s3.width, height: result.height || s3.height };
+      job.state = "done";
+      info(`Illustration ready (${job.tag.names.join(", ") || "no characters"}).`);
+    } catch (error) {
+      if (job.state === "cancelled" || isAbort(error)) {
+        job.state = "cancelled";
+      } else {
+        job.state = "failed";
+        job.error = errorText(error);
+        warn(`Illustration failed: ${job.error}`);
+      }
+    }
+    await afterJob(gen, job);
+  }
+  async function afterJob(gen, job) {
+    if (!job.messageId)
+      return;
+    if (job.state === "done" && job.result) {
+      const block = renderStreamImage({ tag: job.tag.raw, imageId: job.result.imageId, url: job.result.url, width: job.result.width, height: job.result.height, prompt: job.prompt });
+      await patchMessage(job.chatId, job.messageId, job.swipeId, (content) => replaceItem(content, job, block));
+    } else if (job.state === "cancelled" && job.itemIndex === undefined) {
+      await patchMessage(job.chatId, job.messageId, job.swipeId, (content) => removeImageTags(content, new Set([job.key])));
+    }
+  }
+  function replaceItem(content, job, replacement) {
+    if (job.itemIndex !== undefined) {
+      const items = streamItems(content);
+      const item = items[job.itemIndex];
+      if (!item || tagKey(item.tag) !== job.key)
+        return content;
+      return content.slice(0, item.start) + replacement + content.slice(item.end);
+    }
+    let done = false;
+    return mapImageTags(content, (tag) => {
+      if (done || tag.key !== job.key)
+        return tag.raw;
+      done = true;
+      return replacement;
+    });
+  }
+  async function patchMessage(chatId, messageId, swipeId, transform) {
+    const key = `${chatId}\x00${messageId}`;
+    const run = async () => {
+      const view = (await loadMessages(host, chatId)).find((m) => m.id === messageId);
+      if (!view)
+        return;
+      const index = swipeId ?? view.swipeId;
+      const before = swipeContent(view, index);
+      if (before === null)
+        return;
+      const after = transform(before);
+      if (after === before)
+        return;
+      await writeSwipeContent(host, chatId, view, index, after);
+    };
+    const next = (writeChains.get(key) ?? Promise.resolve()).then(run, run);
+    writeChains.set(key, next.catch(() => {
+      return;
+    }));
+    try {
+      await next;
+    } catch (error) {
+      warn(`Could not update message ${messageId}: ${errorText(error)}`);
+    } finally {
+      if (writeChains.get(key) === next)
+        writeChains.delete(key);
+    }
+  }
+  function finalizeContent(gen, content) {
+    const map = chatJobs(gen.chatId);
+    let out = stripProfiles(content);
+    out = mapImageTags(out, (tag) => {
+      if (gen.overCap.has(tag.key))
+        return "";
+      const job = map.get(tag.key);
+      if (!job)
+        return gen.seenTags.has(tag.key) ? "" : tag.raw;
+      if (job.state === "done" && job.result) {
+        return renderStreamImage({ tag: tag.raw, imageId: job.result.imageId, url: job.result.url, width: job.result.width, height: job.result.height, prompt: job.prompt });
+      }
+      if (job.state === "cancelled")
+        return "";
+      return tag.raw;
+    });
+    return out.replace(/\n{3,}/gu, `
+
+`);
+  }
+  async function finalize(gen, messageId) {
+    const view = (await loadMessages(host, gen.chatId)).find((m) => m.id === messageId);
+    const swipeId = view?.swipeId ?? 0;
+    gen.messageId = messageId;
+    gen.swipeId = swipeId;
+    for (const job of chatJobs(gen.chatId).values()) {
+      if (job.generationId === gen.generationId) {
+        job.messageId = messageId;
+        job.swipeId = swipeId;
+      }
+    }
+    await gen.profilesReady;
+    await patchMessage(gen.chatId, messageId, swipeId, (content) => finalizeContent(gen, content));
+  }
+  function streamItems(content) {
+    const items = [
+      ...bakedStreamBlocks(content).map((b) => ({ start: b.start, end: b.end, tag: b.tag })),
+      ...findImageTags(content).map((t) => ({ start: t.start, end: t.end, tag: t.raw }))
+    ];
+    return items.sort((a, b) => a.start - b.start);
+  }
+  function cancelForMessage(chatId, messageId, filter = () => true) {
+    const cancelled = [];
+    for (const job of chatJobs(chatId).values()) {
+      if (job.messageId === messageId && filter(job) && job.state !== "done" && job.state !== "failed" && job.state !== "cancelled") {
+        cancelJob(job, "swiped away");
+        cancelled.push(job);
+      }
+    }
+    return cancelled;
+  }
+  const controller = {
+    enabled: () => settings().enabled,
+    blocksAnalyzerAuto: () => settings().enabled && settings().disableAnalyzerAuto,
+    onGenerationStarted(payload) {
+      const p = rec13(payload);
+      const generationId = str10(p.generationId);
+      const chatId = str10(p.chatId);
+      const type = str10(p.generationType);
+      if (!generationId || !chatId || !settings().enabled || type === "impersonate")
+        return;
+      const target = str10(p.targetMessageId);
+      if (target) {
+        const cancelled = cancelForMessage(chatId, target);
+        if (cancelled.length)
+          info(`Cancelled ${cancelled.length} unfinished illustration(s): the reply is being regenerated.`);
+      }
+      newGen(generationId, chatId, type, target);
+    },
+    onToken(payload) {
+      const p = rec13(payload);
+      if (p.type === "reasoning")
+        return;
+      const generationId = str10(p.generationId);
+      let gen = gens.get(generationId);
+      if (!gen) {
+        if (!settings().enabled || !generationId || !str10(p.chatId))
+          return;
+        gen = newGen(generationId, str10(p.chatId), "", "");
+      }
+      if (gen.ended || gen.stopped)
+        return;
+      const token = str10(p.token);
+      if (!token)
+        return;
+      gen.buffer += token;
+      if (!token.includes("}") && !token.includes(">"))
+        return;
+      scan(gen, gen.buffer);
+    },
+    async onGenerationEnded(payload) {
+      const p = rec13(payload);
+      const generationId = str10(p.generationId);
+      const chatId = str10(p.chatId);
+      let gen = gens.get(generationId);
+      if (!gen) {
+        const type = str10(p.generationType);
+        if (!settings().enabled || !chatId || type === "impersonate")
+          return;
+        const content2 = str10(p.content);
+        if (!content2.includes("{[") && !/<inlay-char/i.test(content2))
+          return;
+        gen = newGen(generationId, chatId, type, "");
+      }
+      gen.ended = true;
+      if (p.error) {
+        for (const job of chatJobs(gen.chatId).values())
+          if (job.generationId === gen.generationId)
+            cancelJob(job, "generation failed");
+        gens.delete(gen.generationId);
+        return;
+      }
+      const content = str10(p.content) || gen.buffer;
+      scan(gen, content);
+      const messageId = str10(p.messageId);
+      if (!messageId)
+        return;
+      await finalize(gen, messageId);
+    },
+    async onGenerationStopped(payload) {
+      const p = rec13(payload);
+      const gen = gens.get(str10(p.generationId));
+      if (!gen)
+        return;
+      gen.stopped = true;
+      let cancelled = 0;
+      for (const job of chatJobs(gen.chatId).values()) {
+        if (job.generationId === gen.generationId && job.state !== "done" && job.state !== "failed" && job.state !== "cancelled") {
+          cancelJob(job, "generation stopped");
+          cancelled += 1;
+        }
+      }
+      if (cancelled)
+        info(`Generation stopped: cancelled ${cancelled} unfinished illustration(s).`);
+      const partial = str10(p.content) || gen.buffer;
+      await new Promise((resolve) => setTimeout(resolve, STOP_FINALIZE_DELAY_MS));
+      if (gen.messageId || disposed)
+        return;
+      try {
+        const messages = await loadMessages(host, gen.chatId);
+        const last = [...messages].reverse().find((m) => m.role === "assistant" && !m.isUser);
+        if (!last)
+          return;
+        const head = partial.slice(0, 200);
+        const looksLikeIt = head && last.content.includes(head.slice(0, 60)) || findImageTags(last.content).some((t) => gen.seenTags.has(t.key)) || /<inlay-char/i.test(last.content);
+        if (looksLikeIt)
+          await finalize(gen, last.id);
+      } catch (error) {
+        warn(`Could not clean up the stopped reply: ${errorText(error)}`);
+      }
+    },
+    async onMessageSwiped(payload) {
+      const p = rec13(payload);
+      const chatId = str10(p.chatId);
+      const message = rec13(p.message);
+      const messageId = str10(message.id);
+      const action = str10(p.action);
+      if (!chatId || !messageId)
+        return;
+      if (action !== "navigated" && action !== "added" && action !== "deleted")
+        return;
+      const previous = typeof p.previousSwipeId === "number" ? p.previousSwipeId : null;
+      const affected = action === "deleted" ? typeof p.swipeId === "number" ? p.swipeId : null : previous;
+      const cancelled = cancelForMessage(chatId, messageId, (job) => affected === null || job.swipeId === affected || job.swipeId === null);
+      if (!cancelled.length)
+        return;
+      info(`Swiped: cancelled ${cancelled.length} unfinished illustration(s).`);
+      if (action !== "deleted" && affected !== null) {
+        const keys = new Set(cancelled.map((j) => j.key));
+        await patchMessage(chatId, messageId, affected, (content) => removeImageTags(content, keys));
+      }
+    },
+    onMessageDeleted(payload) {
+      const p = rec13(payload);
+      const chatId = str10(p.chatId) || str10(rec13(p.message).chat_id);
+      const messageId = str10(p.messageId) || str10(rec13(p.message).id) || str10(p.id);
+      if (!chatId || !messageId)
+        return;
+      cancelForMessage(chatId, messageId);
+    },
+    renderContent({ chatId, content, isUser }) {
+      if (isUser || !settings().enabled)
+        return null;
+      if (!/\{\[|<inlay-char/i.test(content) && !/[{<][^{<]{0,11}$/u.test(content))
+        return null;
+      const map = jobsByChat.get(chatId);
+      const streaming = [...gens.values()].some((g) => g.chatId === chatId && !g.ended && !g.stopped);
+      const overCap = new Set;
+      for (const g of gens.values())
+        if (g.chatId === chatId)
+          for (const k of g.overCap)
+            overCap.add(k);
+      let out = stripProfiles(content);
+      out = mapImageTags(out, (tag) => {
+        if (overCap.has(tag.key))
+          return "";
+        const job = map?.get(tag.key);
+        const w = job?.width ?? settings().width;
+        const h = job?.height ?? settings().height;
+        if (!job)
+          return renderPlaceholder(streaming ? "queued" : "missing", tag.names, "", w, h);
+        if (job.state === "done" && job.result) {
+          return renderStreamImage({ tag: tag.raw, imageId: job.result.imageId, url: job.result.url, width: job.result.width, height: job.result.height, prompt: job.prompt });
+        }
+        if (job.state === "failed")
+          return renderPlaceholder("failed", tag.names, job.error, w, h);
+        if (job.state === "cancelled")
+          return "";
+        return renderPlaceholder(job.state === "review" ? "review" : job.state === "rendering" ? "rendering" : "queued", tag.names, "", w, h);
+      });
+      if (streaming)
+        out = hideIncomplete(out);
+      return out === content ? null : out;
+    },
+    async intercept(messages, context2) {
+      const fs = await fork2.settings.get();
+      const s3 = fs.streaming;
+      const active = s3.enabled && context2.generationType !== "impersonate";
+      const keepTags = active && s3.keepTagsInHistory;
+      const edit = (text6) => {
+        let t = restoreStreamBlocks(text6, keepTags);
+        t = stripProfiles(t);
+        if (!keepTags)
+          t = removeImageTags(t);
+        return t;
+      };
+      let out = messages.map((m) => mapMessageText(m, edit));
+      const hasPlaceholder = out.some((m) => messageText(m).includes(STREAM_PLACEHOLDER));
+      if (!active)
+        return hasPlaceholder ? out.map((m) => mapMessageText(m, (t) => t.split(STREAM_PLACEHOLDER).join(""))) : out;
+      let profiles = [];
+      try {
+        profiles = await fork2.profiles.load((await scopeFor(context2.chatId)).key);
+      } catch (error) {
+        warn(`Profiles unavailable for the instruction: ${errorText(error)}`);
+      }
+      const instruction = renderInstruction(s3, profiles, await userNameFor(context2.chatId));
+      if (hasPlaceholder)
+        return out.map((m) => mapMessageText(m, (t) => t.split(STREAM_PLACEHOLDER).join(instruction)));
+      if (s3.injection === "placeholder-only")
+        return out;
+      if (s3.injection === "system-start") {
+        const idx = out.findIndex((m) => m.role === "system");
+        if (idx >= 0)
+          return out.map((m, i) => i === idx ? mapLastText(m, (t) => `${t}
+
+${instruction}`) : m);
+        return [{ role: "system", content: instruction }, ...out];
+      }
+      const leading = out.findIndex((m) => m.role !== "system");
+      const at = Math.max(leading < 0 ? out.length : leading, out.length - s3.depth);
+      out = [...out.slice(0, at), { role: "system", content: instruction }, ...out.slice(at)];
+      return out;
+    },
+    async reroll({ chatId, messageId, index }) {
+      const view = (await loadMessages(host, chatId)).find((m) => m.id === messageId);
+      if (!view)
+        throw new Error("The message no longer exists.");
+      const item = streamItems(view.content)[index];
+      if (!item)
+        throw new Error("That illustration is no longer in the message.");
+      const tag = findImageTags(item.tag)[0];
+      if (!tag)
+        throw new Error("The illustration has no tag to render again.");
+      const gen = newGen(`reroll-${Date.now().toString(36)}-${index}`, chatId, "reroll", messageId);
+      gen.ended = true;
+      gen.messageId = messageId;
+      gen.swipeId = view.swipeId;
+      startJob(gen, tag, index);
+    },
+    async instructionPreview(chatId) {
+      const scope = await scopeFor(chatId);
+      const profiles = await fork2.profiles.load(scope.key);
+      const s3 = (await fork2.settings.get()).streaming;
+      return { text: renderInstruction(s3, profiles, await userNameFor(chatId)), scopeKey: scope.key, enabled: s3.enabled };
+    },
+    scopeFor,
+    dispose() {
+      disposed = true;
+      for (const map of jobsByChat.values())
+        for (const job of map.values())
+          cancelJob(job, "extension stopped");
+      jobsByChat.clear();
+      gens.clear();
+    }
+  };
+  return controller;
+}
+function messageText(message) {
+  if (typeof message.content === "string")
+    return message.content;
+  if (!Array.isArray(message.content))
+    return "";
+  return message.content.map((p) => p && p.type === "text" && typeof p.text === "string" ? p.text : "").join(`
+`);
+}
+function mapMessageText(message, edit) {
+  if (typeof message.content === "string") {
+    const content2 = edit(message.content);
+    return content2 === message.content ? message : { ...message, content: content2 };
+  }
+  if (!Array.isArray(message.content))
+    return message;
+  let changed = false;
+  const content = message.content.map((part) => {
+    if (!part || part.type !== "text" || typeof part.text !== "string")
+      return part;
+    const text6 = edit(part.text);
+    if (text6 === part.text)
+      return part;
+    changed = true;
+    return { ...part, text: text6 };
+  });
+  return changed ? { ...message, content } : message;
+}
+function mapLastText(message, edit) {
+  if (typeof message.content === "string")
+    return { ...message, content: edit(message.content) };
+  if (!Array.isArray(message.content))
+    return message;
+  const last = message.content.map((p, i) => p && p.type === "text" ? i : -1).filter((i) => i >= 0).pop();
+  if (last === undefined)
+    return { ...message, content: [...message.content, { type: "text", text: edit("") }] };
+  return { ...message, content: message.content.map((p, i) => i === last ? { ...p, text: edit(String(p.text ?? "")) } : p) };
+}
+
+// src/backend/fork/index.ts
+function createForkModule(services2) {
+  if (!services2.fork)
+    throw new Error("Fork services are missing.");
+  const streaming = createStreamingController(services2);
+  return { fork: { streaming, dispose: () => streaming.dispose() } };
+}
+function forkOf(ctx) {
+  const fork2 = ctx.fork;
+  if (!fork2)
+    fail2("unsupported", "The fork services are not available.");
+  return fork2;
+}
+function streamingOf(ctx) {
+  const mod = ctx.modules.fork;
+  if (!mod)
+    fail2("unsupported", "Streaming mode is not available.");
+  return mod.streaming;
+}
+function need2(value, name) {
+  if (typeof value !== "string" || !value.trim())
+    fail2("bad-request", `${name} is required.`);
+  return value.trim();
+}
+var OK2 = { ok: true };
+var forkHandlers = {
+  "fork.settings.get": async (_params, ctx) => ({ settings: await forkOf(ctx).settings.get() }),
+  "fork.settings.set": async (params, ctx) => {
+    const settings = await forkOf(ctx).settings.set(params.settings);
+    if (settings.streaming.enabled)
+      ensureRenderHook();
+    return { settings };
+  },
+  "fork.inspector.list": (_params, ctx) => ({ entries: forkOf(ctx).inspector.list() }),
+  "fork.inspector.clear": (_params, ctx) => {
+    forkOf(ctx).inspector.clear();
+    return OK2;
+  },
+  "fork.review.list": (_params, ctx) => ({ reviews: forkOf(ctx).review.list() }),
+  "fork.review.resolve": (params, ctx) => ({ ok: forkOf(ctx).review.resolve({ ...params, reviewId: need2(params.reviewId, "reviewId") }) }),
+  "fork.profiles.get": async (params, ctx) => {
+    const scope = await streamingOf(ctx).scopeFor(params.chatId || undefined);
+    return { key: scope.key, label: scope.label, profiles: await forkOf(ctx).profiles.load(scope.key) };
+  },
+  "fork.profiles.save": async (params, ctx) => {
+    const key = need2(params.key, "key");
+    if (!/^[A-Za-z0-9_.-]{1,120}$/u.test(key))
+      fail2("bad-request", "Invalid profile scope.");
+    return { profiles: await forkOf(ctx).profiles.save(key, params.profiles) };
+  },
+  "fork.stream.preview": (params, ctx) => streamingOf(ctx).instructionPreview(params.chatId || undefined),
+  "fork.stream.reroll": async (params, ctx) => {
+    await streamingOf(ctx).reroll({ chatId: need2(params.chatId, "chatId"), messageId: need2(params.messageId, "messageId"), index: Math.max(0, Math.floor(Number(params.index) || 0)) });
+    return OK2;
+  }
+};
+
 // src/backend/rpc/handlers/index.ts
 var HANDLER_GROUPS = Object.freeze({
   core: coreHandlers,
   chat: chatHandlers,
   workspace: workspaceHandlers,
-  atelier: atelierHandlers
+  atelier: atelierHandlers,
+  fork: forkHandlers
 });
 function allHandlers() {
-  return { ...coreHandlers, ...chatHandlers, ...workspaceHandlers, ...atelierHandlers };
+  return { ...coreHandlers, ...chatHandlers, ...workspaceHandlers, ...atelierHandlers, ...forkHandlers };
 }
 
 // src/backend/services/events.ts
@@ -58314,20 +60159,20 @@ var STORAGE_KEY_PREFIX = "storage:";
 var PERMISSION_DENIED_PREFIX = "PERMISSION_DENIED:";
 function bytesToBase643(bytes) {
   let binary = "";
-  const chunk = 32768;
-  for (let i = 0;i < bytes.length; i += chunk)
-    binary += String.fromCharCode(...bytes.subarray(i, i + chunk));
+  const chunk2 = 32768;
+  for (let i = 0;i < bytes.length; i += chunk2)
+    binary += String.fromCharCode(...bytes.subarray(i, i + chunk2));
   return btoa(binary);
 }
 function mimeTypeForExtension(extension) {
-  const ext = extension.replace(/^\./, "").toLowerCase();
-  if (ext === "jpg" || ext === "jpeg")
+  const ext2 = extension.replace(/^\./, "").toLowerCase();
+  if (ext2 === "jpg" || ext2 === "jpeg")
     return "image/jpeg";
-  if (ext === "webp")
+  if (ext2 === "webp")
     return "image/webp";
-  if (ext === "gif")
+  if (ext2 === "gif")
     return "image/gif";
-  if (ext === "avif")
+  if (ext2 === "avif")
     return "image/avif";
   return "image/png";
 }
@@ -58503,9 +60348,9 @@ var LOCKED_WAIT_BUDGET_MS = 120000;
 var ABANDONED_REQUEST_HOLD_MS = 60000;
 var NOVELAI_REQUEST_TIMEOUT_MS = 120000;
 var PROMPT_ONLY_PLACEHOLDER = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mN4+P//fwAJeAPm7ip/RgAAAABJRU5ErkJggg==";
-function imageRequestTimeoutMs(provider, config) {
+function imageRequestTimeoutMs(provider, config2) {
   if (provider === "comfy-ui")
-    return clampInt2(config.runtime.comfyuiCompletionTimeoutMs, 1000, 3600000, 600000);
+    return clampInt2(config2.runtime.comfyuiCompletionTimeoutMs, 1000, 3600000, 600000);
   return provider === "novelai" ? NOVELAI_REQUEST_TIMEOUT_MS : 0;
 }
 var NOVELAI_SKIP_CFG_ABOVE_SIGMA = 59.04722600415217;
@@ -58513,9 +60358,9 @@ var NOVELAI_SAMPLER_IDS = Object.freeze(["k_euler_ancestral", "k_euler", "k_dpmp
 function samplerCandidateFrom(value) {
   if (typeof value === "string")
     return value.trim() || undefined;
-  const record = asRecord3(value);
+  const record2 = asRecord3(value);
   for (const key of ["id", "value", "sampler", "sampler_name", "name", "slug"]) {
-    const found = record[key];
+    const found = record2[key];
     if (typeof found === "string" && found.trim())
       return found.trim();
   }
@@ -58552,22 +60397,22 @@ function randomSeed3() {
   return buf[0];
 }
 function parseSeed(value) {
-  const s = typeof value === "number" ? Number.isSafeInteger(value) ? String(value) : "" : str3(value);
-  if (!/^\d+$/.test(s))
+  const s3 = typeof value === "number" ? Number.isSafeInteger(value) ? String(value) : "" : str3(value);
+  if (!/^\d+$/.test(s3))
     return null;
-  const n = Number(s);
+  const n = Number(s3);
   return Number.isSafeInteger(n) && n >= 0 && n <= 4294967295 ? n : null;
 }
 function readComfyConfig(metadata, workflowId) {
-  const record = asRecord3(metadata);
-  const library = asArray2(record.comfyui_workflows);
-  const selected = str3(workflowId) || str3(record.comfyui_active_workflow_id);
-  const comfy = (selected ? library.find((entry) => str3(entry?.id) === selected)?.config : undefined) ?? record.comfyui;
-  const config = asRecord3(comfy);
-  const workflow = config.workflow_api_json || config.workflow_json;
-  if (!workflow || typeof workflow !== "object" || !Array.isArray(config.field_mappings))
+  const record2 = asRecord3(metadata);
+  const library = asArray2(record2.comfyui_workflows);
+  const selected = str3(workflowId) || str3(record2.comfyui_active_workflow_id);
+  const comfy = (selected ? library.find((entry) => str3(entry?.id) === selected)?.config : undefined) ?? record2.comfyui;
+  const config2 = asRecord3(comfy);
+  const workflow = config2.workflow_api_json || config2.workflow_json;
+  if (!workflow || typeof workflow !== "object" || !Array.isArray(config2.field_mappings))
     return null;
-  return config;
+  return config2;
 }
 function comfyWorkflowMaps(metadata, workflowId, field) {
   return readComfyConfig(metadata, workflowId)?.field_mappings?.some((m) => m.mappedAs === field) === true;
@@ -58608,8 +60453,8 @@ function parseOverride(value) {
 }
 var NOVELAI_MEDIUM_STEPS = 14;
 var NOVELAI_MEDIUM_SAMPLER = "k_euler_ancestral";
-function buildNovelAIParameters(request, config, target, connectionDefaults = {}, seedSource = randomSeed3) {
-  const nai = config.novelai;
+function buildNovelAIParameters(request, config2, target, connectionDefaults = {}, seedSource = randomSeed3) {
+  const nai = config2.novelai;
   const o = request.novelai ?? {};
   const notes = [];
   const width = clampInt2(request.width, 64, 2048, 832);
@@ -58621,8 +60466,8 @@ function buildNovelAIParameters(request, config, target, connectionDefaults = {}
   const scale = Number.isFinite(Number(o.scale ?? nai.scale)) ? Number(o.scale ?? nai.scale) || 6 : 6;
   const cfgRescale = clampNum(o.cfgRescale ?? nai.cfgRescale, 0, 1, 0.5);
   const samplingOptions = novelAISamplingOptions(target.model);
-  const sampler = medium ? NOVELAI_MEDIUM_SAMPLER : [o.sampler, nai.sampler].map(normalizeNovelAiSampler).find((value) => samplingOptions.samplers.some((s) => s.value === value)) ?? "k_euler_ancestral";
-  const noiseSchedule = [o.noiseSchedule, nai.noiseSchedule].find((value) => samplingOptions.noiseSchedules.some((s) => s === value)) ?? "karras";
+  const sampler = medium ? NOVELAI_MEDIUM_SAMPLER : [o.sampler, nai.sampler].map(normalizeNovelAiSampler).find((value) => samplingOptions.samplers.some((s3) => s3.value === value)) ?? "k_euler_ancestral";
+  const noiseSchedule = [o.noiseSchedule, nai.noiseSchedule].find((value) => samplingOptions.noiseSchedules.some((s3) => s3 === value)) ?? "karras";
   const qualityToggle = (o.qualityToggle ?? nai.qualityToggle) !== false;
   const useOrder = (o.useOrder ?? nai.useOrder) !== false;
   const useCoords = o.useCoords === true;
@@ -58632,7 +60477,7 @@ function buildNovelAIParameters(request, config, target, connectionDefaults = {}
   const is45 = /^nai-diffusion-4-5/.test(target.model);
   const characters = (o.characters ?? []).map((c) => ({ prompt: String(c.prompt ?? "").trim(), uc: medium ? "" : String(c.negativePrompt ?? "").trim(), center: c.center && Number.isFinite(c.center.x) && Number.isFinite(c.center.y) ? { x: c.center.x, y: c.center.y } : { x: 0, y: 0 } })).filter((c) => c.prompt || c.uc);
   const parameters = {
-    ...config.image.parameters,
+    ...config2.image.parameters,
     resolution: `${width}x${height}`,
     sampler,
     steps,
@@ -58698,17 +60543,17 @@ function buildNovelAIParameters(request, config, target, connectionDefaults = {}
   }
   if (o.rawOverride)
     override = deepMerge(override, o.rawOverride);
-  const base = deepMerge(parseOverride(connectionDefaults.rawRequestOverride), parseOverride(config.image.parameters.rawRequestOverride));
-  parameters.rawRequestOverride = JSON.stringify(deepMerge(base, override));
+  const base2 = deepMerge(parseOverride(connectionDefaults.rawRequestOverride), parseOverride(config2.image.parameters.rawRequestOverride));
+  parameters.rawRequestOverride = JSON.stringify(deepMerge(base2, override));
   const sampling = { model: medium ? NOVELAI_V5_MEDIUM_MODEL : target.model, effort: medium ? "medium" : "high", steps, sampler, scale, cfgRescale, noiseSchedule };
   return { parameters, seed, width, height, notes, sampling, ...medium ? { model: NOVELAI_V5_MEDIUM_MODEL } : {} };
 }
-function buildComfyParameters(request, config, target, connectionMetadata, seedSource = randomSeed3) {
+function buildComfyParameters(request, config2, target, connectionMetadata, seedSource = randomSeed3) {
   const width = clampInt2(request.width, 64, 4096, 832);
   const height = clampInt2(request.height, 64, 4096, 1216);
   const seed = parseSeed(request.seed) ?? seedSource();
   const workflowId = str3(request.comfy?.workflowId) || target.comfyuiWorkflowId;
-  const parameters = { ...config.image.parameters, width, height, seed, negativePrompt: String(request.negativePrompt ?? "") };
+  const parameters = { ...config2.image.parameters, width, height, seed, negativePrompt: String(request.negativePrompt ?? "") };
   delete parameters.rawRequestOverride;
   if (workflowId)
     parameters.workflow_id = workflowId;
@@ -58866,7 +60711,7 @@ function createImageService(deps) {
     }
     return cache.set(key, info);
   }
-  function targetOf(config, info, modelOverride) {
+  function targetOf(config2, info, modelOverride) {
     const generationProvider = generationProviderFromLumiverse(info.provider);
     if (!generationProvider)
       fail2("unsupported", `The image connection "${info.name || info.id}" uses the ${info.provider || "unknown"} provider, which is not supported. Select a NovelAI or ComfyUI connection in the image model settings.`, {
@@ -58874,7 +60719,7 @@ function createImageService(deps) {
         detailCode: "IMAGE_PROVIDER_UNSUPPORTED",
         retryable: false
       });
-    const model = str3(modelOverride) || config.image.model || info.model;
+    const model = str3(modelOverride) || config2.image.model || info.model;
     return {
       connectionId: info.id,
       connectionName: info.name,
@@ -58883,7 +60728,7 @@ function createImageService(deps) {
       promptCodec: promptCodecForProvider(generationProvider),
       model,
       isNovelAIV5: generationProvider === "novelai" && isNovelAIV5Model(model),
-      comfyuiWorkflowId: config.image.comfyuiWorkflowId,
+      comfyuiWorkflowId: config2.image.comfyuiWorkflowId,
       connectionDefaultsReadable: info.defaultParametersReadable
     };
   }
@@ -58895,21 +60740,21 @@ function createImageService(deps) {
   }
   const service = {
     async resolveTarget(overrides = {}) {
-      const config = await deps.loadConfig();
-      const info = await connection(str3(overrides.connectionId) || config.image.connectionId);
-      return targetOf(config, info, overrides.model);
+      const config2 = await deps.loadConfig();
+      const info = await connection(str3(overrides.connectionId) || config2.image.connectionId);
+      return targetOf(config2, info, overrides.model);
     },
     async generate(request, options = {}) {
       const { signal, onProgress } = options;
       if (signal?.aborted)
         throw abortError(signal.reason);
-      const config = normalizeConfig(await deps.loadConfig());
-      const info = await connection(str3(request.connectionId) || config.image.connectionId);
-      const target = targetOf(config, info, request.model);
+      const config2 = normalizeConfig(await deps.loadConfig());
+      const info = await connection(str3(request.connectionId) || config2.image.connectionId);
+      const target = targetOf(config2, info, request.model);
       const prompt = String(request.prompt ?? "").trim();
       if (!prompt)
         fail2("bad-request", "The image prompt is empty.", { detailCode: "IMAGE_PROMPT_EMPTY" });
-      const built = target.generationProvider === "novelai" ? buildNovelAIParameters(request, config, target, info.defaultParameters, seedSource) : buildComfyParameters(request, config, target, info.metadata, seedSource);
+      const built = target.generationProvider === "novelai" ? buildNovelAIParameters(request, config2, target, info.defaultParameters, seedSource) : buildComfyParameters(request, config2, target, info.metadata, seedSource);
       for (const note of built.notes)
         log("info", note);
       const input = {
@@ -58923,17 +60768,17 @@ function createImageService(deps) {
         ...request.ownerChatId ? { owner_chat_id: request.ownerChatId } : {},
         ...userId ? { userId } : {}
       };
-      const retries = request.retries !== undefined ? clampInt2(request.retries, 0, 10, 0) : clampInt2(config.runtime.generationAutoRetryCount, 0, 10, 5);
-      const gapMs = () => clampInt2(config.runtime.novelaiParallelIntervalSec, 0, 30, 0) * 1000;
-      const timeoutMs = imageRequestTimeoutMs(target.generationProvider, config);
-      const shared = queueFor(target.generationProvider);
-      const queue = request.queue === false ? null : shared;
+      const retries = request.retries !== undefined ? clampInt2(request.retries, 0, 10, 0) : clampInt2(config2.runtime.generationAutoRetryCount, 0, 10, 5);
+      const gapMs = () => clampInt2(config2.runtime.novelaiParallelIntervalSec, 0, 30, 0) * 1000;
+      const timeoutMs = imageRequestTimeoutMs(target.generationProvider, config2);
+      const shared2 = queueFor(target.generationProvider);
+      const queue = request.queue === false ? null : shared2;
       const callOnce = async () => {
-        if (config.runtime.devPromptOnly) {
+        if (config2.runtime.devPromptOnly) {
           const stored = asRecord3(await host.images.uploadFromDataUrl(PROMPT_ONLY_PLACEHOLDER, "inlay-prompt-only.png", userId));
           return { imageId: str3(stored.id), provider: "prompt-only", model: target.model };
         }
-        await shared.whenFree(signal);
+        await shared2.whenFree(signal);
         const pending = host.imageGen.generate(input);
         let abandoned = false;
         let settled = false;
@@ -58962,46 +60807,46 @@ function createImageService(deps) {
         } catch (error) {
           abandoned = true;
           if (!settled && target.generationProvider === "novelai")
-            shared.holdUntil(pending, ABANDONED_REQUEST_HOLD_MS);
+            shared2.holdUntil(pending, ABANDONED_REQUEST_HOLD_MS);
           throw error;
         }
       };
       const attemptLoop = async () => {
         let lockWaits = 0;
         let lockWaitedMs = 0;
-        for (let attempt = 1;; attempt += 1) {
+        for (let attempt2 = 1;; attempt2 += 1) {
           if (signal?.aborted)
             throw abortError(signal.reason);
-          onProgress?.({ label: attempt === 1 ? "Generating image" : `Generating image (retry ${attempt - 1}/${retries})`, labelKo: "이미지 생성 중", ...attempt > 1 ? { retry: { attempt: attempt - 1, total: retries }, retryCount: `${attempt - 1}/${retries}` } : {} });
+          onProgress?.({ label: attempt2 === 1 ? "Generating image" : `Generating image (retry ${attempt2 - 1}/${retries})`, labelKo: "이미지 생성 중", ...attempt2 > 1 ? { retry: { attempt: attempt2 - 1, total: retries }, retryCount: `${attempt2 - 1}/${retries}` } : {} });
           try {
-            const result = await callOnce();
-            if (!str3(result.imageId) && !str3(result.imageDataUrl))
+            const result2 = await callOnce();
+            if (!str3(result2.imageId) && !str3(result2.imageDataUrl))
               throw new RpcFailure({ code: "provider-error", message: "The image provider returned no image.", retryable: true, detailCode: "IMAGE_EMPTY_RESULT" });
-            return { result, attempts: attempt };
+            return { result: result2, attempts: attempt2 };
           } catch (error) {
             if (isAbortLike(error) || signal?.aborted)
               throw abortError(signal?.reason);
             if (isConcurrentLockError(error) && lockWaitedMs < LOCKED_WAIT_BUDGET_MS) {
               lockWaits += 1;
-              const delay = Math.min(LOCKED_RETRY_MAX_MS, LOCKED_RETRY_STEP_MS * lockWaits, LOCKED_WAIT_BUDGET_MS - lockWaitedMs);
-              lockWaitedMs += delay;
-              log("warn", `NovelAI is busy with another image on this account; trying again in ${delay / 1000} s (${lockWaitedMs / 1000} of ${LOCKED_WAIT_BUDGET_MS / 1000} s).`);
+              const delay2 = Math.min(LOCKED_RETRY_MAX_MS, LOCKED_RETRY_STEP_MS * lockWaits, LOCKED_WAIT_BUDGET_MS - lockWaitedMs);
+              lockWaitedMs += delay2;
+              log("warn", `NovelAI is busy with another image on this account; trying again in ${delay2 / 1000} s (${lockWaitedMs / 1000} of ${LOCKED_WAIT_BUDGET_MS / 1000} s).`);
               onProgress?.({ label: "NovelAI is busy with another image, waiting", labelKo: "NovelAI가 다른 이미지를 생성 중이라 대기 중" });
-              await wait(delay, signal);
-              attempt -= 1;
+              await wait(delay2, signal);
+              attempt2 -= 1;
               continue;
             }
-            if (attempt > retries || !isRetryableImageError(error)) {
-              const base = toRpcError(error);
-              const rpc = retries > 0 && attempt > retries ? { code: base.code === "internal" ? "provider-error" : base.code, message: `Image generation failed after ${attempt} attempts: ${base.message}`, detailCode: "IMAGE_REQUEST_RETRY_EXHAUSTED", retryable: false, details: { cause: base } } : { ...base, code: base.code === "internal" ? "provider-error" : base.code, retryable: base.retryable ?? isRetryableImageError(error) };
-              log("error", `Image generation failed (${target.lumiverseProvider}/${target.model}).`, rpc);
-              throw new RpcFailure(rpc, { cause: error });
+            if (attempt2 > retries || !isRetryableImageError(error)) {
+              const base2 = toRpcError(error);
+              const rpc2 = retries > 0 && attempt2 > retries ? { code: base2.code === "internal" ? "provider-error" : base2.code, message: `Image generation failed after ${attempt2} attempts: ${base2.message}`, detailCode: "IMAGE_REQUEST_RETRY_EXHAUSTED", retryable: false, details: { cause: base2 } } : { ...base2, code: base2.code === "internal" ? "provider-error" : base2.code, retryable: base2.retryable ?? isRetryableImageError(error) };
+              log("error", `Image generation failed (${target.lumiverseProvider}/${target.model}).`, rpc2);
+              throw new RpcFailure(rpc2, { cause: error });
             }
             const locked = isConcurrentLockError(error);
-            const delay = locked ? Math.min(LOCKED_RETRY_MAX_MS, LOCKED_RETRY_STEP_MS * attempt) : IMAGE_RETRY_DELAY_MS;
-            log("warn", `Image generation retry ${attempt}/${retries}: ${errorMessage(error)}${locked ? ` (next try in ${delay / 1000} s)` : ""}`);
+            const delay = locked ? Math.min(LOCKED_RETRY_MAX_MS, LOCKED_RETRY_STEP_MS * attempt2) : IMAGE_RETRY_DELAY_MS;
+            log("warn", `Image generation retry ${attempt2}/${retries}: ${errorMessage(error)}${locked ? ` (next try in ${delay / 1000} s)` : ""}`);
             if (locked)
-              onProgress?.({ label: "NovelAI is busy with another image, waiting", labelKo: "NovelAI가 다른 이미지를 생성 중이라 대기 중", retry: { attempt, total: retries }, retryCount: `${attempt}/${retries}` });
+              onProgress?.({ label: "NovelAI is busy with another image, waiting", labelKo: "NovelAI가 다른 이미지를 생성 중이라 대기 중", retry: { attempt: attempt2, total: retries }, retryCount: `${attempt2}/${retries}` });
             await wait(delay, signal);
           }
         }
@@ -59066,9 +60911,9 @@ function createImageService(deps) {
     async testConnection(connectionId) {
       const started = now();
       try {
-        const config = await deps.loadConfig();
+        const config2 = await deps.loadConfig();
         cache.clear();
-        const info = await connection(str3(connectionId) || config.image.connectionId);
+        const info = await connection(str3(connectionId) || config2.image.connectionId);
         await host.imageGen.getModels(info.id, userId);
         return { ok: true, latencyMs: now() - started };
       } catch (error) {
@@ -59085,19 +60930,19 @@ var MAX_LOG_STRING_LENGTH = 4000;
 function brandLogMessage(message) {
   return message.replace(/^\[Asset Maid(?: React)?\]\s*/u, "[Inlay] ");
 }
-function redactSensitive(text) {
-  let s = text.replace(/((?:authorization)\s*[:=]\s*(?:bearer|basic)\s+)[^\s,}]+/gi, "$1[redacted]");
-  s = s.replace(/([?&](?:key|api[_-]?key|access[_-]?token|token|secret)=)[^&#\s]+/gi, "$1[redacted]");
-  s = s.replace(/("?(?:api[_-]?key|authorization|private[_-]?key|access[_-]?token|token|secret)"?\s*[:=]\s*)("[^"]*"|'[^']*'|[^&#\s,}]+)/gi, (m, p1, p2) => {
+function redactSensitive(text6) {
+  let s3 = text6.replace(/((?:authorization)\s*[:=]\s*(?:bearer|basic)\s+)[^\s,}]+/gi, "$1[redacted]");
+  s3 = s3.replace(/([?&](?:key|api[_-]?key|access[_-]?token|token|secret)=)[^&#\s]+/gi, "$1[redacted]");
+  s3 = s3.replace(/("?(?:api[_-]?key|authorization|private[_-]?key|access[_-]?token|token|secret)"?\s*[:=]\s*)("[^"]*"|'[^']*'|[^&#\s,}]+)/gi, (m, p12, p2) => {
     const clean = p2.toLowerCase().replace(/^["']|["']$/g, "").trim();
     if (clean === "bearer" || clean === "basic" || clean.startsWith("bearer ") || clean.startsWith("basic "))
       return m;
-    return `${p1}[redacted]`;
+    return `${p12}[redacted]`;
   });
-  return s;
+  return s3;
 }
-function truncateLog(text, max = MAX_LOG_STRING_LENGTH) {
-  return text.length > max ? `${text.slice(0, max)}...(세부 로그 생략)` : text;
+function truncateLog(text6, max = MAX_LOG_STRING_LENGTH) {
+  return text6.length > max ? `${text6.slice(0, max)}...(세부 로그 생략)` : text6;
 }
 function safeDetails(details) {
   if (details === undefined)
@@ -59293,26 +61138,26 @@ function dedupe(...lists) {
     return true;
   });
 }
-function assetGenerationSignature(sourceId, activeModuleIds, shared, members, chatAssets) {
+function assetGenerationSignature(sourceId, activeModuleIds, shared2, members, chatAssets) {
   let h = 2166136261;
   const feed = (value) => {
-    const s = str3(value);
-    for (let i = 0;i < s.length; i += 1) {
-      h ^= s.charCodeAt(i);
+    const s3 = str3(value);
+    for (let i = 0;i < s3.length; i += 1) {
+      h ^= s3.charCodeAt(i);
       h = Math.imul(h, 16777619);
     }
   };
-  let sh = 2166136261;
-  for (const a of shared) {
-    for (const s of [assetIdentity(a), a.name])
-      for (let i = 0;i < s.length; i += 1) {
-        sh ^= s.charCodeAt(i);
-        sh = Math.imul(sh, 16777619);
+  let sh2 = 2166136261;
+  for (const a of shared2) {
+    for (const s3 of [assetIdentity(a), a.name])
+      for (let i = 0;i < s3.length; i += 1) {
+        sh2 ^= s3.charCodeAt(i);
+        sh2 = Math.imul(sh2, 16777619);
       }
   }
   feed(sourceId);
   activeModuleIds.forEach(feed);
-  feed((sh >>> 0).toString(36));
+  feed((sh2 >>> 0).toString(36));
   for (const m of members) {
     feed(m.key);
     for (const a of dedupe(m.originalAssets, m.outfitGeneratedAssets, m.chatGeneratedAssets)) {
@@ -59522,25 +61367,25 @@ function createSourcesService(deps) {
     },
     getChat: (chatId) => chatInfo(str3(chatId)),
     async loadWorldBooks(characterId, document2, options = {}) {
-      const character = await service.getCharacter(characterId);
+      const character2 = await service.getCharacter(characterId);
       const order = [];
       const push = (id, scope) => {
         if (id && !order.some((o) => o.id === id))
           order.push({ id, scope });
       };
-      character.worldBookIds.forEach((id) => push(id, "character"));
+      character2.worldBookIds.forEach((id) => push(id, "character"));
       const persona = await activePersona();
       if (persona?.attachedWorldBookId)
         push(persona.attachedWorldBookId, "persona");
-      let chat = null;
+      let chat2 = null;
       if (options.chatId)
-        chat = await chatInfo(options.chatId).catch(() => null);
+        chat2 = await chatInfo(options.chatId).catch(() => null);
       else {
         const active = await service.getActiveChat();
         if (active && (active.characterId === characterId || active.groupCharacterIds.includes(characterId)))
-          chat = active;
+          chat2 = active;
       }
-      for (const id of asArray2(chat?.metadata.chat_world_book_ids))
+      for (const id of asArray2(chat2?.metadata.chat_world_book_ids))
         push(str3(id), "chat");
       try {
         for (const id of asArray2(await host.world_books.getGlobal(userId)))
@@ -59563,7 +61408,7 @@ function createSourcesService(deps) {
         for (const raw of all) {
           const dto = asRecord3(raw);
           const id = str3(dto.id);
-          if (!id || out.some((s) => s.worldBookId === id))
+          if (!id || out.some((s3) => s3.worldBookId === id))
             continue;
           const total = await cached(`wbcount:${id}`, async () => {
             try {
@@ -59580,17 +61425,17 @@ function createSourcesService(deps) {
       return out;
     },
     async buildSource(characterId, document2, options = {}) {
-      const character = await service.getCharacter(characterId);
-      const name = displayName(character.name, "Character Chat 1");
-      const memberName = displayName(character.name, "Member 1");
-      const aliases = memberAliases({ name: character.name, id: characterId, tags: character.tags });
+      const character2 = await service.getCharacter(characterId);
+      const name = displayName(character2.name, "Character Chat 1");
+      const memberName = displayName(character2.name, "Member 1");
+      const aliases = memberAliases({ name: character2.name, id: characterId, tags: character2.tags });
       const books = await service.loadWorldBooks(characterId, document2, options);
       const activeModuleIds = uniqueTrimmed(document2.characterPrompt.activeModules[characterId] ?? []);
       const attached = books.filter((b) => b.scope === "character");
       const modules = books.filter((b) => b.scope !== "character" && activeModuleIds.includes(b.worldBookId));
       const characterLore = loreRecordsOf(attached.flatMap((b) => b.entries), aliases, { sourceType: "character" });
       const moduleLore = modules.flatMap((b) => loreRecordsOf(b.entries, aliases, { sourceType: "module", sourceName: b.name }));
-      const desc = descriptionLore(memberName, character.description);
+      const desc = descriptionLore(memberName, character2.description);
       const seen = new Set;
       const lorebooks = [...characterLore, ...desc ? [desc] : [], ...moduleLore].filter((l) => !(!l.id || seen.has(l.id)) && (seen.add(l.id), true));
       const images = await service.listCharacterImages(characterId, { includeGenerated: true });
@@ -59601,14 +61446,14 @@ function createSourcesService(deps) {
       for (const [promptKey, outfits] of Object.entries(document2.characterPrompt.outfitPrompts ?? {})) {
         if (promptKey !== characterId && !promptKey.startsWith(`${characterId}::lore::`))
           continue;
-        for (const outfit of asArray2(outfits)) {
-          const ref = normalizeAssetRef(asRecord3(outfit).referenceAsset ?? asRecord3(outfit).reference_asset);
+        for (const outfit2 of asArray2(outfits)) {
+          const ref = normalizeAssetRef(asRecord3(outfit2).referenceAsset ?? asRecord3(outfit2).reference_asset);
           if (ref.name && ref.key && assetKindOfName(ref.name) === "outfit" && IMAGE_EXTENSIONS.has(ref.extension.toLowerCase()))
             outfitRefs.push({ ...ref, sourceType: "character", moduleId: "", moduleName: "" });
         }
       }
       const outfit = dedupe(byKind("outfit"), outfitRefs);
-      const chat = byKind("chat");
+      const chat2 = byKind("chat");
       const avatar = images.find((i) => i.origin === "avatar");
       const preview = avatar ? { ...avatar.asset, characterIndex: 0, characterTarget: target } : original[0] ?? null;
       const member = {
@@ -59617,11 +61462,11 @@ function createSourcesService(deps) {
         key: characterId,
         name: memberName,
         aliases,
-        sourceSummary: sourceSummary(character),
+        sourceSummary: sourceSummary(character2),
         lorebooks,
         originalAssets: preview ? dedupe([preview], original) : original,
         outfitGeneratedAssets: outfit,
-        chatGeneratedAssets: chat,
+        chatGeneratedAssets: chat2,
         assetCount: 0,
         previewAsset: preview,
         characterIndex: 0,
@@ -59638,12 +61483,12 @@ function createSourcesService(deps) {
         attachedModuleIds: [],
         activeModuleIds,
         sharedModuleAssets: [],
-        chatGeneratedAssets: chat,
+        chatGeneratedAssets: chat2,
         previewAsset: preview,
         assetGeneration: "",
         members: [member]
       };
-      source.assetGeneration = assetGenerationSignature(characterId, activeModuleIds, [], [member], chat);
+      source.assetGeneration = assetGenerationSignature(characterId, activeModuleIds, [], [member], chat2);
       return source;
     },
     async listPersonas() {
@@ -59656,9 +61501,9 @@ function createSourcesService(deps) {
     },
     async getActivePersona(chatId) {
       if (chatId) {
-        const chat = await chatInfo(chatId).catch(() => null);
-        if (chat?.personaId) {
-          const dto = await host.personas.get(chat.personaId, userId).catch(() => null);
+        const chat2 = await chatInfo(chatId).catch(() => null);
+        if (chat2?.personaId) {
+          const dto = await host.personas.get(chat2.personaId, userId).catch(() => null);
           if (dto)
             return toPersonaInfo(asRecord3(dto));
         }
@@ -59668,7 +61513,7 @@ function createSourcesService(deps) {
     async listCharacterImages(characterId, options = {}) {
       const key = `images:${characterId}:${options.includeGenerated === false ? 0 : 1}`;
       return cached(key, async () => {
-        const character = await service.getCharacter(characterId);
+        const character2 = await service.getCharacter(characterId);
         const out = [];
         const seen = new Set;
         const add = (origin, imageId, name, extra = {}) => {
@@ -59692,8 +61537,8 @@ function createSourcesService(deps) {
             kind = "outfit";
           out.push({ asset, kind, origin, imageId, name: cleanName, url: imageUrl(imageId), thumbnailUrl: imageUrl(imageId, "sm"), ...extra.width ? { width: extra.width } : {}, ...extra.height ? { height: extra.height } : {} });
         };
-        if (character.avatarImageId)
-          add("avatar", character.avatarImageId, `${character.name || "avatar"}.png`);
+        if (character2.avatarImageId)
+          add("avatar", character2.avatarImageId, `${character2.name || "avatar"}.png`);
         const viaBridge = !host.characters.getGallery;
         if (!viaBridge || deps.imageBytes) {
           try {
@@ -59706,10 +61551,10 @@ function createSourcesService(deps) {
             log("warn", `Gallery of ${characterId} unavailable${viaBridge ? " (the overlay must be open to read it)" : ""}.`, errorMessage(error));
           }
         }
-        const expressions = asRecord3(asRecord3(character.extensions.expressions).mappings);
+        const expressions = asRecord3(asRecord3(character2.extensions.expressions).mappings);
         for (const [label, imageId] of Object.entries(expressions))
           add("expression", str3(imageId), label);
-        const risu = asRecord3(character.extensions.risu_asset_map);
+        const risu = asRecord3(character2.extensions.risu_asset_map);
         for (const [assetName, imageId] of Object.entries(risu))
           add("risu-asset", str3(imageId), assetName);
         if (options.includeGenerated !== false) {
@@ -59768,15 +61613,15 @@ function createStorageService(host, userId, options = {}) {
   let schemaChecked = null;
   let configCache = null;
   let configGeneration = 0;
-  const setConfigCache = (state) => {
-    configCache = state;
+  const setConfigCache = (state2) => {
+    configCache = state2;
     configGeneration += 1;
   };
   const log = (level, message, details) => options.log?.append(level, "storage", message, details);
   async function readRaw(path) {
-    let text;
+    let text6;
     try {
-      text = await us.read(path, userId);
+      text6 = await us.read(path, userId);
     } catch (error) {
       let exists = true;
       try {
@@ -59786,10 +61631,10 @@ function createStorageService(host, userId, options = {}) {
         return;
       throw storageFailure(`Could not read ${path}.`, error);
     }
-    if (!text.trim())
+    if (!text6.trim())
       return;
     try {
-      return JSON.parse(text);
+      return JSON.parse(text6);
     } catch (error) {
       throw storageFailure(`Stored file ${path} is not valid JSON.`, error, "STORAGE_CORRUPT_JSON");
     }
@@ -59908,11 +61753,11 @@ function createStorageService(host, userId, options = {}) {
       if (read.tooNew)
         tooNew.add(path);
     }
-    const state = { config: mergeStoredConfig(parts), stored, tooNew, keep };
+    const state2 = { config: mergeStoredConfig(parts), stored, tooNew, keep };
     if (generation !== configGeneration)
-      return configCache ?? state;
-    configCache = state;
-    return state;
+      return configCache ?? state2;
+    configCache = state2;
+    return state2;
   }
   function withVersion(kind, value) {
     return { ...value, version: STORAGE_FILE_VERSIONS[kind] };
@@ -59933,8 +61778,8 @@ function createStorageService(host, userId, options = {}) {
       const p = normalizePath(path);
       return queue.run(p, async () => {
         const raw = await readRaw(p);
-        const current = raw === undefined ? jsonClone2(fallback) : raw;
-        const next = await mutate(current);
+        const current2 = raw === undefined ? jsonClone2(fallback) : raw;
+        const next = await mutate(current2);
         await writeRaw(p, next);
         return next;
       });
@@ -59994,24 +61839,24 @@ function createStorageService(host, userId, options = {}) {
       return jsonClone2((await loadConfigState()).config);
     },
     async updateConfig(mutate) {
-      const config = await queue.run(CONFIG_QUEUE_KEY, async () => {
-        const state = await loadConfigState();
-        const next = normalizeConfig(await mutate(jsonClone2(state.config)));
+      const config2 = await queue.run(CONFIG_QUEUE_KEY, async () => {
+        const state2 = await loadConfigState();
+        const next = normalizeConfig(await mutate(jsonClone2(state2.config)));
         const split = splitConfigForStorage(next);
-        const previous = splitConfigForStorage(state.config);
-        const stored = { ...state.stored };
+        const previous = splitConfigForStorage(state2.config);
+        const stored = { ...state2.stored };
         const writes = [];
         for (const { part, kind, path } of CONFIG_PARTS) {
           const value = withVersion(kind, asRecord3(split[part]));
-          const text = JSON.stringify(value);
-          if (stored[part] === text)
+          const text6 = JSON.stringify(value);
+          if (stored[part] === text6)
             continue;
-          if (state.tooNew.has(path) || state.keep.has(path)) {
+          if (state2.tooNew.has(path) || state2.keep.has(path)) {
             if (JSON.stringify(split[part] ?? {}) === JSON.stringify(previous[part] ?? {}))
               continue;
-            assertWritable(state.tooNew.has(path), path);
+            assertWritable(state2.tooNew.has(path), path);
           }
-          writes.push({ part, path, value, text });
+          writes.push({ part, path, value, text: text6 });
         }
         try {
           for (const write of writes) {
@@ -60022,11 +61867,11 @@ function createStorageService(host, userId, options = {}) {
           setConfigCache(null);
           throw error;
         }
-        setConfigCache({ config: next, stored, tooNew: state.tooNew, keep: state.keep });
+        setConfigCache({ config: next, stored, tooNew: state2.tooNew, keep: state2.keep });
         return next;
       });
-      options.events?.emit("config.changed", { config: jsonClone2(config) });
-      return jsonClone2(config);
+      options.events?.emit("config.changed", { config: jsonClone2(config2) });
+      return jsonClone2(config2);
     },
     async loadChatImageGenerationSettings() {
       const stored = await readVersioned("chat-image-generation-settings", STORAGE_PATHS.chatImageGenerationSettings);
@@ -60039,9 +61884,9 @@ function createStorageService(host, userId, options = {}) {
       if (loaded.migrated && !stored.tooNew) {
         const path = STORAGE_PATHS.chatImageGenerationSettings;
         const saved = await queue.run(path, async () => {
-          const current = await readVersioned("chat-image-generation-settings", path);
-          if (current.raw !== undefined)
-            return current;
+          const current2 = await readVersioned("chat-image-generation-settings", path);
+          if (current2.raw !== undefined)
+            return current2;
           await writeRaw(path, withVersion("chat-image-generation-settings", { ...loaded.settings }));
           return null;
         }).catch((error) => void log("warn", "Could not save migrated chat image settings.", errorMessage(error)));
@@ -60054,8 +61899,8 @@ function createStorageService(host, userId, options = {}) {
       const loaded = loadChatImageGenerationSettings(settings ?? {});
       const result = { settings: loaded.settings, notice: loaded.notice };
       await queue.run(STORAGE_PATHS.chatImageGenerationSettings, async () => {
-        const current = await readVersioned("chat-image-generation-settings", STORAGE_PATHS.chatImageGenerationSettings);
-        assertWritable(current.tooNew, STORAGE_PATHS.chatImageGenerationSettings);
+        const current2 = await readVersioned("chat-image-generation-settings", STORAGE_PATHS.chatImageGenerationSettings);
+        assertWritable(current2.tooNew, STORAGE_PATHS.chatImageGenerationSettings);
         await writeRaw(STORAGE_PATHS.chatImageGenerationSettings, withVersion("chat-image-generation-settings", { ...loaded.settings }));
       });
       options.events?.emit("chatImageGeneration.changed", { settings: jsonClone2(result.settings) });
@@ -60065,11 +61910,11 @@ function createStorageService(host, userId, options = {}) {
       const read = await readVersioned("ui-state", STORAGE_PATHS.uiState);
       return normalizeUiState(read.value ?? {});
     },
-    async saveUiState(state) {
-      const normalized = normalizeUiState(state);
+    async saveUiState(state2) {
+      const normalized = normalizeUiState(state2);
       await queue.run(STORAGE_PATHS.uiState, async () => {
-        const current = await readVersioned("ui-state", STORAGE_PATHS.uiState);
-        assertWritable(current.tooNew, STORAGE_PATHS.uiState);
+        const current2 = await readVersioned("ui-state", STORAGE_PATHS.uiState);
+        assertWritable(current2.tooNew, STORAGE_PATHS.uiState);
         await writeRaw(STORAGE_PATHS.uiState, normalized);
       });
     },
@@ -60095,20 +61940,20 @@ function createStorageService(host, userId, options = {}) {
       const next = await queue.run(path, async () => {
         const read = await readVersioned("character-document", path);
         assertWritable(read.tooNew, path);
-        const current = read.value === undefined ? createEmptyCharacterDocument(characterId, new Date(0)) : normalizeCharacterDocument(read.value, characterId).value;
-        if (opts.expectedUpdatedAt !== undefined && opts.expectedUpdatedAt !== current.updatedAt) {
+        const current2 = read.value === undefined ? createEmptyCharacterDocument(characterId, new Date(0)) : normalizeCharacterDocument(read.value, characterId).value;
+        if (opts.expectedUpdatedAt !== undefined && opts.expectedUpdatedAt !== current2.updatedAt) {
           fail2("conflict", "The character data was changed elsewhere. Reload it, then apply your edit again.", {
             messageKo: "Asset Maid 전용 로어북 본문이 외부에서 변경되었습니다. 붙여넣은 본문을 적용하거나 현재 편집값으로 명시적으로 덮어쓸 때까지 자동 저장을 중단합니다.",
             detailCode: "ASSET_MAID_CHARX_EXTERNAL_CHANGE",
             retryable: false,
-            details: { expectedUpdatedAt: opts.expectedUpdatedAt, actualUpdatedAt: current.updatedAt }
+            details: { expectedUpdatedAt: opts.expectedUpdatedAt, actualUpdatedAt: current2.updatedAt }
           });
         }
-        const mutated = await mutate(jsonClone2(current));
+        const mutated = await mutate(jsonClone2(current2));
         const normalized = normalizeCharacterDocument(mutated, characterId);
         const doc = normalized.value;
         let stamp = now();
-        const previous = Date.parse(current.updatedAt);
+        const previous = Date.parse(current2.updatedAt);
         if (Number.isFinite(previous) && stamp.getTime() <= previous)
           stamp = new Date(previous + 1);
         doc.updatedAt = stamp.toISOString();
@@ -60131,8 +61976,8 @@ function createStorageService(host, userId, options = {}) {
       return queue.run(path, async () => {
         const read = await readVersioned("chat-data", path);
         assertWritable(read.tooNew, path);
-        const current = normalizeChatData(read.value, chatId, now().toISOString()).data;
-        const mutated = await mutate(jsonClone2(current));
+        const current2 = normalizeChatData(read.value, chatId, now().toISOString()).data;
+        const mutated = await mutate(jsonClone2(current2));
         const normalized = normalizeChatData(mutated, chatId, now().toISOString());
         if (normalized.repaired || normalized.issues.length)
           log("warn", `Chat data of ${chatId} was repaired before saving.`, normalized.issues.slice(0, 20));
@@ -60304,8 +62149,8 @@ function createDecisionService(host, log, defaultUserId) {
           }
         },
         getConfig: () => {
-          const config = getConfig();
-          return { ...config, model: config.model || CONNECTION_MODEL_PLACEHOLDER, apiKey: jevKeyPlaceholder(config.connectionId) };
+          const config2 = getConfig();
+          return { ...config2, model: config2.model || CONNECTION_MODEL_PLACEHOLDER, apiKey: jevKeyPlaceholder(config2.connectionId) };
         }
       };
     }
@@ -60332,12 +62177,12 @@ function uniqueText(values) {
   const out = [];
   const seen = new Set;
   for (const value of values) {
-    const text = typeof value === "string" ? value.trim() : "";
-    const key = text.toLowerCase();
-    if (!text || seen.has(key))
+    const text6 = typeof value === "string" ? value.trim() : "";
+    const key = text6.toLowerCase();
+    if (!text6 || seen.has(key))
       continue;
     seen.add(key);
-    out.push(text);
+    out.push(text6);
   }
   return out;
 }
@@ -60407,9 +62252,9 @@ function shareCharacters(host, userId, deps) {
       return null;
     const doc = await deps.storage.loadCharacterDocument(characterId);
     const needsBooks = Object.keys(doc.characterPrompt.characterForms ?? {}).some((key) => parsePromptKey(key).kind === "lore");
-    const character = await deps.sources.getCharacter(characterId).catch(() => null);
+    const character2 = await deps.sources.getCharacter(characterId).catch(() => null);
     const books = needsBooks ? await deps.sources.loadWorldBooks(characterId, doc).catch(() => []) : [];
-    return sharedCharacterValue(doc, { characterName: character?.name ?? "", books });
+    return sharedCharacterValue(doc, { characterName: character2?.name ?? "", books });
   };
   const ensure = (characterId) => {
     if (!pool?.handle)
@@ -60445,6 +62290,334 @@ function shareCharacters(host, userId, deps) {
   };
 }
 
+// src/backend/fork/prompt-rules.ts
+function ruleMatches(rule, purpose) {
+  if (!rule.enabled)
+    return false;
+  const want = rule.purpose.trim();
+  if (!want || want === "*")
+    return true;
+  return want.split(",").map((p) => p.trim()).filter(Boolean).includes(purpose);
+}
+function mapText(message, edit) {
+  if (typeof message.content === "string")
+    return { ...message, content: edit(message.content) };
+  return { ...message, content: message.content.map((part) => part.type === "text" ? { ...part, text: edit(part.text) } : part) };
+}
+function editSystem(message, rule) {
+  const add = rule.text;
+  if (typeof message.content === "string") {
+    const c = message.content;
+    const content = rule.mode === "replace" ? add : rule.mode === "prepend" ? `${add}
+
+${c}` : `${c}
+
+${add}`;
+    return { ...message, content };
+  }
+  const parts = message.content;
+  const textIdx = parts.map((p, i) => p.type === "text" ? i : -1).filter((i) => i >= 0);
+  if (rule.mode === "replace") {
+    const kept = parts.filter((p) => p.type !== "text");
+    return { ...message, content: [{ type: "text", text: add }, ...kept] };
+  }
+  if (!textIdx.length)
+    return { ...message, content: rule.mode === "prepend" ? [{ type: "text", text: add }, ...parts] : [...parts, { type: "text", text: add }] };
+  const target = rule.mode === "prepend" ? textIdx[0] : textIdx[textIdx.length - 1];
+  return {
+    ...message,
+    content: parts.map((p, i) => {
+      if (i !== target || p.type !== "text")
+        return p;
+      return { ...p, text: rule.mode === "prepend" ? `${add}
+
+${p.text}` : `${p.text}
+
+${add}` };
+    })
+  };
+}
+function applyPromptRules(messages, purpose, rules) {
+  let out = [...messages];
+  const applied = [];
+  for (const rule of rules) {
+    if (!ruleMatches(rule, purpose))
+      continue;
+    if (rule.mode === "find-replace") {
+      if (!rule.find)
+        continue;
+      let changed = false;
+      out = out.map((m) => {
+        const next = mapText(m, (t) => t.includes(rule.find) ? t.split(rule.find).join(rule.text) : t);
+        if (JSON.stringify(next.content) !== JSON.stringify(m.content))
+          changed = true;
+        return next;
+      });
+      if (changed)
+        applied.push(rule.id);
+      continue;
+    }
+    if (!rule.text && rule.mode !== "replace")
+      continue;
+    const idx = out.findIndex((m) => m.role === "system");
+    if (idx < 0)
+      out = [{ role: "system", content: rule.text }, ...out];
+    else
+      out = out.map((m, i) => i === idx ? editSystem(m, rule) : m);
+    applied.push(rule.id);
+  }
+  return { messages: out, applied };
+}
+function inspectorMessages(messages) {
+  return messages.map((m) => {
+    if (typeof m.content === "string")
+      return { role: m.role, text: m.content };
+    const text6 = m.content.map((p) => p.type === "text" ? p.text : `[image ${p.mime_type}, ~${Math.round(p.data.length * 3 / 4 / 1024)} KB]`).join(`
+`);
+    return { role: m.role, text: text6 };
+  });
+}
+
+// src/backend/fork/services.ts
+var INSPECTOR_LIMIT = 40;
+var MAX_TEXT = 400000;
+function clip2(text6) {
+  return text6.length > MAX_TEXT ? `${text6.slice(0, MAX_TEXT)}
+…(${(text6.length - MAX_TEXT).toLocaleString("en-US")} more characters)` : text6;
+}
+function abortError2() {
+  try {
+    return new DOMException("The operation was aborted.", "AbortError");
+  } catch {
+    const e = new Error("The operation was aborted.");
+    e.name = "AbortError";
+    return e;
+  }
+}
+function createForkServices(deps) {
+  const { storage: storage3, events, log } = deps;
+  let current2 = normalizeForkSettings({});
+  let loaded = null;
+  const settings = {
+    get() {
+      loaded ??= storage3.readJson(FORK_SETTINGS_PATH, {}).then((raw) => current2 = normalizeForkSettings(raw)).catch((error) => {
+        log.append("warn", "fork", `Fork settings unreadable, using defaults: ${error instanceof Error ? error.message : String(error)}`);
+        return current2;
+      });
+      return loaded;
+    },
+    cached: () => current2,
+    async set(next) {
+      const value = normalizeForkSettings(next);
+      await storage3.writeJson(FORK_SETTINGS_PATH, value);
+      current2 = value;
+      loaded = Promise.resolve(value);
+      events.emit("fork.settings.changed", { settings: value });
+      return value;
+    }
+  };
+  settings.get();
+  let entries = [];
+  let seq = 0;
+  const push = (entry) => {
+    entries = [entry, ...entries].slice(0, INSPECTOR_LIMIT);
+    events.emit("fork.inspector.appended", { entry });
+  };
+  const inspector = {
+    recordLlm(entry) {
+      if (!current2.inspectorEnabled)
+        return;
+      push({ ...entry, seq: ++seq, at: new Date().toISOString(), response: clip2(entry.response), messages: entry.messages.map((m) => ({ role: m.role, text: clip2(m.text) })) });
+    },
+    recordImage(entry) {
+      if (!current2.inspectorEnabled)
+        return;
+      push({ ...entry, seq: ++seq, at: new Date().toISOString() });
+    },
+    list: () => entries,
+    clear() {
+      entries = [];
+    }
+  };
+  const pending = new Map;
+  let reviewSeq = 0;
+  const emitReviews = () => events.emit("fork.review.changed", { reviews: [...pending.values()].map((p) => p.request) });
+  const review = {
+    request(input, signal) {
+      if (signal?.aborted)
+        return Promise.reject(abortError2());
+      const reviewId = `review-${Date.now().toString(36)}-${++reviewSeq}`;
+      const request = { ...input, reviewId, at: new Date().toISOString() };
+      return new Promise((resolve, reject) => {
+        const onAbort = () => {
+          if (pending.delete(reviewId))
+            emitReviews();
+          reject(abortError2());
+        };
+        signal?.addEventListener("abort", onAbort, { once: true });
+        pending.set(reviewId, {
+          request,
+          resolve: (decision) => {
+            signal?.removeEventListener("abort", onAbort);
+            resolve(decision);
+          }
+        });
+        emitReviews();
+      });
+    },
+    resolve(decision) {
+      const entry = pending.get(decision.reviewId);
+      if (!entry)
+        return false;
+      pending.delete(decision.reviewId);
+      entry.resolve(decision);
+      emitReviews();
+      return true;
+    },
+    list: () => [...pending.values()].map((p) => p.request)
+  };
+  const profilePath = (key) => `${FORK_PROFILES_DIR}${key}.json`;
+  const profiles = {
+    async load(key) {
+      try {
+        return normalizeStreamProfiles(await storage3.readJson(profilePath(key), []));
+      } catch {
+        return [];
+      }
+    },
+    async save(key, list) {
+      const value = normalizeStreamProfiles(list);
+      await storage3.writeJson(profilePath(key), value);
+      events.emit("fork.profiles.changed", { key });
+      return value;
+    },
+    async upsertFromModel(key, items) {
+      const now = new Date().toISOString();
+      const next = await storage3.updateJson(profilePath(key), [], (raw) => {
+        const list = normalizeStreamProfiles(raw);
+        for (const item of items) {
+          const name = item.name.trim();
+          if (!name || !item.tags.trim())
+            continue;
+          const idx = list.findIndex((p) => p.name.toLowerCase() === name.toLowerCase());
+          if (idx >= 0) {
+            if (list[idx].source === "user")
+              continue;
+            list[idx] = { ...list[idx], tags: item.tags.trim(), tag: item.tag.trim() || list[idx].tag, aliases: item.aliases.length ? item.aliases : list[idx].aliases, updatedAt: now };
+          } else {
+            list.push({ name, aliases: item.aliases, tag: item.tag.trim(), tags: item.tags.trim(), source: "llm", updatedAt: now });
+          }
+        }
+        return list;
+      });
+      events.emit("fork.profiles.changed", { key });
+      return normalizeStreamProfiles(next);
+    }
+  };
+  return { settings, inspector, review, profiles };
+}
+function llmHooks(fork2) {
+  return {
+    async rewrite(purpose, messages) {
+      const settings = await fork2.settings.get();
+      if (!settings.promptRules.length)
+        return { messages, applied: [] };
+      return applyPromptRules(messages, purpose, settings.promptRules);
+    },
+    record(entry) {
+      fork2.inspector.recordLlm({
+        kind: "llm",
+        purpose: entry.purpose,
+        provider: entry.provider,
+        model: entry.model,
+        messages: inspectorMessages(entry.messages),
+        appliedRules: entry.applied,
+        response: entry.response,
+        error: entry.error,
+        durationMs: entry.durationMs,
+        attempts: entry.attempts
+      });
+    }
+  };
+}
+function errorText2(error) {
+  return error instanceof Error ? error.message : String(error);
+}
+function withoutBlanks(request) {
+  const next = { ...request, prompt: blankToSpace(request.prompt), negativePrompt: blankToSpace(request.negativePrompt ?? "") };
+  if (request.novelai?.characters) {
+    next.novelai = {
+      ...request.novelai,
+      characters: request.novelai.characters.map((c) => ({ ...c, prompt: blankToSpace(c.prompt), negativePrompt: blankToSpace(c.negativePrompt ?? "") }))
+    };
+  }
+  return next;
+}
+function wrapImageService(inner, fork2) {
+  return {
+    ...inner,
+    async generate(request, options = {}) {
+      const extras = request;
+      const settings = await fork2.settings.get();
+      const purpose = extras.forkPurpose ?? request.purpose;
+      if (settings.blankToSpace)
+        request = withoutBlanks(request);
+      let req = request;
+      let reviewed;
+      const wantsReview = extras.forkReview ?? (settings.reviewImagePrompts && (request.purpose === "chat" || request.purpose === "regenerate"));
+      if (wantsReview) {
+        const characters = (request.novelai?.characters ?? []).map((c) => ({ prompt: c.prompt, negativePrompt: c.negativePrompt }));
+        const decision = await fork2.review.request({
+          purpose,
+          chatId: request.ownerChatId ?? "",
+          prompt: request.prompt,
+          negativePrompt: request.negativePrompt,
+          characters,
+          width: request.width,
+          height: request.height,
+          ...extras.forkSource ? { sourceTag: extras.forkSource.tag } : {}
+        }, options.signal);
+        if (decision.action === "skip") {
+          const error = new Error("Skipped in prompt review.");
+          error.name = "AbortError";
+          throw error;
+        }
+        const prompt = decision.prompt ?? request.prompt;
+        const negativePrompt = decision.negativePrompt ?? request.negativePrompt;
+        const edited = prompt !== request.prompt || negativePrompt !== request.negativePrompt || (decision.characters ? JSON.stringify(decision.characters) !== JSON.stringify(characters) : false);
+        reviewed = edited ? "edited" : "sent";
+        req = { ...request, prompt, negativePrompt };
+        if (decision.characters && request.novelai?.characters) {
+          req.novelai = {
+            ...request.novelai,
+            characters: request.novelai.characters.map((c, i) => ({ ...c, prompt: decision.characters[i]?.prompt ?? c.prompt, negativePrompt: decision.characters[i]?.negativePrompt ?? c.negativePrompt }))
+          };
+        }
+      }
+      const started = Date.now();
+      const base2 = {
+        kind: "image",
+        purpose,
+        prompt: req.prompt,
+        negativePrompt: req.negativePrompt,
+        characters: (req.novelai?.characters ?? []).map((c) => ({ prompt: c.prompt, negativePrompt: c.negativePrompt })),
+        width: req.width,
+        height: req.height,
+        ...extras.forkSource ? { source: extras.forkSource } : {},
+        ...reviewed ? { reviewed } : {}
+      };
+      try {
+        const result = await inner.generate(req, options);
+        fork2.inspector.recordImage({ ...base2, provider: result.lumiverseProvider || result.provider, model: result.model, seed: result.seed, imageId: result.imageId, url: result.url, error: "", durationMs: Date.now() - started });
+        return result;
+      } catch (error) {
+        fork2.inspector.recordImage({ ...base2, provider: "", model: req.model ?? "", seed: String(req.seed ?? ""), imageId: "", url: "", error: errorText2(error), durationMs: Date.now() - started });
+        throw error;
+      }
+    }
+  };
+}
+
 // src/backend/services/index.ts
 function createServices(host, userId) {
   const bus = createEventBus(host, userId);
@@ -60457,30 +62630,31 @@ function createServices(host, userId) {
     }
   };
   const log = createRunLog({ events, host });
-  const storage = createStorageService(host, userId, { events, log });
-  const loadConfig = () => storage.loadConfig();
-  const imageBytes = createImageBytesService({ host, userId, storage, log });
-  const llm = createLlmService({ host, userId, loadConfig, log, getJson: (url, options) => imageBytes.getJson(url, options) });
-  const images = createImageService({ host, userId, loadConfig, log });
-  const sources = createSourcesService({ host, userId, imageBytes, storage, log });
+  const storage3 = createStorageService(host, userId, { events, log });
+  const loadConfig = () => storage3.loadConfig();
+  const imageBytes = createImageBytesService({ host, userId, storage: storage3, log });
+  const fork2 = createForkServices({ storage: storage3, events, log });
+  const llm = createLlmService({ host, userId, loadConfig, log, getJson: (url, options) => imageBytes.getJson(url, options), fork: llmHooks(fork2) });
+  const images = wrapImageService(createImageService({ host, userId, loadConfig, log }), fork2);
+  const sources = createSourcesService({ host, userId, imageBytes, storage: storage3, log });
   const decisions = createDecisionService(host, log, userId);
   shareArtists(host, userId, loadConfig);
-  const characters = shareCharacters(host, userId, { storage, sources });
+  const characters = shareCharacters(host, userId, { storage: storage3, sources });
   onDocument = characters.ensure;
   characters.registerStored().catch(() => {
     return;
   });
-  const atelier = createAtelierService({ storage, events, log });
-  return { host, userId, storage, llm, images, imageBytes, sources, events, log, decisions, atelier };
+  const atelier3 = createAtelierService({ storage: storage3, events, log });
+  return { host, userId, storage: storage3, llm, images, imageBytes, sources, events, log, decisions, atelier: atelier3, fork: fork2 };
 }
 function createServicesRegistry(host, factory = createServices) {
-  const byUser = new Map;
+  const byUser2 = new Map;
   const get = (userId) => {
     const key = userId ?? "";
-    let services = byUser.get(key);
-    if (!services)
-      byUser.set(key, services = factory(host, userId));
-    return services;
+    let services2 = byUser2.get(key);
+    if (!services2)
+      byUser2.set(key, services2 = factory(host, userId));
+    return services2;
   };
   return {
     get,
@@ -60489,7 +62663,7 @@ function createServicesRegistry(host, factory = createServices) {
         return false;
       return get(userId).imageBytes.acceptFrontendMessage(payload);
     },
-    all: () => [...byUser.values()]
+    all: () => [...byUser2.values()]
   };
 }
 
@@ -60520,24 +62694,24 @@ function createBackendRuntime(options) {
   const modules = (userId) => {
     const user = runtimeUser(userId);
     const key = user ?? "";
-    let current = modulesByUser.get(key);
-    if (current)
-      return current;
-    const services = servicesByUser.get(user);
-    current = {};
-    modulesByUser.set(key, current);
+    let current2 = modulesByUser.get(key);
+    if (current2)
+      return current2;
+    const services2 = servicesByUser.get(user);
+    current2 = {};
+    modulesByUser.set(key, current2);
     const get = () => modulesByUser.get(key);
     try {
       for (const factory of options.modules)
-        Object.assign(current, factory(services, get));
+        Object.assign(current2, factory(services2, get));
     } catch (error) {
       modulesByUser.delete(key);
-      disposeAll(current);
+      disposeAll(current2);
       throw error;
     }
-    return current;
+    return current2;
   };
-  const context = (userId, meta = {}) => ({
+  const context2 = (userId, meta = {}) => ({
     ...registry.get(userId),
     ...meta,
     modules: modules(userId)
@@ -60545,7 +62719,7 @@ function createBackendRuntime(options) {
   const router = createRouter({
     host: options.host,
     handlers: options.handlers ?? allHandlers(),
-    getContext: (userId, meta) => context(userId, { clientId: meta.clientId, frontendSessionId: meta.frontendSessionId }),
+    getContext: (userId, meta) => context2(userId, { clientId: meta.clientId, frontendSessionId: meta.frontendSessionId }),
     onError: (error, meta) => {
       if (error.code === "cancelled")
         return;
@@ -60557,7 +62731,7 @@ function createBackendRuntime(options) {
     router,
     services: (userId) => registry.get(userId),
     modules,
-    context,
+    context: context2,
     users: () => [...modulesByUser.keys()].map((key) => key === "" ? undefined : key),
     async handleFrontendMessage(payload, userId, frontendSessionId) {
       if (registry.acceptFrontendMessage(payload, userId))
@@ -60573,29 +62747,74 @@ function createBackendRuntime(options) {
 }
 
 // src/backend.ts
-var pipelineModule = (services, getModules) => {
-  const created = createPipelineModule(services, getModules);
-  created.pipeline.recover().catch((error) => services.log.append("warn", "pipeline", `Recovery failed: ${errorText(error)}`));
+var pipelineModule = (services2, getModules) => {
+  const created = createPipelineModule(services2, getModules);
+  created.pipeline.recover().catch((error) => services2.log.append("warn", "pipeline", `Recovery failed: ${errorText3(error)}`));
   return created;
 };
-var analysisModule = (services, getModules) => createAnalysisModule(services, getModules);
-var runtime2 = createBackendRuntime({ host: spindle, modules: [pipelineModule, analysisModule] });
-function errorText(error) {
+var analysisModule = (services2, getModules) => createAnalysisModule(services2, getModules);
+var forkModule = (services2) => createForkModule(services2);
+var runtime2 = createBackendRuntime({ host: spindle, modules: [pipelineModule, analysisModule, forkModule] });
+function errorText3(error) {
   return error instanceof Error ? error.message : String(error);
 }
-spindle.registerInterceptor(async (messages) => stripForInterceptor(messages));
+spindle.registerInterceptor(async (messages, context2) => {
+  const stripped = stripForInterceptor(messages);
+  try {
+    const streaming = runtime2.modules(context2?.userId).fork.streaming;
+    if ((await runtime2.services(context2?.userId).fork?.settings.get())?.streaming.enabled)
+      ensureRenderHook2();
+    return await streaming.intercept(stripped, { chatId: context2?.chatId, characterId: context2?.characterId ?? null, generationType: context2?.generationType });
+  } catch (error) {
+    try {
+      runtime2.services(context2?.userId).log.append("error", "stream", `Interceptor failed: ${errorText3(error)}`);
+    } catch {}
+    return stripped;
+  }
+});
+var renderHookInstalled = false;
+function ensureRenderHook2() {
+  if (renderHookInstalled)
+    return;
+  renderHookInstalled = true;
+  try {
+    spindle.registerMessageContentProcessor(async (ctx) => {
+      if (ctx.origin !== "render")
+        return;
+      try {
+        const out = runtime2.modules(ctx.userId).fork.streaming.renderContent({ chatId: ctx.chatId, content: ctx.content, isUser: ctx.isUser });
+        return out === null ? undefined : { content: out };
+      } catch {
+        return;
+      }
+    }, 60);
+  } catch (error) {
+    spindle.log.warn(`Streaming mode display hook unavailable: ${errorText3(error)}`);
+  }
+}
+setRenderHookInstaller(ensureRenderHook2);
 function forUser(userId, run) {
   const targets = userId !== undefined ? [userId] : runtime2.users().length ? runtime2.users() : [undefined];
   for (const target of targets) {
     Promise.resolve().then(() => run(target)).catch((error) => {
       try {
-        runtime2.services(target).log.append("error", "host-event", errorText(error));
+        runtime2.services(target).log.append("error", "host-event", errorText3(error));
       } catch {}
     });
   }
 }
 spindle.on("GENERATION_ENDED", (payload, userId) => {
-  forUser(userId, (user) => runtime2.modules(user).pipeline.handleGenerationEnded(payload));
+  forUser(userId, async (user) => {
+    const mods = runtime2.modules(user);
+    await runtime2.services(user).fork?.settings.get();
+    const streamed = mods.fork.streaming.onGenerationEnded(payload);
+    if (!mods.fork.streaming.blocksAnalyzerAuto())
+      await mods.pipeline.handleGenerationEnded(payload);
+    await streamed;
+  });
+});
+spindle.on("STREAM_TOKEN_RECEIVED", (payload, userId) => {
+  forUser(userId, (user) => runtime2.modules(user).fork.streaming.onToken(payload));
 });
 var PIPELINE_HOST_EVENTS = [
   "GENERATION_STARTED",
@@ -60616,6 +62835,15 @@ for (const event of PIPELINE_HOST_EVENTS) {
         const characterId = payload?.characterId ?? payload?.id;
         runtime2.services(user).sources.invalidate(typeof characterId === "string" ? characterId : undefined);
       }
+      const streaming = runtime2.modules(user).fork.streaming;
+      if (event === "GENERATION_STARTED")
+        streaming.onGenerationStarted(payload);
+      else if (event === "GENERATION_STOPPED")
+        streaming.onGenerationStopped(payload);
+      else if (event === "MESSAGE_SWIPED")
+        streaming.onMessageSwiped(payload);
+      else if (event === "MESSAGE_DELETED")
+        streaming.onMessageDeleted(payload);
       return runtime2.modules(user).pipeline.handleHostEvent(event, payload);
     });
   });
@@ -60625,9 +62853,9 @@ spindle.onFrontendMessage(async (payload, userId, frontendSessionId) => {
     await runtime2.handleFrontendMessage(payload, userId, frontendSessionId);
   } catch (error) {
     try {
-      runtime2.services(userId).log.append("error", "frontend", errorText(error));
+      runtime2.services(userId).log.append("error", "frontend", errorText3(error));
     } catch {
-      spindle.log.error(`Inlay Illustrator frontend message failed: ${errorText(error)}`);
+      spindle.log.error(`Inlay Illustrator frontend message failed: ${errorText3(error)}`);
     }
   }
 });

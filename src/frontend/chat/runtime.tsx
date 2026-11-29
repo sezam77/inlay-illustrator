@@ -12,6 +12,7 @@ import { COUNT_LABELS, ERROR_DIALOG_LABELS, fill, TOAST_LABELS } from "./labels.
 import type { ChatRuntimeStore } from "./runtime-store.js";
 import { buildToastStack, errorDetailText, errorLogText, hasErrorDetails, type RuntimeToastModel } from "./toast-model.js";
 import { CrosshairIcon, GenerateIcon, OverviewIcon, ResolutionIcon, RetryIcon } from "./widgets.js";
+import { measureFixedFrame, toFrameRect } from "../lib/ui-scale.js";
 import type { AtelierState } from "../../shared/contract/atelier.js";
 
 export type ToastCommand = "cancel" | "retry" | "restart" | "dismiss";
@@ -445,10 +446,12 @@ function CountPanel({ app, settings, config, chatId, generateLatest, openOvervie
       const button = menuEl?.parentElement?.querySelector<HTMLElement>('[aria-haspopup="menu"]');
       if (!menuEl || !button) return;
       menuEl.style.maxHeight = "";
-      const panelRect = panel.getBoundingClientRect();
-      const menuRect = menuEl.getBoundingClientRect();
+      // Rects are rendered px; the fixed menu's top/left are layout px of its frame (Lumiverse UI scale zooms <body>).
+      const frame = measureFixedFrame(menuEl.parentElement || panel);
+      const panelRect = toFrameRect(panel.getBoundingClientRect(), frame);
+      const menuRect = toFrameRect(menuEl.getBoundingClientRect(), frame);
       if (!panelRect.width || !menuRect.width || !menuRect.height) return;
-      const at = placeCountMenu(panelRect, button.getBoundingClientRect(), menuRect, { width: win.innerWidth, height: win.innerHeight });
+      const at = placeCountMenu(panelRect, toFrameRect(button.getBoundingClientRect(), frame), menuRect, { width: frame.width, height: frame.height });
       Object.assign(menuEl.style, {
         position: "fixed",
         top: at.top === null ? "auto" : `${at.top}px`,

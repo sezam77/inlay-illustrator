@@ -232,19 +232,23 @@ export function resolutionIconRect(resolution: ExecutionResolution | null): { wi
  * anchored), so a wrapped second row grows away from the handle. No stored position counts as the lower half.
  */
 export function floatingStyle(position: { x: number; y: number } | null): Record<string, string> {
+  // Viewport sizes in the body's layout px: Lumiverse zooms <body> by its UI scale, so raw vw/vh would be off by it.
+  const VW = "var(--app-scaled-viewport-width, 100vw)";
+  const VH = "var(--app-scaled-viewport-height, 100dvh)";
   const below = !!position && Math.min(1, Math.max(0, position.y)) < 0.5;
   const panel = {
     "--ii-am-floating-panel-top": below ? "calc(var(--ii-am-floating-top) + 52px)" : "auto",
-    "--ii-am-floating-panel-bottom": below ? "auto" : "calc(100dvh - var(--ii-am-floating-top) + 8px)"
+    "--ii-am-floating-panel-bottom": below ? "auto" : `calc(${VH} - var(--ii-am-floating-top) + 8px)`
   };
   if (!position) {
-    return { "--ii-am-floating-left": "max(8px, calc(100vw - 62px))", "--ii-am-floating-top": "max(8px, calc(100vh - 110px))", ...panel };
+    return { "--ii-am-floating-left": `max(8px, calc(${VW} - 62px))`, "--ii-am-floating-top": `max(8px, calc(${VH} - 110px))`, ...panel };
   }
   const x = Math.min(1, Math.max(0, position.x));
   const y = Math.min(1, Math.max(0, position.y));
   return {
-    "--ii-am-floating-left": `clamp(8px, calc(${(x * 100).toFixed(3)}vw - 22px), calc(100vw - 52px))`,
-    "--ii-am-floating-top": `clamp(8px, calc(${(y * 100).toFixed(3)}vh - 22px), calc(100vh - 52px))`,
+    "--ii-am-floating-left": `clamp(8px, calc(${VW} * ${x.toFixed(5)} - 22px), calc(${VW} - 52px))`,
+    // Never under the host title bar (desktop app / PWA window chrome).
+    "--ii-am-floating-top": `clamp(calc(var(--app-interactive-safe-top, 0px) + 8px), calc(${VH} * ${y.toFixed(5)} - 22px), calc(${VH} - 52px))`,
     ...panel
   };
 }

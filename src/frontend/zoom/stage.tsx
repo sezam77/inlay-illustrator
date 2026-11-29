@@ -164,9 +164,12 @@ function CoordinateBoard({ rect, zoneTop, compact, board }: { rect: Rect; zoneTo
   const size = compact ? 44 : 40;
   const parked = board.markers.filter((m) => !m.center);
 
+  // Pointer and box are rendered px; `rect` / `zoneTop` are layout px (Lumiverse UI scale zooms <body>).
   const local = (event: PointerEvent) => {
-    const box = element.current!.getBoundingClientRect();
-    return { x: event.clientX - box.left, y: event.clientY - box.top };
+    const el = element.current!;
+    const box = el.getBoundingClientRect();
+    const scale = el.offsetWidth > 0 && box.width > 0 ? box.width / el.offsetWidth : 1;
+    return { x: (event.clientX - box.left) / scale, y: (event.clientY - box.top) / scale };
   };
   const onPointerDown = (marker: CoordinateMarker) => (event: PointerEvent) => {
     if (board.saving) return;

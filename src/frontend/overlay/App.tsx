@@ -40,6 +40,7 @@ import { discardWorkspaceDrafts, unsavedWorkspaceDrafts, useWorkspaceTabView } f
 import { SPLIT_MAX, SPLIT_MIN, WorkspaceUiContext, WorkspaceUiStore, useSourceUi, useWorkspaceUi, type TabView } from "./workspace-ui.js";
 import { AtelierStore, AtelierWorkspace, ATELIER_LABELS } from "./atelier/index.js";
 import { AtelierLauncherContext } from "./atelier/launcher.js";
+import { elementScale } from "../lib/ui-scale.js";
 import { CharxPickerGrid, CharxRail, CustomCharacterEditor, EDITOR_LABELS, RosterInfoPanel, RosterSidebar, ROSTER_LABELS } from "./roster/index.js";
 
 /** External navigation request (launchers may ask for a tab or a settings page, or for a roster character). */
@@ -565,7 +566,9 @@ function WidthResizer({ label, value, onChange }: { label: string; value: number
         element.setPointerCapture?.(event.pointerId);
         const startX = event.clientX;
         const start = value;
-        const move = (e: PointerEvent) => onChange(clamp(start + e.clientX - startX));
+        // Pointer deltas are rendered px; the width is layout px (Lumiverse UI scale).
+        const scale = elementScale(element.parentElement || element);
+        const move = (e: PointerEvent) => onChange(clamp(start + (e.clientX - startX) / scale));
         const up = () => {
           element.removeEventListener("pointermove", move);
           element.removeEventListener("pointerup", up);

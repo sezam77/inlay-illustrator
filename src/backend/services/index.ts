@@ -14,6 +14,7 @@ import { shareArtists } from "./shared-artists.js";
 import { shareCharacters } from "./shared-characters.js";
 import { createAtelierService } from "./atelier.js";
 import type { BackendServices, EventBus, SpindleHost } from "./types.js";
+import { createForkServices, llmHooks, wrapImageService } from "../fork/services.js";
 
 export * from "./types.js";
 export { createEventBus } from "./events.js";
@@ -41,8 +42,10 @@ export function createServices(host: SpindleHost, userId: string | undefined): B
   const storage = createStorageService(host, userId, { events, log });
   const loadConfig = () => storage.loadConfig();
   const imageBytes = createImageBytesService({ host, userId, storage, log });
-  const llm = createLlmService({ host, userId, loadConfig, log, getJson: (url, options) => imageBytes.getJson(url, options) });
-  const images = createImageService({ host, userId, loadConfig, log });
+  // Fork: prompt inspector, prompt rules, review gate, streaming profiles.
+  const fork = createForkServices({ storage, events, log });
+  const llm = createLlmService({ host, userId, loadConfig, log, getJson: (url, options) => imageBytes.getJson(url, options), fork: llmHooks(fork) });
+  const images = wrapImageService(createImageService({ host, userId, loadConfig, log }), fork);
   const sources = createSourcesService({ host, userId, imageBytes, storage, log });
   const decisions = createDecisionService(host, log, userId);
   shareArtists(host, userId, loadConfig);
@@ -50,7 +53,7 @@ export function createServices(host: SpindleHost, userId: string | undefined): B
   onDocument = characters.ensure;
   void characters.registerStored().catch(() => undefined);
   const atelier = createAtelierService({ storage, events, log });
-  return { host, userId, storage, llm, images, imageBytes, sources, events, log, decisions, atelier };
+  return { host, userId, storage, llm, images, imageBytes, sources, events, log, decisions, atelier, fork };
 }
 
 export interface ServicesRegistry {

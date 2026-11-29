@@ -506,4 +506,6 @@ export interface BackendServices {
   decisions: DecisionService;
   /** Maid Atelier store (`config/atelier.json`); absent in hand-built test services (see `atelierServiceOf`). */
   atelier?: import("./atelier.js").AtelierService;
+  /** Fork additions (inspector, prompt rules, review gate, streaming profiles); absent in hand-built test services. */
+  fork?: import("../fork/services.js").ForkServices;
 }

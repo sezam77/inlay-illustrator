@@ -297,7 +297,7 @@ export const CHAT_SIDE_CSS = String.raw`
   bottom: var(--ii-am-composer-inset, 66px);
   z-index: 9989;
   display: block;
-  width: min(380px, calc(100vw - 36px));
+  width: min(380px, calc(var(--app-scaled-viewport-width, 100vw) - 36px));
   pointer-events: none;
   font: 500 12px/1.35 var(--lumiverse-font-family, ui-sans-serif, system-ui, sans-serif);
   color: var(--ii-am-chat-fg);
@@ -308,7 +308,7 @@ export const CHAT_SIDE_CSS = String.raw`
 .ii-am-root .ii-am-chat-toast-stack {
   display: grid;
   min-width: 0;
-  max-height: calc(100vh - 140px);
+  max-height: calc(var(--app-scaled-viewport-height, 100dvh) - 140px);
   overflow-y: auto;
   overscroll-behavior: contain;
   scrollbar-width: none;
@@ -468,7 +468,7 @@ export const CHAT_SIDE_CSS = String.raw`
   display: flex;
   width: max-content;
   min-width: 0;
-  max-width: calc(100dvw - 84px);
+  max-width: calc(var(--app-scaled-viewport-width, 100vw) - 84px);
   min-height: 42px;
   flex-wrap: wrap;
   align-items: center;
@@ -553,8 +553,8 @@ export const CHAT_SIDE_CSS = String.raw`
   z-index: 4;
   display: grid;
   min-width: 132px;
-  max-width: min(220px, calc(100vw - 24px));
-  max-height: min(352px, calc(100vh - 120px));
+  max-width: min(220px, calc(var(--app-scaled-viewport-width, 100vw) - 24px));
+  max-height: min(352px, calc(var(--app-scaled-viewport-height, 100dvh) - 120px));
   overflow-y: auto;
   padding: 6px;
   border-radius: 8px;
@@ -594,7 +594,7 @@ export const CHAT_SIDE_CSS = String.raw`
   position: relative;
   inset: auto;
   width: max-content;
-  max-width: calc(100dvw - 16px);
+  max-width: calc(var(--app-scaled-viewport-width, 100vw) - 16px);
 }
 .ii-am-root .ii-am-chat-count[data-ii-floating-below="true"] .ii-am-chat-count__menu { top: calc(100% + 6px); bottom: auto; }
 .ii-am-root .ii-am-chat-count__generate,
@@ -605,9 +605,9 @@ export const CHAT_SIDE_CSS = String.raw`
 
 /* Runtime host corner (drawer launcher setting, data-ii-corner; none = bottom right). Top corners keep the toast stack
    below the toggle; left corners mirror it. The floating count toggle keeps its own position. */
-.ii-am-root.ii-am-chat-runtime-host[data-ii-corner^="top-"] { top: 18px; bottom: auto; }
+.ii-am-root.ii-am-chat-runtime-host[data-ii-corner^="top-"] { top: calc(var(--app-interactive-safe-top, 0px) + 18px); bottom: auto; }
 .ii-am-root.ii-am-chat-runtime-host[data-ii-corner$="-left"] { left: 18px; right: auto; }
-.ii-am-root.ii-am-chat-runtime-host[data-ii-corner^="top-"] .ii-am-chat-toast-stack { max-height: calc(100vh - var(--ii-am-composer-inset, 66px) - 86px); }
+.ii-am-root.ii-am-chat-runtime-host[data-ii-corner^="top-"] .ii-am-chat-toast-stack { max-height: calc(var(--app-scaled-viewport-height, 100dvh) - var(--ii-am-composer-inset, 66px) - 86px); }
 .ii-am-root.ii-am-chat-runtime-host[data-ii-corner$="-left"] .ii-am-chat-count:not([data-ii-floating="true"]) { justify-content: flex-start; }
 .ii-am-root.ii-am-chat-runtime-host[data-ii-corner$="-left"] .ii-am-chat-count:not([data-ii-floating="true"]) .ii-am-chat-count__panel { right: auto; left: 50px; }
 .ii-am-root.ii-am-chat-runtime-host[data-ii-corner^="top-"] .ii-am-chat-count:not([data-ii-floating="true"]) { z-index: 1; }
@@ -627,8 +627,8 @@ export const CHAT_SIDE_CSS = String.raw`
   pointer-events: auto;
 }
 .ii-am-root .ii-am-chat-error {
-  width: min(680px, calc(100vw - 36px));
-  max-height: min(76vh, 620px);
+  width: min(680px, calc(var(--app-scaled-viewport-width, 100vw) - 36px));
+  max-height: min(calc(var(--app-scaled-viewport-height, 100dvh) * 0.76), 620px);
   overflow: hidden;
   border: 1px solid rgba(239, 105, 112, .3);
   border-top: 3px solid rgba(215, 184, 111, .9);
@@ -647,7 +647,7 @@ export const CHAT_SIDE_CSS = String.raw`
 .ii-am-root .ii-am-chat-error__close:hover { background: rgba(255, 255, 255, .07); color: #fff7eb; }
 .ii-am-root .ii-am-chat-error__description { margin: 0 16px 10px; padding: 9px 11px; border-radius: 8px; background: rgba(239, 105, 112, .08); color: #ef9ca0; font-size: 12px; line-height: 1.5; }
 .ii-am-root .ii-am-chat-error__message {
-  max-height: min(48vh, 380px);
+  max-height: min(calc(var(--app-scaled-viewport-height, 100dvh) * 0.48), 380px);
   margin: 0 16px 16px;
   overflow: auto;
   padding: 12px;
@@ -663,10 +663,10 @@ export const CHAT_SIDE_CSS = String.raw`
   .ii-am-root.ii-am-chat-runtime-host { inset: auto 0 0 0; width: auto; }
   .ii-am-root .ii-am-chat-toast-stack {
     position: fixed;
-    top: calc(env(safe-area-inset-top, 0px) + 56px);
+    top: calc(var(--app-interactive-safe-top, env(safe-area-inset-top, 0px)) + 56px);
     right: max(12px, env(safe-area-inset-right, 0px));
     left: max(12px, env(safe-area-inset-left, 0px));
-    max-height: min(216px, calc(100dvh - 132px));
+    max-height: min(216px, calc(var(--app-scaled-viewport-height, 100dvh) - 132px));
     gap: 6px;
   }
   .ii-am-root .ii-am-chat-toast { min-height: 44px; }
@@ -674,7 +674,7 @@ export const CHAT_SIDE_CSS = String.raw`
   .ii-am-root .ii-am-chat-toast__actions { min-width: 44px; }
   .ii-am-root .ii-am-chat-toast__action { width: 44px; height: 44px; }
   .ii-am-root .ii-am-chat-count:not([data-ii-floating="true"]) { position: fixed; right: max(12px, env(safe-area-inset-right, 0px)); bottom: var(--ii-am-composer-inset, calc(64px + env(safe-area-inset-bottom, 0px))); display: grid; justify-items: end; }
-  .ii-am-root .ii-am-chat-count:not([data-ii-floating="true"]) .ii-am-chat-count__panel { top: auto; right: 0; bottom: calc(100% + 8px); max-width: calc(100dvw - max(12px, env(safe-area-inset-right, 0px)) - max(12px, env(safe-area-inset-left, 0px))); }
+  .ii-am-root .ii-am-chat-count:not([data-ii-floating="true"]) .ii-am-chat-count__panel { top: auto; right: 0; bottom: calc(100% + 8px); max-width: calc(var(--app-scaled-viewport-width, 100vw) - max(12px, env(safe-area-inset-right, 0px)) - max(12px, env(safe-area-inset-left, 0px))); }
   .ii-am-root .ii-am-chat-count__option { width: 44px; height: 40px; }
   .ii-am-root .ii-am-chat-count__step-button { width: 36px; height: 40px; }
   .ii-am-root .ii-am-chat-count__step-output { min-width: 28px; height: 40px; }
@@ -687,11 +687,11 @@ export const CHAT_SIDE_CSS = String.raw`
   .ii-am-root.ii-am-chat-runtime-host[data-ii-corner] { inset: auto 0 0 0; }
   .ii-am-root.ii-am-chat-runtime-host[data-ii-corner$="-left"] .ii-am-chat-count:not([data-ii-floating="true"]) { right: auto; left: max(12px, env(safe-area-inset-left, 0px)); justify-items: start; }
   .ii-am-root.ii-am-chat-runtime-host[data-ii-corner$="-left"] .ii-am-chat-count:not([data-ii-floating="true"]) .ii-am-chat-count__panel { right: auto; left: 0; }
-  .ii-am-root.ii-am-chat-runtime-host[data-ii-corner^="top-"] .ii-am-chat-count:not([data-ii-floating="true"]) { top: calc(env(safe-area-inset-top, 0px) + 56px); bottom: auto; }
+  .ii-am-root.ii-am-chat-runtime-host[data-ii-corner^="top-"] .ii-am-chat-count:not([data-ii-floating="true"]) { top: calc(var(--app-interactive-safe-top, env(safe-area-inset-top, 0px)) + 56px); bottom: auto; }
   .ii-am-root.ii-am-chat-runtime-host[data-ii-corner^="top-"] .ii-am-chat-count:not([data-ii-floating="true"]) .ii-am-chat-count__panel { top: calc(100% + 8px); bottom: auto; }
   /* Top corners: toasts below the toggle (and below the open panel, which wraps to two 40px rows here: 108 + 92 + 8). */
-  .ii-am-root.ii-am-chat-runtime-host[data-ii-corner^="top-"] .ii-am-chat-runtime[data-ii-count="true"] .ii-am-chat-toast-stack { top: calc(env(safe-area-inset-top, 0px) + 108px); max-height: min(216px, calc(100dvh - 184px)); }
-  .ii-am-root.ii-am-chat-runtime-host[data-ii-corner^="top-"] .ii-am-chat-runtime[data-ii-count="true"]:has(.ii-am-chat-count[data-ii-expanded="true"]) .ii-am-chat-toast-stack { top: calc(env(safe-area-inset-top, 0px) + 208px); }
+  .ii-am-root.ii-am-chat-runtime-host[data-ii-corner^="top-"] .ii-am-chat-runtime[data-ii-count="true"] .ii-am-chat-toast-stack { top: calc(var(--app-interactive-safe-top, env(safe-area-inset-top, 0px)) + 108px); max-height: min(216px, calc(var(--app-scaled-viewport-height, 100dvh) - 184px)); }
+  .ii-am-root.ii-am-chat-runtime-host[data-ii-corner^="top-"] .ii-am-chat-runtime[data-ii-count="true"]:has(.ii-am-chat-count[data-ii-expanded="true"]) .ii-am-chat-toast-stack { top: calc(var(--app-interactive-safe-top, env(safe-area-inset-top, 0px)) + 208px); }
 }
 @media (prefers-reduced-motion: reduce) {
   .ii-am-root .ii-am-chat-spinner,

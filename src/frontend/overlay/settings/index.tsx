@@ -9,6 +9,7 @@ import { ImageModelSettingsPage } from "./image-model.js";
 import { LogsPage } from "./logs.js";
 import { ModelSettingsPage } from "./model.js";
 import { SystemSettingsPage } from "./system.js";
+import { ForkDisplayPage, ForkInspectorPage, ForkPromptsPage, ForkStreamingPage } from "./fork.js";
 
 export type SettingsPageProps = {
   section: SettingsSection;
@@ -33,6 +34,14 @@ export function SettingsPage({ section }: SettingsPageProps) {
       return <SystemSettingsPage key={section} />;
     case "logs":
       return <LogsPage key={section} />;
+    case "fork-streaming":
+      return <ForkStreamingPage key={section} />;
+    case "fork-prompts":
+      return <ForkPromptsPage key={section} />;
+    case "fork-inspector":
+      return <ForkInspectorPage key={section} />;
+    case "fork-display":
+      return <ForkDisplayPage key={section} />;
     default:
       return null;
   }

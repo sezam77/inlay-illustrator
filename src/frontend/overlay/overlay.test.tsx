@@ -257,7 +257,7 @@ describe("overlay controller", () => {
     const controller = createOverlayController(fakeCtx({ calls: [], visible: [] }), { store: new FrontendStore(), app: testApp(), doc });
     controller.open({ settings: "system" });
     const items = [...doc.querySelectorAll("[data-settings-navigation-item]")].map((item) => item.getAttribute("data-settings-navigation-item"));
-    expect(items).toEqual(["analysis-profile", "charx", "all-charx", "model", "image-model", "system"]);
+    expect(items).toEqual(["analysis-profile", "charx", "all-charx", "model", "image-model", "system", "fork-streaming", "fork-prompts", "fork-inspector", "fork-display"]);
     expect(doc.querySelector('[aria-current="page"]')?.getAttribute("data-settings-navigation-item")).toBe("system");
     controller.destroy();
   });

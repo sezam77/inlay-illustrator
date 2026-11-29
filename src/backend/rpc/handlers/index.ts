@@ -12,14 +12,16 @@ import { coreHandlers } from "./core.js";
 import { chatHandlers } from "./chat.js";
 import { workspaceHandlers } from "./workspace.js";
 import { atelierHandlers } from "./atelier.js";
+import { forkHandlers } from "../../fork/index.js";
 
 export const HANDLER_GROUPS: Readonly<Record<string, HandlerGroup>> = Object.freeze({
   core: coreHandlers,
   chat: chatHandlers,
   workspace: workspaceHandlers,
   atelier: atelierHandlers,
+  fork: forkHandlers,
 });
 
 export function allHandlers(): HandlerGroup {
-  return { ...coreHandlers, ...chatHandlers, ...workspaceHandlers, ...atelierHandlers };
+  return { ...coreHandlers, ...chatHandlers, ...workspaceHandlers, ...atelierHandlers, ...forkHandlers };
 }

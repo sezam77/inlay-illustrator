@@ -18,6 +18,8 @@ import { answerFetchBridge } from "./frontend/fetch-bridge.js";
 import { createZoomViewer, type ZoomViewer } from "./frontend/zoom/index.js";
 import { watchConnection } from "./frontend/host-sync.js";
 import { isFetchBridgeRequest } from "./shared/contract/bridge.js";
+import { installForkChatSide } from "./frontend/fork/chat-side.js";
+import { installZoomPreference } from "./frontend/fork/display.js";
 
 /** Handles exposed to dev tools (preview page, tests). */
 export type FrontendHandles = { app: AppController; client: RpcClient; overlay: OverlayController; zoom: ZoomViewer };
@@ -89,6 +91,10 @@ export function setup(ctx: SpindleFrontendContext, options: SetupOptions = {}) {
 
   // The runtime host's bottom corners sit above the host composer, whatever its height.
   const composer = startComposerInset();
+
+  // Fork: interface size of the extension screens, image prompt review dialog + menu on streaming-mode images.
+  const removeZoomPreference = installZoomPreference();
+  const removeForkChatSide = installForkChatSide(app, { getActiveChatId: activeChatId });
 
   // Launcher 1: the drawer tab is a status panel with "Open" buttons.
   const tab = ctx.ui.registerDrawerTab(DRAWER_TAB_OPTIONS);
@@ -166,6 +172,8 @@ export function setup(ctx: SpindleFrontendContext, options: SetupOptions = {}) {
     unwatchConnection();
     unsubOverlayDrawer();
     composer.stop();
+    removeForkChatSide();
+    removeZoomPreference();
     removeChatSide();
     zoom.destroy();
     removeInputBarClick?.();

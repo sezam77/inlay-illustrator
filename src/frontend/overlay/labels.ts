@@ -48,7 +48,7 @@ export const WORKSPACE_TABS: Array<{ id: WorkspaceTab; label: string; mobileLabe
   { id: "persona", label: "Persona", mobileLabel: "Persona", returnLabel: "Back to persona", description: "Persona appearance and outfits." } // 페르소나 / 페르소나로 돌아가기
 ];
 
-export type SettingsSection = "analysis-profile" | "charx" | "all-charx" | "model" | "image-model" | "system" | "logs";
+export type SettingsSection = "analysis-profile" | "charx" | "all-charx" | "model" | "image-model" | "system" | "logs" | "fork-streaming" | "fork-prompts" | "fork-inspector" | "fork-display";
 
 /** Settings navigation (`yxt`/`bxt`, AssetMaid.pretty.js 145733-145752). Default item: "charx". */
 export const SETTINGS_GROUPS: Array<{ label: string; items: Array<{ id: SettingsSection; label: string; developerOnly?: boolean }> }> = [
@@ -66,6 +66,15 @@ export const SETTINGS_GROUPS: Array<{ label: string; items: Array<{ id: Settings
       { id: "model", label: "Model settings" }, // 모델설정
       { id: "image-model", label: "Image generation model settings" }, // 이미지 생성 모델 설정
       { id: "system", label: "System settings" } // 시스템설정
+    ]
+  },
+  {
+    label: "Fork",
+    items: [
+      { id: "fork-streaming", label: "Streaming mode" },
+      { id: "fork-prompts", label: "Prompt rules & review" },
+      { id: "fork-inspector", label: "Prompt inspector" },
+      { id: "fork-display", label: "Display" }
     ]
   },
   { label: "Developer", items: [{ id: "logs", label: "Run logs", developerOnly: true }] } // 실행 로그

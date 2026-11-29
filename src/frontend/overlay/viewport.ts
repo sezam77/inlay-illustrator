@@ -1,5 +1,6 @@
 import { useEffect, useState } from "preact/hooks";
 import { MOBILE_MEDIA_QUERY } from "./constants.js";
+import { cssUiScale, measureFixedFrame } from "../lib/ui-scale.js";
 
 /** True when the Lumiverse mobile rule (<=600px or coarse pointer) matches. */
 export function isMobileViewport(win: Pick<Window, "matchMedia"> | undefined = typeof window === "undefined" ? undefined : window): boolean {
@@ -32,7 +33,13 @@ export function keyboardInset(win: { innerHeight: number; visualViewport?: { hei
 
 /** Keeps `--ii-am-keyboard-inset` on `element` in sync with the visual viewport. */
 export function trackKeyboardInset(element: HTMLElement, win: Window): () => void {
-  const update = () => element.style.setProperty("--ii-am-keyboard-inset", `${keyboardInset(win)}px`);
+  // The inset is measured in rendered px but used as a length of `element`, which sits inside the zoomed body (UI scale)
+  // and zooms itself (interface size): divide by the measured combined scale.
+  const update = () => {
+    const inset = keyboardInset(win);
+    const scale = inset > 0 ? measureFixedFrame(element).scale : cssUiScale(element.ownerDocument);
+    element.style.setProperty("--ii-am-keyboard-inset", `${Math.round(inset / scale)}px`);
+  };
   update();
   const viewport = win.visualViewport;
   viewport?.addEventListener("resize", update);
