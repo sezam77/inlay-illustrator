@@ -5,6 +5,7 @@
 import { useEffect, useMemo, useState } from "preact/hooks";
 import {
   blankToSpace,
+  DEFAULT_OUTFIT,
   DEFAULT_STREAM_INSTRUCTION,
   STREAM_PLACEHOLDER,
   normalizeForkSettings,
@@ -14,6 +15,7 @@ import {
   type PromptRule,
   type PromptRuleMode,
   type StreamInjection,
+  type StreamOutfit,
   type StreamProfile,
   type StreamProfileScope,
   type StreamingSettings,
@@ -157,7 +159,7 @@ export function ForkStreamingPage() {
     <SettingsFrame section="fork-streaming" title="Streaming mode" actions={actions} banner={<ErrorBanner message={form.error} />} className="gap-6">
       <p class="text-xs leading-relaxed text-muted-foreground">
         Your roleplay model writes the image tags itself while it replies. At the start of a reply it writes a hidden profile for every new
-        character (<code>&lt;inlay-char name="…"&gt;appearance&lt;/inlay-char&gt;</code>). Where a picture fits it writes <code>{"{[Names] tags}"}</code>. Each
+        character (<code>&lt;inlay-char name="…"&gt;look&lt;/inlay-char&gt;</code>) and their outfits (<code>name="Mika.swimsuit"</code>). Where a picture fits it writes <code>{"{[Names] tags}"}</code>, with <code>Mika.swimsuit</code> for a character in a non-default outfit. Each
         finished tag goes to the image model at once, and the picture replaces the tag. Stopping the generation, swiping or regenerating cancels the images that aren't done.
       </p>
 
@@ -201,7 +203,7 @@ export function ForkStreamingPage() {
           <Field label="Prompt template" hint="{quality} · {rating} · {before} = count tags before the rating · {character_tags} = e.g. amiya (arknights) · {artist} · {appearance} · {characters} = per-character template · {after} = scene tags after the rating · {description} = sentences after the tags' period. Empty parts and extra commas are dropped.">
             <TextField value={s.composeTemplate} onInput={(e) => set({ composeTemplate: (e.currentTarget as HTMLInputElement).value })} aria-label="Prompt template" />
           </Field>
-          <Field label="One character" hint="{name} {tag} (character tag) {tags} (appearance); e.g. ({tag}, {tags}) to group each character.">
+          <Field label="One character" hint="{name} {tag} (character tag) {tags} (body) {outfit} (the outfit worn: Mika.swimsuit, else default); e.g. ({tag}, {tags}, {outfit}) to group each character. Without {outfit}, the outfit goes into {tags}.">
             <TextField value={s.characterTemplate} onInput={(e) => set({ characterTemplate: (e.currentTarget as HTMLInputElement).value })} aria-label="Character template" />
           </Field>
           <Field label="Artist tags"><TextArea rows={2} className="min-h-14" value={s.artistTags} onInput={(e) => set({ artistTags: (e.currentTarget as HTMLTextAreaElement).value })} aria-label="Artist tags" /></Field>
@@ -320,8 +322,9 @@ function useProfiles(): ProfilesState {
 function ProfilesSection({ scope }: { scope: ProfilesState }) {
   const update = (index: number, patch: Partial<StreamProfile>) =>
     scope.setProfiles(scope.profiles.map((p, i) => (i === index ? { ...p, ...patch, source: "user", updatedAt: new Date().toISOString() } : p)));
-  const add = () => scope.setProfiles([...scope.profiles, { name: "", aliases: [], tag: "", tags: "", source: "user", updatedAt: new Date().toISOString() }]);
+  const add = () => scope.setProfiles([...scope.profiles, { name: "", aliases: [], tag: "", tags: "", outfits: [{ name: DEFAULT_OUTFIT, tags: "" }], source: "user", updatedAt: new Date().toISOString() }]);
   const remove = (index: number) => scope.setProfiles(scope.profiles.filter((_, i) => i !== index));
+  const setOutfits = (index: number, edit: (outfits: StreamOutfit[]) => StreamOutfit[]) => update(index, { outfits: edit(scope.profiles[index]!.outfits) });
   return (
     <SectionCard
       title={`Character profiles${scope.scope ? ` · ${scope.scope.label}` : ""}`}
@@ -335,7 +338,8 @@ function ProfilesSection({ scope }: { scope: ProfilesState }) {
       <div class="grid gap-3 py-3">
         <p class="text-2xs leading-relaxed text-muted-foreground">
           The model writes these, and each chat has its own list. If you edit one, it's marked yours and the model can't overwrite it.
-          Names are matched to the names inside <code>[ ]</code> of a tag, case-insensitive, then by first name.
+          Names are matched to the names inside <code>[ ]</code> of a tag, case-insensitive, then by first name. <code>[Mika.swimsuit]</code> uses
+          her body tags plus the "swimsuit" outfit; <code>[Mika]</code> uses "default". Keep clothing out of the body tags, or it mixes with every outfit.
         </p>
         {!scope.scope ? <LoadingBox /> : !scope.profiles.length ? <p class="text-xs text-muted-foreground">No profiles yet. Open a chat. The model adds them as new characters appear.</p> : null}
         {scope.profiles.map((profile, index) => (
@@ -347,7 +351,17 @@ function ProfilesSection({ scope }: { scope: ProfilesState }) {
               <Badge tone={profile.source === "user" ? "primary" : "neutral"}>{profile.source === "user" ? "yours" : "model"}</Badge>
               <IconButton label="Delete profile" className="size-8" onClick={() => remove(index)}><TrashIcon className="size-3.5" /></IconButton>
             </div>
-            <TextArea rows={2} className="min-h-14" value={profile.tags} placeholder="Appearance tags" onInput={(e) => update(index, { tags: (e.currentTarget as HTMLTextAreaElement).value })} aria-label="Appearance tags" />
+            <TextArea rows={2} className="min-h-14" value={profile.tags} placeholder="Body tags (permanent look, no clothes)" onInput={(e) => update(index, { tags: (e.currentTarget as HTMLTextAreaElement).value })} aria-label="Body tags" />
+            {profile.outfits.map((outfit, o) => (
+              <div key={o} class="flex items-start gap-2">
+                <TextField className="h-8 w-32 shrink-0" value={outfit.name} placeholder="Outfit name" onInput={(e) => setOutfits(index, (list) => list.map((x, i) => (i === o ? { ...x, name: (e.currentTarget as HTMLInputElement).value } : x)))} aria-label="Outfit name" />
+                <TextArea rows={1} className="min-h-8 flex-1" value={outfit.tags} placeholder="Outfit tags (clothes and accessories)" onInput={(e) => setOutfits(index, (list) => list.map((x, i) => (i === o ? { ...x, tags: (e.currentTarget as HTMLTextAreaElement).value } : x)))} aria-label="Outfit tags" />
+                <IconButton label="Delete outfit" className="size-8" onClick={() => setOutfits(index, (list) => list.filter((_, i) => i !== o))}><TrashIcon className="size-3.5" /></IconButton>
+              </div>
+            ))}
+            <div>
+              <Button variant="ghost" size="sm" onClick={() => setOutfits(index, (list) => [...list, { name: list.some((x) => x.name.toLowerCase() === DEFAULT_OUTFIT) ? "" : DEFAULT_OUTFIT, tags: "" }])}>Add outfit</Button>
+            </div>
           </div>
         ))}
       </div>

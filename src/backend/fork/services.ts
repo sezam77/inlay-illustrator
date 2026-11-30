@@ -7,6 +7,7 @@ import {
   FORK_PROFILES_DIR,
   FORK_SETTINGS_PATH,
   normalizeForkSettings,
+  mergeModelProfiles,
   normalizeStreamProfiles,
   type ForkSettings,
   type ImageReviewDecision,
@@ -14,6 +15,7 @@ import {
   type InspectorEntry,
   type InspectorImageEntry,
   type InspectorLlmEntry,
+  type ModelProfileItem,
   type StreamProfile,
 } from "../../shared/contract/fork.js";
 import type { EventBus, ImageGenerateRequest, ImageGenerateResult, ImageService, LlmMessage, RunLog, StorageService } from "../services/types.js";
@@ -49,7 +51,7 @@ export interface ProfileStore {
   load(key: string): Promise<StreamProfile[]>;
   save(key: string, profiles: StreamProfile[]): Promise<StreamProfile[]>;
   /** Adds / updates LLM-written profiles (user-edited profiles are never overwritten by the model). */
-  upsertFromModel(key: string, items: Array<{ name: string; aliases: string[]; tag: string; tags: string }>): Promise<StreamProfile[]>;
+  upsertFromModel(key: string, items: ModelProfileItem[]): Promise<StreamProfile[]>;
 }
 
 export interface ForkServices {
@@ -177,22 +179,7 @@ export function createForkServices(deps: { storage: StorageService; events: Even
       return value;
     },
     async upsertFromModel(key, items) {
-      const now = new Date().toISOString();
-      const next = await storage.updateJson<unknown>(profilePath(key), [], (raw) => {
-        const list = normalizeStreamProfiles(raw);
-        for (const item of items) {
-          const name = item.name.trim();
-          if (!name || !item.tags.trim()) continue;
-          const idx = list.findIndex((p) => p.name.toLowerCase() === name.toLowerCase());
-          if (idx >= 0) {
-            if (list[idx]!.source === "user") continue;
-            list[idx] = { ...list[idx]!, tags: item.tags.trim(), tag: item.tag.trim() || list[idx]!.tag, aliases: item.aliases.length ? item.aliases : list[idx]!.aliases, updatedAt: now };
-          } else {
-            list.push({ name, aliases: item.aliases, tag: item.tag.trim(), tags: item.tags.trim(), source: "llm", updatedAt: now });
-          }
-        }
-        return list;
-      });
+      const next = await storage.updateJson<unknown>(profilePath(key), [], (raw) => mergeModelProfiles(normalizeStreamProfiles(raw), items));
       events.emit("fork.profiles.changed", { key });
       return normalizeStreamProfiles(next);
     },

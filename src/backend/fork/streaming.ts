@@ -11,7 +11,7 @@
  *   later are baked when they finish.
  * - Stop / swipe / regenerate / delete cancel unfinished images of that reply.
  */
-import { blankToSpace, normalizeStreamingSettings, profileScopeKey, STREAM_PLACEHOLDER, type StreamingSettings, type StreamProfile } from "../../shared/contract/fork.js";
+import { blankToSpace, mergeModelProfiles, normalizeStreamingSettings, profileScopeKey, STREAM_PLACEHOLDER, type ModelProfileItem, type StreamingSettings, type StreamProfile } from "../../shared/contract/fork.js";
 import { loadMessages, swipeContent, writeSwipeContent, type ChatMessageView } from "../pipeline/host-chat.js";
 import type { BackendServices, ImageGenerateRequest } from "../services/types.js";
 import type { ForkImageRequestExtras, ForkServices } from "./services.js";
@@ -67,6 +67,8 @@ interface GenState {
   /** The chat's persona name (POV: never drawn, never profiled). */
   userName: Promise<string>;
   profiles: StreamProfile[];
+  /** Profiles the model wrote in this reply (re-applied when the stored list arrives later). */
+  written: ModelProfileItem[];
   profilesReady: Promise<void>;
   settings: StreamingSettings;
   count: number;
@@ -204,6 +206,7 @@ export function createStreamingController(services: BackendServices): StreamingC
       scopeKey,
       userName: userNameFor(chatId),
       profiles: [],
+      written: [],
       profilesReady: Promise.resolve(),
       settings: s,
       count: 0,
@@ -216,9 +219,8 @@ export function createStreamingController(services: BackendServices): StreamingC
     gen.profilesReady = scopeKey
       .then((key) => fork.profiles.load(key))
       .then((list) => {
-        // Profiles written during this reply (already merged) win over the stored ones.
-        const names = new Set(gen.profiles.map((p) => p.name.toLowerCase()));
-        gen.profiles = [...gen.profiles, ...list.filter((p) => !names.has(p.name.toLowerCase()))];
+        // Profiles written during this reply win over the stored ones.
+        gen.profiles = mergeModelProfiles(list, gen.written);
       })
       .catch((error: unknown) => {
         warn(`Profiles unavailable: ${errorText(error)}`);
@@ -240,7 +242,7 @@ export function createStreamingController(services: BackendServices): StreamingC
   function scan(gen: GenState, text: string): void {
     // Profiles first: an image tag later in the same chunk must see them.
     const profiles = findProfiles(text);
-    const fresh = profiles.filter((p) => !gen.seenProfiles.has(p.name.toLowerCase()));
+    const fresh = profiles.filter((p) => !gen.seenProfiles.has(profileSeenKey(p)));
     if (fresh.length) void storeProfiles(gen, fresh);
     for (const tag of findImageTags(text)) {
       if (gen.seenTags.has(tag.key)) continue;
@@ -256,21 +258,17 @@ export function createStreamingController(services: BackendServices): StreamingC
 
   /** Merges profiles the model just wrote into this reply's set and stores them (the user's own profile is skipped). */
   function storeProfiles(gen: GenState, found: ReturnType<typeof findProfiles>): void {
-    for (const p of found) gen.seenProfiles.add(p.name.toLowerCase());
+    for (const p of found) gen.seenProfiles.add(profileSeenKey(p));
     // Set synchronously: a job started by the same scan waits for this merge.
     const work = gen.userName.then(async (userName) => {
       const fresh = userName ? found.filter((p) => !isUserName(p.name, userName)) : found;
       if (!fresh.length) return;
-      for (const p of fresh) {
-        const idx = gen.profiles.findIndex((q) => q.name.toLowerCase() === p.name.toLowerCase());
-        const entry: StreamProfile = { name: p.name, aliases: p.aliases, tag: p.tag, tags: p.tags, source: "llm", updatedAt: new Date().toISOString() };
-        if (idx >= 0) {
-          if (gen.profiles[idx]!.source !== "user") gen.profiles[idx] = entry;
-        } else gen.profiles.push(entry);
-      }
+      const items: ModelProfileItem[] = fresh.map((p) => ({ name: p.name, aliases: p.aliases, tag: p.tag, tags: p.tags, outfit: p.outfit }));
+      gen.written.push(...items);
+      gen.profiles = mergeModelProfiles(gen.profiles, items);
       try {
-        await fork.profiles.upsertFromModel(await gen.scopeKey, fresh.map((p) => ({ name: p.name, aliases: p.aliases, tag: p.tag, tags: p.tags })));
-        info(`Stored ${fresh.length} character profile(s): ${fresh.map((p) => p.name).join(", ")}`);
+        await fork.profiles.upsertFromModel(await gen.scopeKey, items);
+        info(`Stored ${fresh.length} character profile(s): ${fresh.map((p) => (p.outfit ? `${p.name}.${p.outfit}` : p.name)).join(", ")}`);
       } catch (error) {
         warn(`Could not store profiles: ${errorText(error)}`);
       }
@@ -279,6 +277,10 @@ export function createStreamingController(services: BackendServices): StreamingC
       () => undefined,
       () => undefined,
     );
+  }
+
+  function profileSeenKey(p: { name: string; outfit: string }): string {
+    return `${p.name} ${p.outfit}`.toLowerCase();
   }
 
   function startJob(gen: GenState, tag: ImageTagMatch, itemIndex?: number): StreamJob {

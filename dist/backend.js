@@ -5270,7 +5270,7 @@ Known characters (already stored, do not describe again): {{known_characters}}
   c. each visible character's expression, gaze, pose and action (smile, blush, looking at viewer, sitting, holding phone, reaching towards viewer, ...), and clothing changes.
 - Tags only: no names and no sentences anywhere in the tags. Write "sleeve grab", not "she grabs my sleeve". Never repeat appearance tags; they are inserted automatically.
 - At most {{max_images}} illustrations per reply. Never mention profiles, tags or illustrations in the story text.`;
-var DEFAULT_STREAM_INSTRUCTION = `[Illustration directives]
+var LEGACY_STREAM_INSTRUCTION_V3 = `[Illustration directives]
 You can place illustrations inside your reply. An anime image model that understands Danbooru tags renders them; the reader only sees the finished picture, never these tags.
 
 Point of view: every illustration shows what {{user}} sees, through {{user}}'s own eyes. {{user}} is the camera, not a character: never write a profile for {{user}}, never put {{user}} inside [ ], never describe {{user}}'s looks. If part of {{user}}'s body is in frame, tag only that part (pov hands, holding hands, ...).
@@ -5293,7 +5293,34 @@ Known characters (already stored, do not describe again): {{known_characters}}
   c. each visible character's expression, gaze, pose and action (smile, blush, looking at viewer, sitting, holding phone, reaching towards viewer, ...), and clothing changes.
 - Tags only: no names and no sentences anywhere in the tags. Write "sleeve grab", not "she grabs my sleeve". Never repeat appearance or character tags; they are inserted automatically.
 - At most {{max_images}} illustrations per reply. Never mention profiles, tags or illustrations in the story text.`;
+var DEFAULT_STREAM_INSTRUCTION = `[Illustration directives]
+You can place illustrations inside your reply. An anime image model that understands Danbooru tags renders them; the reader only sees the finished picture, never these tags.
+
+Point of view: every illustration shows what {{user}} sees, through {{user}}'s own eyes. {{user}} is the camera, not a character: never write a profile for {{user}}, never put {{user}} inside [ ], never describe {{user}}'s looks. If part of {{user}}'s body is in frame, tag only that part (pov hands, holding hands, ...).
+
+1. Character profiles. At the very start of your reply, for every character who will appear in an illustration and is NOT in the known list below, write two hidden profiles, their look and their usual outfit:
+<inlay-char name="Name" tag="character tag">body tags</inlay-char>
+<inlay-char name="Name.default">outfit tags</inlay-char>
+- tag: only for a character from an existing anime, game, manga or other franchise: their Danbooru character tag, lowercase, normally the name followed by the franchise in parentheses, e.g. tag="ichika (blue archive)". Leave tag out for original characters.
+- Body tags: Danbooru tags, comma-separated, permanent look only, 6 to 12 tags. First the count tag (1girl, 1boy or 1other), then hair colour, length and style, eye colour, distinctive features (halo, horns, wings, ...), body type. No clothing.
+- Outfit tags: only clothes and accessories, 4 to 10 tags.
+- When a character changes into an outfit that is not among their known outfits (swimsuit, pajamas, yukata, ...), write it before the illustration that shows it: <inlay-char name="Name.swimsuit">outfit tags</inlay-char>. Outfit names are one lowercase word.
+- No pose, expression, action, place or anything else that belongs to a scene.
+Known characters and their outfits (already stored, do not describe again): {{known_characters}}
+
+2. Illustrations. At a moment worth showing, on its own line, write:
+{[Name1, Name2.outfit] count tags, rating, scene tags}
+- Inside [ ]: the profiled characters visible in the picture, comma-separated. Add .outfit to a name for what they wear right now, e.g. [Ichika.swimsuit, Asuna]; a name without .outfit wears their default outfit. Use [] when no character is visible (scenery).
+- First the count tags of the visible characters (1girl, 2girls, 1boy, solo, ...). {{user}} is never counted.
+- Then exactly one rating tag from: {{rating_tags}}.
+- Then the scene, as Danbooru tags, in this order:
+  a. camera: pov, framing (close-up, upper body, cowboy shot, full body, wide shot), angle (from above, from below, dutch angle) when it matters;
+  b. background: indoors or outdoors, the exact place (classroom, cafe, alley, bedroom, city street, ...), at least four concrete things in it (brick wall, window, desk, trees, crowd, neon lights, ...), time of day, weather, lighting (sunlight, backlighting, dim lighting, sunset, ...);
+  c. each visible character's expression, gaze, pose and action (smile, blush, looking at viewer, sitting, holding phone, reaching towards viewer, ...), and the state of their clothes (wet clothes, open jacket, ...).
+- Tags only: no names and no sentences anywhere in the tags. Write "sleeve grab", not "she grabs my sleeve". Never repeat body, outfit or character tags; they are inserted automatically.
+- At most {{max_images}} illustrations per reply. Never mention profiles, tags or illustrations in the story text.`;
 var DEFAULT_COMPOSE_TEMPLATE = "{quality}, {rating}, {before}, {character_tags}, {artist}, {appearance}, {after}. {description}";
+var LEGACY_CHARACTER_TEMPLATES = ["{tags}", "{tag}, {tags}"];
 var LEGACY_COMPOSE_TEMPLATE = "{quality}, {before}, {rating}, {artist}, {characters}, {after}";
 function defaultStreamingSettings() {
   return {
@@ -5304,7 +5331,7 @@ function defaultStreamingSettings() {
     knownWithTags: false,
     ratingTags: "general, sensitive, questionable, explicit, sfw, nsfw, safe",
     composeTemplate: DEFAULT_COMPOSE_TEMPLATE,
-    characterTemplate: "{tag}, {tags}",
+    characterTemplate: "{tag}, {tags}, {outfit}",
     artistTags: "",
     qualityTags: "",
     negativePrompt: "",
@@ -5352,7 +5379,7 @@ function normalizePromptRule(value, index = 0) {
 function isLegacyInstruction(value) {
   const v = value.replace(/\r\n?/gu, `
 `).trim();
-  return v === LEGACY_STREAM_INSTRUCTION || v === LEGACY_STREAM_INSTRUCTION_V2;
+  return v === LEGACY_STREAM_INSTRUCTION || v === LEGACY_STREAM_INSTRUCTION_V2 || v === LEGACY_STREAM_INSTRUCTION_V3;
 }
 function normalizeStreamingSettings(value) {
   const d = defaultStreamingSettings();
@@ -5365,7 +5392,7 @@ function normalizeStreamingSettings(value) {
     knownWithTags: bool2(s.knownWithTags, d.knownWithTags),
     ratingTags: typeof s.ratingTags === "string" ? s.ratingTags : d.ratingTags,
     composeTemplate: text3(s.composeTemplate).trim() && text3(s.composeTemplate).trim() !== LEGACY_COMPOSE_TEMPLATE ? text3(s.composeTemplate) : d.composeTemplate,
-    characterTemplate: text3(s.characterTemplate).trim() && text3(s.characterTemplate).trim() !== "{tags}" ? text3(s.characterTemplate) : d.characterTemplate,
+    characterTemplate: text3(s.characterTemplate).trim() && !LEGACY_CHARACTER_TEMPLATES.includes(text3(s.characterTemplate).trim()) ? text3(s.characterTemplate) : d.characterTemplate,
     artistTags: text3(s.artistTags),
     qualityTags: text3(s.qualityTags),
     negativePrompt: text3(s.negativePrompt),
@@ -5391,6 +5418,72 @@ function normalizeForkSettings(value) {
     streaming: normalizeStreamingSettings(s.streaming)
   };
 }
+var DEFAULT_OUTFIT = "default";
+function outfitKey(name) {
+  return trimBlank(name).toLowerCase().replace(new RegExp(`[${BLANK_CHARS}_-]+`, "gu"), "");
+}
+var OUTFIT_SUFFIX = new RegExp(`^(.+?)\\.([^.${BLANK_CHARS}][^.]*)$`, "u");
+function splitOutfitName(raw) {
+  const value = trimBlank(raw);
+  const m = OUTFIT_SUFFIX.exec(value);
+  if (!m)
+    return { name: value, outfit: "" };
+  const name = trimBlank(m[1]);
+  const outfit = trimBlank(m[2]);
+  return name && outfit ? { name, outfit } : { name: value, outfit: "" };
+}
+function findProfileOutfit(profile, name) {
+  const key = outfitKey(name);
+  return key ? profile.outfits.find((o) => outfitKey(o.name) === key) ?? null : null;
+}
+function mergeModelProfiles(list, items, now = new Date().toISOString()) {
+  const out = list.map((p) => ({ ...p, outfits: [...p.outfits] }));
+  for (const item of items) {
+    const name = trimBlank(item.name);
+    const tags = trimBlank(item.tags);
+    if (!name || !tags)
+      continue;
+    let idx = out.findIndex((p) => p.name.toLowerCase() === name.toLowerCase());
+    if (!item.outfit) {
+      if (idx < 0) {
+        out.push({ name, aliases: item.aliases, tag: trimBlank(item.tag), tags, outfits: [], source: "llm", updatedAt: now });
+        continue;
+      }
+      const old = out[idx];
+      if (old.source === "user")
+        continue;
+      out[idx] = { ...old, tags, tag: trimBlank(item.tag) || old.tag, aliases: item.aliases.length ? item.aliases : old.aliases, updatedAt: now };
+      continue;
+    }
+    if (idx < 0) {
+      out.push({ name, aliases: [], tag: trimBlank(item.tag), tags: "", outfits: [], source: "llm", updatedAt: now });
+      idx = out.length - 1;
+    }
+    const base = out[idx];
+    const existing = findProfileOutfit(base, item.outfit);
+    if (existing && base.source === "user")
+      continue;
+    const outfits = existing ? base.outfits.map((o) => o === existing ? { ...o, tags } : o) : [...base.outfits, { name: trimBlank(item.outfit), tags }];
+    out[idx] = { ...base, outfits, tag: base.tag || (base.source === "user" ? "" : trimBlank(item.tag)), updatedAt: now };
+  }
+  return out;
+}
+function normalizeOutfits(value) {
+  if (!Array.isArray(value))
+    return [];
+  const out = [];
+  const seen = new Set;
+  for (const item of value) {
+    const r = rec2(item);
+    const name = text3(r.name).trim();
+    const key = outfitKey(name);
+    if (!key || seen.has(key))
+      continue;
+    seen.add(key);
+    out.push({ name, tags: text3(r.tags).trim() });
+  }
+  return out.slice(0, 40);
+}
 function normalizeStreamProfile(value) {
   const r = rec2(value);
   const name = text3(r.name).trim();
@@ -5401,6 +5494,7 @@ function normalizeStreamProfile(value) {
     aliases: Array.isArray(r.aliases) ? r.aliases.map((a) => text3(a).trim()).filter(Boolean).slice(0, 20) : [],
     tag: text3(r.tag).trim(),
     tags: text3(r.tags).trim(),
+    outfits: normalizeOutfits(r.outfits),
     source: r.source === "user" ? "user" : "llm",
     updatedAt: text3(r.updatedAt) || new Date(0).toISOString()
   };
@@ -59200,6 +59294,8 @@ function findProfiles(text6) {
         aliases = value.split(",").map(trimBlank).filter(Boolean);
     }
     const tags = cleanTagText(m[2]);
+    const split = splitOutfitName(name);
+    name = split.name;
     const paren = /^(.+?)\s*\(([^()]+)\)$/u.exec(name);
     if (paren) {
       if (!tag)
@@ -59207,7 +59303,7 @@ function findProfiles(text6) {
       name = trimBlank(paren[1]);
     }
     if (name && tags)
-      out.push({ start: m.index, end: m.index + m[0].length, name, aliases, tag: trimBlank(tag).replace(BLANK_RUN, " "), tags });
+      out.push({ start: m.index, end: m.index + m[0].length, name, aliases, tag: trimBlank(tag).replace(BLANK_RUN, " "), tags, outfit: split.outfit });
   }
   return out;
 }
@@ -59269,6 +59365,21 @@ function findProfile(name, profiles) {
   const first = n.split(" ")[0];
   return profiles.find((p) => matchKey(p.name).split(" ")[0] === first || p.aliases.some((a) => matchKey(a) === first)) ?? null;
 }
+function resolveCharacter(raw, profiles) {
+  const split = splitOutfitName(raw);
+  const byBase = split.outfit ? findProfile(split.name, profiles) : null;
+  const byFull = !byBase || matchKey(byBase.name) !== matchKey(split.name) ? exactProfile(raw, profiles) : null;
+  const profile = byFull ?? byBase ?? findProfile(raw, profiles);
+  const outfit = profile && !byFull ? split.outfit : "";
+  if (!profile)
+    return { profile: null, outfit, outfitTags: "", unknownOutfit: false };
+  const worn = outfit ? findProfileOutfit(profile, outfit) : findProfileOutfit(profile, DEFAULT_OUTFIT);
+  return { profile, outfit, outfitTags: worn?.tags ?? "", unknownOutfit: !!outfit && !worn };
+}
+function exactProfile(name, profiles) {
+  const n = matchKey(name);
+  return n ? profiles.find((p) => matchKey(p.name) === n || p.aliases.some((a) => matchKey(a) === n)) ?? null : null;
+}
 function isUserName(name, userName) {
   const n = matchKey(name);
   const u = matchKey(userName);
@@ -59313,20 +59424,24 @@ function composeStreamPrompt(tag, settings, profiles, options = {}) {
   const characterParts = [];
   const characterTags = [];
   const appearances = [];
+  const outfitSlot = settings.characterTemplate.includes("{outfit}");
   for (const name of tag.names) {
-    if (options.userName && isUserName(name, options.userName))
+    if (options.userName && (isUserName(name, options.userName) || isUserName(splitOutfitName(name).name, options.userName)))
       continue;
-    const profile = findProfile(name, profiles);
-    if (!profile || !profile.tags && !profile.tag) {
+    const { profile, outfitTags, unknownOutfit } = resolveCharacter(name, profiles);
+    if (!profile || !profile.tags && !profile.tag && !outfitTags) {
       missing.push(name);
       continue;
     }
-    const look = sceneCounts ? withoutCountTags(profile.tags) : profile.tags;
+    if (unknownOutfit)
+      missing.push(name);
+    const body = sceneCounts ? withoutCountTags(profile.tags) : profile.tags;
+    const look = joinCsv([body, outfitTags].filter(Boolean));
     if (profile.tag)
       characterTags.push(profile.tag);
     if (look)
       appearances.push(look);
-    characterParts.push(settings.characterTemplate.replace(/\{name\}/gu, profile.name).replace(/\{tag\}/gu, profile.tag).replace(/\{tags\}/gu, look));
+    characterParts.push(settings.characterTemplate.replace(/\{name\}/gu, profile.name).replace(/\{tag\}/gu, profile.tag).replace(/\{tags\}/gu, outfitSlot ? body : look).replace(/\{outfit\}/gu, outfitTags));
   }
   const parts = {
     quality: settings.qualityTags.trim(),
@@ -59425,7 +59540,12 @@ function bakedStreamBlocks(text6) {
 }
 function renderInstruction(settings, profiles, userName = "") {
   const shown = userName ? profiles.filter((p) => !isUserName(p.name, userName)) : profiles;
-  const known = shown.length ? shown.map((p) => settings.knownWithTags && (p.tags || p.tag) ? `${p.name} (${[p.tag, p.tags].filter(Boolean).join(", ")})` : p.name).join(settings.knownWithTags ? "; " : ", ") : "none yet";
+  const withOutfits = shown.some((p) => p.outfits.length);
+  const known = shown.length ? shown.map((p) => {
+    const look = settings.knownWithTags && (p.tags || p.tag) ? ` (${[p.tag, p.tags].filter(Boolean).join(", ")})` : "";
+    const outfits = p.outfits.length ? ` [outfits: ${p.outfits.map((o) => settings.knownWithTags && o.tags ? `${o.name}: ${o.tags}` : o.name).join(settings.knownWithTags ? "; " : ", ")}]` : "";
+    return `${p.name}${look}${outfits}`;
+  }).join(settings.knownWithTags || withOutfits ? "; " : ", ") : "none yet";
   const ratings = splitCsv(settings.ratingTags).join(", ") || "sfw, nsfw";
   return settings.instruction.replace(/\{\{known_characters\}\}/gu, known).replace(/\{\{rating_tags\}\}/gu, ratings).replace(/\{\{max_images\}\}/gu, String(settings.maxImagesPerReply)).replace(/\{\{user\}\}/giu, userName || "the user");
 }
@@ -59529,6 +59649,7 @@ function createStreamingController(services2) {
       scopeKey,
       userName: userNameFor(chatId),
       profiles: [],
+      written: [],
       profilesReady: Promise.resolve(),
       settings: s3,
       count: 0,
@@ -59539,8 +59660,7 @@ function createStreamingController(services2) {
       startedAt: Date.now()
     };
     gen.profilesReady = scopeKey.then((key) => fork2.profiles.load(key)).then((list) => {
-      const names = new Set(gen.profiles.map((p) => p.name.toLowerCase()));
-      gen.profiles = [...gen.profiles, ...list.filter((p) => !names.has(p.name.toLowerCase()))];
+      gen.profiles = mergeModelProfiles(list, gen.written);
     }).catch((error) => {
       warn(`Profiles unavailable: ${errorText(error)}`);
     });
@@ -59557,7 +59677,7 @@ function createStreamingController(services2) {
   }
   function scan(gen, text6) {
     const profiles = findProfiles(text6);
-    const fresh = profiles.filter((p) => !gen.seenProfiles.has(p.name.toLowerCase()));
+    const fresh = profiles.filter((p) => !gen.seenProfiles.has(profileSeenKey(p)));
     if (fresh.length)
       storeProfiles(gen, fresh);
     for (const tag of findImageTags(text6)) {
@@ -59574,23 +59694,17 @@ function createStreamingController(services2) {
   }
   function storeProfiles(gen, found) {
     for (const p of found)
-      gen.seenProfiles.add(p.name.toLowerCase());
+      gen.seenProfiles.add(profileSeenKey(p));
     const work = gen.userName.then(async (userName) => {
       const fresh = userName ? found.filter((p) => !isUserName(p.name, userName)) : found;
       if (!fresh.length)
         return;
-      for (const p of fresh) {
-        const idx = gen.profiles.findIndex((q) => q.name.toLowerCase() === p.name.toLowerCase());
-        const entry = { name: p.name, aliases: p.aliases, tag: p.tag, tags: p.tags, source: "llm", updatedAt: new Date().toISOString() };
-        if (idx >= 0) {
-          if (gen.profiles[idx].source !== "user")
-            gen.profiles[idx] = entry;
-        } else
-          gen.profiles.push(entry);
-      }
+      const items = fresh.map((p) => ({ name: p.name, aliases: p.aliases, tag: p.tag, tags: p.tags, outfit: p.outfit }));
+      gen.written.push(...items);
+      gen.profiles = mergeModelProfiles(gen.profiles, items);
       try {
-        await fork2.profiles.upsertFromModel(await gen.scopeKey, fresh.map((p) => ({ name: p.name, aliases: p.aliases, tag: p.tag, tags: p.tags })));
-        info(`Stored ${fresh.length} character profile(s): ${fresh.map((p) => p.name).join(", ")}`);
+        await fork2.profiles.upsertFromModel(await gen.scopeKey, items);
+        info(`Stored ${fresh.length} character profile(s): ${fresh.map((p) => p.outfit ? `${p.name}.${p.outfit}` : p.name).join(", ")}`);
       } catch (error) {
         warn(`Could not store profiles: ${errorText(error)}`);
       }
@@ -59600,6 +59714,9 @@ function createStreamingController(services2) {
     }, () => {
       return;
     });
+  }
+  function profileSeenKey(p) {
+    return `${p.name}\x00${p.outfit}`.toLowerCase();
   }
   function startJob(gen, tag, itemIndex) {
     const map = chatJobs(gen.chatId);
@@ -62492,24 +62609,7 @@ function createForkServices(deps) {
       return value;
     },
     async upsertFromModel(key, items) {
-      const now = new Date().toISOString();
-      const next = await storage3.updateJson(profilePath(key), [], (raw) => {
-        const list = normalizeStreamProfiles(raw);
-        for (const item of items) {
-          const name = item.name.trim();
-          if (!name || !item.tags.trim())
-            continue;
-          const idx = list.findIndex((p) => p.name.toLowerCase() === name.toLowerCase());
-          if (idx >= 0) {
-            if (list[idx].source === "user")
-              continue;
-            list[idx] = { ...list[idx], tags: item.tags.trim(), tag: item.tag.trim() || list[idx].tag, aliases: item.aliases.length ? item.aliases : list[idx].aliases, updatedAt: now };
-          } else {
-            list.push({ name, aliases: item.aliases, tag: item.tag.trim(), tags: item.tags.trim(), source: "llm", updatedAt: now });
-          }
-        }
-        return list;
-      });
+      const next = await storage3.updateJson(profilePath(key), [], (raw) => mergeModelProfiles(normalizeStreamProfiles(raw), items));
       events.emit("fork.profiles.changed", { key });
       return normalizeStreamProfiles(next);
     }

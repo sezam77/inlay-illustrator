@@ -2,14 +2,15 @@
  * Streaming mode markup (pure, no host calls).
  *
  * The roleplay model writes:
- *   <inlay-char name="Asuna">1girl, long orange hair, brown eyes, ...</inlay-char>   hidden character profile
- *   {[Ichika, Asuna] 2girls, sensitive, sitting, cafe, smile, ...}                  illustration tag
+ *   <inlay-char name="Asuna">1girl, long orange hair, brown eyes, ...</inlay-char>   hidden character profile (body)
+ *   <inlay-char name="Asuna.swimsuit">white bikini, ...</inlay-char>                   one of her outfits ("default" = usual)
+ *   {[Ichika, Asuna.swimsuit] 2girls, sensitive, sitting, beach, smile, ...}          illustration tag
  *
  * The extension composes the image prompt (rating tag splits the model's tags; artist + appearances go after it),
  * renders placeholders / images over the tags while the message streams, and finally bakes image blocks into the
  * stored message. Block markers deliberately avoid "inlay-illustrator" so the upstream strip never touches them.
  */
-import { BLANK_CHARS, trimBlank, type StreamingSettings, type StreamProfile } from "../../shared/contract/fork.js";
+import { BLANK_CHARS, DEFAULT_OUTFIT, findProfileOutfit, splitOutfitName, trimBlank, type StreamingSettings, type StreamProfile } from "../../shared/contract/fork.js";
 
 const BLANK_RUN = new RegExp(`[${BLANK_CHARS}]+`, "gu");
 
@@ -42,6 +43,8 @@ export interface ProfileMatch {
   /** Danbooru character tag ("ichika (blue archive)"); "" for original characters. */
   tag: string;
   tags: string;
+  /** `name="Asuna.swimsuit"`: "swimsuit" (the tags are that outfit); "" for the character's own profile. */
+  outfit: string;
 }
 
 export function tagKey(raw: string): string {
@@ -95,13 +98,15 @@ export function findProfiles(text: string): ProfileMatch[] {
       else aliases = value.split(",").map(trimBlank).filter(Boolean);
     }
     const tags = cleanTagText(m[2]!);
+    const split = splitOutfitName(name);
+    name = split.name;
     // name="Ichika (Blue Archive)": the name is "Ichika", the parenthesised form is the character tag.
     const paren = /^(.+?)\s*\(([^()]+)\)$/u.exec(name);
     if (paren) {
       if (!tag) tag = name.toLowerCase();
       name = trimBlank(paren[1]!);
     }
-    if (name && tags) out.push({ start: m.index, end: m.index + m[0].length, name, aliases, tag: trimBlank(tag).replace(BLANK_RUN, " "), tags });
+    if (name && tags) out.push({ start: m.index, end: m.index + m[0].length, name, aliases, tag: trimBlank(tag).replace(BLANK_RUN, " "), tags, outfit: split.outfit });
   }
   return out;
 }
@@ -169,6 +174,33 @@ export function findProfile(name: string, profiles: readonly StreamProfile[]): S
   if (exact) return exact;
   const first = n.split(" ")[0]!;
   return profiles.find((p) => matchKey(p.name).split(" ")[0] === first || p.aliases.some((a) => matchKey(a) === first)) ?? null;
+}
+
+export interface ResolvedCharacter {
+  profile: StreamProfile | null;
+  /** Outfit asked for by the tag ("Mika.swimsuit" → "swimsuit"); "" = the default outfit. */
+  outfit: string;
+  /** Tags of the outfit worn (the asked one, else "default"); "" when there is none. */
+  outfitTags: string;
+  /** The tag asked for an outfit the profile doesn't have. */
+  unknownOutfit: boolean;
+}
+
+/** A name from `[ ]` → profile and outfit. A full-name match wins, so names with a dot ("St.Louis") still work. */
+export function resolveCharacter(raw: string, profiles: readonly StreamProfile[]): ResolvedCharacter {
+  const split = splitOutfitName(raw);
+  const byBase = split.outfit ? findProfile(split.name, profiles) : null;
+  const byFull = !byBase || matchKey(byBase.name) !== matchKey(split.name) ? exactProfile(raw, profiles) : null;
+  const profile = byFull ?? byBase ?? findProfile(raw, profiles);
+  const outfit = profile && !byFull ? split.outfit : "";
+  if (!profile) return { profile: null, outfit, outfitTags: "", unknownOutfit: false };
+  const worn = outfit ? findProfileOutfit(profile, outfit) : findProfileOutfit(profile, DEFAULT_OUTFIT);
+  return { profile, outfit, outfitTags: worn?.tags ?? "", unknownOutfit: !!outfit && !worn };
+}
+
+function exactProfile(name: string, profiles: readonly StreamProfile[]): StreamProfile | null {
+  const n = matchKey(name);
+  return n ? profiles.find((p) => matchKey(p.name) === n || p.aliases.some((a) => matchKey(a) === n)) ?? null : null;
 }
 
 /** Whether a name means the user (persona): same name, or same first word. */
@@ -240,22 +272,27 @@ export function composeStreamPrompt(
   const characterParts: string[] = [];
   const characterTags: string[] = [];
   const appearances: string[] = [];
+  const outfitSlot = settings.characterTemplate.includes("{outfit}");
   for (const name of tag.names) {
     // POV: the user is the camera; their appearance never goes into the picture.
-    if (options.userName && isUserName(name, options.userName)) continue;
-    const profile = findProfile(name, profiles);
-    if (!profile || (!profile.tags && !profile.tag)) {
+    if (options.userName && (isUserName(name, options.userName) || isUserName(splitOutfitName(name).name, options.userName))) continue;
+    const { profile, outfitTags, unknownOutfit } = resolveCharacter(name, profiles);
+    if (!profile || (!profile.tags && !profile.tag && !outfitTags)) {
       missing.push(name);
       continue;
     }
-    const look = sceneCounts ? withoutCountTags(profile.tags) : profile.tags;
+    // An outfit the profile doesn't have yet: body only (no wrong clothes), and it's reported.
+    if (unknownOutfit) missing.push(name);
+    const body = sceneCounts ? withoutCountTags(profile.tags) : profile.tags;
+    const look = joinCsv([body, outfitTags].filter(Boolean));
     if (profile.tag) characterTags.push(profile.tag);
     if (look) appearances.push(look);
     characterParts.push(
       settings.characterTemplate
         .replace(/\{name\}/gu, profile.name)
         .replace(/\{tag\}/gu, profile.tag)
-        .replace(/\{tags\}/gu, look),
+        .replace(/\{tags\}/gu, outfitSlot ? body : look)
+        .replace(/\{outfit\}/gu, outfitTags),
     );
   }
   const parts: Record<ComposePart, string> = {
@@ -408,8 +445,17 @@ export function bakedStreamBlocks(text: string): Array<{ start: number; end: num
 /** Instruction text for the roleplay model. */
 export function renderInstruction(settings: StreamingSettings, profiles: readonly StreamProfile[], userName = ""): string {
   const shown = userName ? profiles.filter((p) => !isUserName(p.name, userName)) : profiles;
+  const withOutfits = shown.some((p) => p.outfits.length);
   const known = shown.length
-    ? shown.map((p) => (settings.knownWithTags && (p.tags || p.tag) ? `${p.name} (${[p.tag, p.tags].filter(Boolean).join(", ")})` : p.name)).join(settings.knownWithTags ? "; " : ", ")
+    ? shown
+        .map((p) => {
+          const look = settings.knownWithTags && (p.tags || p.tag) ? ` (${[p.tag, p.tags].filter(Boolean).join(", ")})` : "";
+          const outfits = p.outfits.length
+            ? ` [outfits: ${p.outfits.map((o) => (settings.knownWithTags && o.tags ? `${o.name}: ${o.tags}` : o.name)).join(settings.knownWithTags ? "; " : ", ")}]`
+            : "";
+          return `${p.name}${look}${outfits}`;
+        })
+        .join(settings.knownWithTags || withOutfits ? "; " : ", ")
     : "none yet";
   const ratings = splitCsv(settings.ratingTags).join(", ") || "sfw, nsfw";
   return settings.instruction
