@@ -5,8 +5,11 @@
 import { useEffect, useMemo, useState } from "preact/hooks";
 import {
   blankToSpace,
+  DEFAULT_NOVELAI_CHARACTER_TEMPLATE,
   DEFAULT_OUTFIT,
   DEFAULT_STREAM_INSTRUCTION,
+  novelaiDimension,
+  streamImageTarget,
   STREAM_PLACEHOLDER,
   normalizeForkSettings,
   normalizePromptRule,
@@ -121,15 +124,24 @@ export function ForkStreamingPage() {
   const s = draft?.streaming;
   const set = (patch: Partial<StreamingSettings>) => form.setDraft((d) => (d ? { ...d, streaming: { ...d.streaming, ...patch } } : d));
 
+  // The streaming connection as the backend resolves it: its own, else the image settings' one, else Lumiverse's default.
+  const imageConnectionId = useAppState((st) => st.config?.image.connectionId ?? "");
+  const imageModel = useAppState((st) => st.config?.image.model ?? "");
+  const connectionList = connections.data?.connections ?? [];
+  const wantedConnection = s?.connectionId || imageConnectionId;
+  const connection = wantedConnection ? connectionList.find((c) => c.id === wantedConnection) : (connectionList.find((c) => c.isDefault) ?? connectionList[0]);
+  const target = streamImageTarget(connection?.generationProvider, imageModel || connection?.model);
+
   // The sample uses your first rating tag (a rating not in the list would not split the tag).
   const sampleText = sample ?? SAMPLE_TAG.replace("{rating}", splitCsv(s?.ratingTags ?? "")[0] ?? "safe");
   const composed = useMemo(() => {
     if (!s) return null;
     const tag = findImageTags(sampleText)[0];
     if (!tag) return null;
-    const out = composeStreamPrompt(tag, s, scope.profiles);
-    return draft?.blankToSpace ? { ...out, prompt: blankToSpace(out.prompt), negativePrompt: blankToSpace(out.negativePrompt) } : out;
-  }, [s, sampleText, scope.profiles, draft?.blankToSpace]);
+    const out = composeStreamPrompt(tag, s, scope.profiles, { target });
+    if (!draft?.blankToSpace) return out;
+    return { ...out, prompt: blankToSpace(out.prompt), negativePrompt: blankToSpace(out.negativePrompt), characters: out.characters.map((c) => ({ ...c, prompt: blankToSpace(c.prompt) })) };
+  }, [s, sampleText, scope.profiles, draft?.blankToSpace, target.novelai, target.characterCaptions]);
 
   const loadPreview = async () => {
     setPreviewBusy(true);
@@ -215,10 +227,13 @@ export function ForkStreamingPage() {
           {composed ? (
             <div class="grid gap-1.5">
               <div class="flex items-center justify-between text-2xs font-bold text-muted-foreground">
-                <span>Sent prompt{composed.missingProfiles.length ? ` · no profile: ${composed.missingProfiles.join(", ")}` : ""}</span>
+                <span>{composed.characters.length ? "Base prompt (NovelAI)" : target.novelai ? "Sent prompt (NovelAI)" : "Sent prompt"}{composed.missingProfiles.length ? ` · no profile: ${composed.missingProfiles.join(", ")}` : ""}</span>
                 <CopyButton text={composed.prompt} id="composed" copied={copied} onCopy={copy} />
               </div>
               <Pre>{composed.prompt || "(empty)"}</Pre>
+              {composed.characters.map((c, i) => (
+                <Pre key={i}>{`Character ${i + 1}: ${c.prompt || "(empty)"}`}</Pre>
+              ))}
               {composed.negativePrompt ? <Pre className="opacity-80">{`Negative: ${composed.negativePrompt}`}</Pre> : null}
             </div>
           ) : (
@@ -227,11 +242,38 @@ export function ForkStreamingPage() {
         </div>
       </SectionCard>
 
+      <SectionCard title="NovelAI">
+        <p class="py-3 text-2xs leading-relaxed text-muted-foreground">
+          {target.novelai
+            ? target.characterCaptions
+              ? "The streaming connection is NovelAI with a V4 or newer model."
+              : "The streaming connection is NovelAI with an older model: one prompt, no character prompts."
+            : "Used when the streaming image connection is NovelAI. The current one isn't."}{" "}
+          On NovelAI, parentheses are never escaped and the size is rounded to multiples of 64.
+        </p>
+        <SwitchRow
+          title="Character prompts"
+          description="V4 and newer: each named character gets their own character prompt (look, outfit, character tag), so their traits don't mix. The base prompt keeps quality, rating, counts, artist and scene. Off: one prompt, as for ComfyUI."
+          checked={s.novelaiCharacterPrompts}
+          onCheckedChange={(novelaiCharacterPrompts) => set({ novelaiCharacterPrompts })}
+        />
+        {s.novelaiCharacterPrompts ? (
+          <div class="grid gap-2 pb-3">
+            <Field label="One character prompt" hint="{gender} = girl / boy / other from the profile's count tag · {name} · {tag} (character tag) · {tags} (body) · {outfit}. Without {outfit}, the outfit goes into {tags}. At most 6 characters.">
+              <div class="flex items-center gap-2">
+                <TextField value={s.novelaiCharacterTemplate} onInput={(e) => set({ novelaiCharacterTemplate: (e.currentTarget as HTMLInputElement).value })} aria-label="NovelAI character prompt template" />
+                <Button variant="ghost" size="sm" onClick={() => set({ novelaiCharacterTemplate: DEFAULT_NOVELAI_CHARACTER_TEMPLATE })}>Reset</Button>
+              </div>
+            </Field>
+          </div>
+        ) : null}
+      </SectionCard>
+
       <SectionCard title="Images">
         <Row title="Image connection">
           <div class="w-72"><Select value={s.connectionId} options={connectionOptions} onValueChange={(connectionId) => set({ connectionId })} aria-label="Image connection" /></div>
         </Row>
-        <Row title="Size" description="Width × height in pixels.">
+        <Row title="Size" description={target.novelai && (novelaiDimension(s.width) !== s.width || novelaiDimension(s.height) !== s.height) ? `Width × height in pixels. NovelAI gets ${novelaiDimension(s.width)} × ${novelaiDimension(s.height)}.` : "Width × height in pixels."}>
           <div class="flex items-center gap-1.5">
             <div class="w-24"><NumberField value={s.width} min={64} max={4096} step={8} onValueChange={(width) => set({ width })} aria-label="Width" /></div>
             <span class="text-xs text-muted-foreground">×</span>
@@ -244,7 +286,7 @@ export function ForkStreamingPage() {
         <SwitchRow title="Review each prompt before sending" description="A dialog shows the composed prompt. You can edit it, then send or skip." checked={s.reviewPrompts} onCheckedChange={(reviewPrompts) => set({ reviewPrompts })} />
         <SwitchRow
           title="Escape parentheses in tags"
-          description="amiya (arknights) → amiya \(arknights\). ComfyUI reads bare parentheses as weights. Turn off for NovelAI."
+          description="amiya (arknights) → amiya \(arknights\). ComfyUI reads bare parentheses as weights. Never applied on NovelAI."
           checked={s.escapeParentheses}
           onCheckedChange={(escapeParentheses) => set({ escapeParentheses })}
         />

@@ -54,8 +54,15 @@ export interface StreamingSettings {
    * {appearance} {after} (scene tags) {description} (the model's sentences after the tags). Empty parts and extra commas are dropped.
    */
   composeTemplate: string;
-  /** "name (series)" tags → "name \(series\)" (ComfyUI reads bare parentheses as weights). */
+  /** "name (series)" tags → "name \(series\)" (ComfyUI reads bare parentheses as weights). Never applied on NovelAI. */
   escapeParentheses: boolean;
+  /**
+   * NovelAI V4 and newer: each named character gets their own character prompt (`novelaiCharacterTemplate`); the base
+   * prompt keeps quality, rating, counts, artist and scene ({characters}, {character_tags} and {appearance} stay empty there).
+   */
+  novelaiCharacterPrompts: boolean;
+  /** One NovelAI character prompt: {gender} (girl / boy / other, from the profile's count tag) {name} {tag} {tags} {outfit}. */
+  novelaiCharacterTemplate: string;
   /** One character's part: {name} {tag} (Danbooru character tag, e.g. "ichika (blue archive)") {tags} (body) {outfit} (outfit worn). */
   characterTemplate: string;
   artistTags: string;
@@ -195,8 +202,28 @@ Known characters and their outfits (already stored, do not describe again): {{kn
 
 /** Anima order: quality, rating, counts, character (series), artist, appearance, scene tags, then the sentences. */
 export const DEFAULT_COMPOSE_TEMPLATE = "{quality}, {rating}, {before}, {character_tags}, {artist}, {appearance}, {after}. {description}";
+/** NovelAI character prompts start with girl / boy / other (NovelAI's V4 prompting guide). */
+export const DEFAULT_NOVELAI_CHARACTER_TEMPLATE = "{gender}, {tag}, {tags}, {outfit}";
 const LEGACY_CHARACTER_TEMPLATES: readonly string[] = ["{tags}", "{tag}, {tags}"];
 const LEGACY_COMPOSE_TEMPLATE = "{quality}, {before}, {rating}, {artist}, {characters}, {after}";
+
+/** What the streaming composer needs to know about the image connection. */
+export interface StreamImageTarget {
+  /** NovelAI connection: no `\(…\)` escaping, sizes in multiples of 64. */
+  novelai: boolean;
+  /** NovelAI V4 / V4.5 / V5 model: per-character prompts are possible. */
+  characterCaptions: boolean;
+}
+
+export function streamImageTarget(generationProvider: string | null | undefined, model: string | null | undefined): StreamImageTarget {
+  const novelai = generationProvider === "novelai";
+  return { novelai, characterCaptions: novelai && /^nai-diffusion-(?:4|5)(?:-|$)/u.test(String(model ?? "").trim()) };
+}
+
+/** NovelAI wants width and height in multiples of 64 (64..2048). */
+export function novelaiDimension(value: number): number {
+  return Math.min(2048, Math.max(64, Math.round(value / 64) * 64));
+}
 
 export function defaultStreamingSettings(): StreamingSettings {
   return {
@@ -212,6 +239,8 @@ export function defaultStreamingSettings(): StreamingSettings {
     qualityTags: "",
     negativePrompt: "",
     escapeParentheses: true,
+    novelaiCharacterPrompts: true,
+    novelaiCharacterTemplate: DEFAULT_NOVELAI_CHARACTER_TEMPLATE,
     width: 832,
     height: 1216,
     connectionId: "",
@@ -279,6 +308,8 @@ export function normalizeStreamingSettings(value: unknown): StreamingSettings {
     qualityTags: text(s.qualityTags),
     negativePrompt: text(s.negativePrompt),
     escapeParentheses: bool(s.escapeParentheses, d.escapeParentheses),
+    novelaiCharacterPrompts: bool(s.novelaiCharacterPrompts, d.novelaiCharacterPrompts),
+    novelaiCharacterTemplate: text(s.novelaiCharacterTemplate).trim() ? text(s.novelaiCharacterTemplate) : d.novelaiCharacterTemplate,
     width: int(s.width, d.width, 64, 4096),
     height: int(s.height, d.height, 64, 4096),
     connectionId: text(s.connectionId),

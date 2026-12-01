@@ -11,7 +11,19 @@
  *   later are baked when they finish.
  * - Stop / swipe / regenerate / delete cancel unfinished images of that reply.
  */
-import { blankToSpace, mergeModelProfiles, normalizeStreamingSettings, profileScopeKey, STREAM_PLACEHOLDER, type ModelProfileItem, type StreamingSettings, type StreamProfile } from "../../shared/contract/fork.js";
+import {
+  blankToSpace,
+  mergeModelProfiles,
+  normalizeStreamingSettings,
+  novelaiDimension,
+  profileScopeKey,
+  STREAM_PLACEHOLDER,
+  streamImageTarget,
+  type ModelProfileItem,
+  type StreamImageTarget,
+  type StreamingSettings,
+  type StreamProfile,
+} from "../../shared/contract/fork.js";
 import { loadMessages, swipeContent, writeSwipeContent, type ChatMessageView } from "../pipeline/host-chat.js";
 import type { BackendServices, ImageGenerateRequest } from "../services/types.js";
 import type { ForkImageRequestExtras, ForkServices } from "./services.js";
@@ -117,6 +129,11 @@ function errorText(error: unknown): string {
 }
 function isAbort(error: unknown): boolean {
   return !!error && typeof error === "object" && (error as { name?: unknown }).name === "AbortError";
+}
+
+/** Hover text of a finished image: the base prompt, then each NovelAI character prompt. */
+function promptTitle(prompt: string, characters: ReadonlyArray<{ prompt: string }>): string {
+  return [prompt, ...characters.map((c, i) => `Character ${i + 1}: ${c.prompt}`)].join("\n");
 }
 
 const GEN_MAX_AGE_MS = 30 * 60_000;
@@ -315,17 +332,25 @@ export function createStreamingController(services: BackendServices): StreamingC
     // A stop / swipe may have cancelled the job while it waited.
     if (cancelledNow(job)) return;
     const s = gen.settings;
-    const composed = composeStreamPrompt(job.tag, s, gen.profiles, { userName: await gen.userName });
+    const target = await imageTarget(s.connectionId);
+    if (cancelledNow(job)) return;
+    const width = target.novelai ? novelaiDimension(s.width) : s.width;
+    const height = target.novelai ? novelaiDimension(s.height) : s.height;
+    job.width = width;
+    job.height = height;
+    const composed = composeStreamPrompt(job.tag, s, gen.profiles, { userName: await gen.userName, target });
     if (composed.missingProfiles.length) warn(`No profile for ${composed.missingProfiles.join(", ")}; rendering without their appearance.`);
     const cleanBlanks = fork.settings.cached().blankToSpace;
-    let prompt = cleanBlanks ? blankToSpace(composed.prompt) : composed.prompt;
-    let negativePrompt = cleanBlanks ? blankToSpace(composed.negativePrompt) : composed.negativePrompt;
-    job.prompt = prompt;
+    const clean = (value: string) => (cleanBlanks ? blankToSpace(value) : value);
+    let prompt = clean(composed.prompt);
+    let negativePrompt = clean(composed.negativePrompt);
+    let characters = composed.characters.map((c) => ({ prompt: clean(c.prompt), negativePrompt: clean(c.negativePrompt) }));
+    job.prompt = promptTitle(prompt, characters);
     try {
       if (s.reviewPrompts) {
         job.state = "review";
         const decision = await fork.review.request(
-          { purpose: "stream", chatId: job.chatId, prompt, negativePrompt, characters: [], width: s.width, height: s.height, sourceTag: job.tag.raw },
+          { purpose: "stream", chatId: job.chatId, prompt, negativePrompt, characters, width, height, sourceTag: job.tag.raw },
           job.abort.signal,
         );
         if (decision.action === "skip") {
@@ -336,16 +361,18 @@ export function createStreamingController(services: BackendServices): StreamingC
         }
         prompt = decision.prompt ?? prompt;
         negativePrompt = decision.negativePrompt ?? negativePrompt;
-        job.prompt = prompt;
+        if (decision.characters) characters = characters.map((c, i) => ({ prompt: decision.characters![i]?.prompt ?? c.prompt, negativePrompt: decision.characters![i]?.negativePrompt ?? c.negativePrompt }));
+        job.prompt = promptTitle(prompt, characters);
       }
       job.state = "rendering";
       const request: ImageGenerateRequest & ForkImageRequestExtras = {
         purpose: "chat",
         prompt,
         negativePrompt,
-        width: s.width,
-        height: s.height,
+        width,
+        height,
         ownerChatId: job.chatId,
+        ...(characters.length ? { novelai: { characters } } : {}),
         ...(s.connectionId ? { connectionId: s.connectionId } : {}),
         forkPurpose: "stream",
         forkReview: false,
@@ -353,7 +380,7 @@ export function createStreamingController(services: BackendServices): StreamingC
       };
       const result = await services.images.generate(request, { signal: job.abort.signal });
       if (job.state !== "rendering") return;
-      job.result = { imageId: result.imageId, url: result.url, width: result.width || s.width, height: result.height || s.height };
+      job.result = { imageId: result.imageId, url: result.url, width: result.width || width, height: result.height || height };
       job.state = "done";
       info(`Illustration ready (${job.tag.names.join(", ") || "no characters"}).`);
     } catch (error) {
@@ -366,6 +393,16 @@ export function createStreamingController(services: BackendServices): StreamingC
       }
     }
     await afterJob(gen, job);
+  }
+
+  /** The streaming image connection's provider and model; a flat prompt when it can't be read (the request then reports why). */
+  async function imageTarget(connectionId: string): Promise<StreamImageTarget> {
+    try {
+      const target = await services.images.resolveTarget(connectionId ? { connectionId } : {});
+      return streamImageTarget(target.generationProvider, target.model);
+    } catch {
+      return streamImageTarget(null, null);
+    }
   }
 
   /** A job reached a final state: bake it when its reply is already stored. */

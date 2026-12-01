@@ -10,7 +10,7 @@
  * renders placeholders / images over the tags while the message streams, and finally bakes image blocks into the
  * stored message. Block markers deliberately avoid "inlay-illustrator" so the upstream strip never touches them.
  */
-import { BLANK_CHARS, DEFAULT_OUTFIT, findProfileOutfit, splitOutfitName, trimBlank, type StreamingSettings, type StreamProfile } from "../../shared/contract/fork.js";
+import { BLANK_CHARS, DEFAULT_OUTFIT, findProfileOutfit, splitOutfitName, trimBlank, type StreamImageTarget, type StreamingSettings, type StreamProfile } from "../../shared/contract/fork.js";
 
 const BLANK_RUN = new RegExp(`[${BLANK_CHARS}]+`, "gu");
 
@@ -224,11 +224,46 @@ function withoutCountTags(tags: string): string {
   return joinCsv(splitCsv(tags).filter((t) => !COUNT_TAG.test(matchKey(t))));
 }
 
+/** girl / boy / other from a profile's count tag (NovelAI character prompts start with one); "" when there is none. */
+export function genderWord(tags: string): string {
+  for (const t of splitCsv(tags)) {
+    const k = matchKey(t);
+    if (!COUNT_TAG.test(k)) continue;
+    if (/girl/u.test(k)) return "girl";
+    if (/boy/u.test(k)) return "boy";
+    if (/other/u.test(k)) return "other";
+  }
+  return "";
+}
+
+/** Count tags for a set of characters: ["girl", "girl", "boy"] → "2girls, 1boy". */
+function countTagsFor(genders: readonly string[]): string[] {
+  const out: string[] = [];
+  for (const [word, plural] of [["girl", "girls"], ["boy", "boys"], ["other", "others"]] as const) {
+    const n = genders.filter((g) => g === word).length;
+    if (n) out.push(n === 1 ? `1${word}` : `${Math.min(n, 6)}${n > 6 ? "+" : ""}${plural}`);
+  }
+  return out;
+}
+
+export interface StreamCharacterPrompt {
+  prompt: string;
+  negativePrompt: string;
+}
+
 export interface ComposedStreamPrompt {
   prompt: string;
   negativePrompt: string;
   missingProfiles: string[];
   parts: Record<ComposePart, string>;
+  /** NovelAI per-character prompts (empty for a flat prompt). */
+  characters: StreamCharacterPrompt[];
+}
+
+export interface ComposeStreamOptions {
+  userName?: string;
+  /** The image connection (default: a flat prompt as for ComfyUI). */
+  target?: StreamImageTarget;
 }
 
 export const COMPOSE_PARTS = ["quality", "before", "rating", "artist", "characters", "character_tags", "appearance", "after", "description"] as const;
@@ -255,8 +290,11 @@ export function composeStreamPrompt(
   tag: Pick<ImageTagMatch, "names" | "tags">,
   settings: StreamingSettings,
   profiles: readonly StreamProfile[],
-  options: { userName?: string } = {},
+  options: ComposeStreamOptions = {},
 ): ComposedStreamPrompt {
+  const novelai = options.target?.novelai === true;
+  // NovelAI V4+: appearances go into per-character prompts (NovelAI takes at most 6).
+  const captions = novelai && options.target?.characterCaptions === true && settings.novelaiCharacterPrompts;
   const split = splitDescription(tag.tags);
   const tags = splitCsv(split.tags);
   const ratings = new Set(splitCsv(settings.ratingTags).map(matchKey));
@@ -272,7 +310,10 @@ export function composeStreamPrompt(
   const characterParts: string[] = [];
   const characterTags: string[] = [];
   const appearances: string[] = [];
+  const characters: StreamCharacterPrompt[] = [];
+  const genders: string[] = [];
   const outfitSlot = settings.characterTemplate.includes("{outfit}");
+  const naiOutfitSlot = settings.novelaiCharacterTemplate.includes("{outfit}");
   for (const name of tag.names) {
     // POV: the user is the camera; their appearance never goes into the picture.
     if (options.userName && (isUserName(name, options.userName) || isUserName(splitOutfitName(name).name, options.userName))) continue;
@@ -283,6 +324,21 @@ export function composeStreamPrompt(
     }
     // An outfit the profile doesn't have yet: body only (no wrong clothes), and it's reported.
     if (unknownOutfit) missing.push(name);
+    if (captions) {
+      if (characters.length >= 6) continue;
+      // The count tag becomes the leading girl / boy / other; the base prompt carries the picture's counts.
+      const gender = genderWord(profile.tags);
+      const naiBody = withoutCountTags(profile.tags);
+      genders.push(gender);
+      const filled = settings.novelaiCharacterTemplate
+        .replace(/\{gender\}/gu, gender)
+        .replace(/\{name\}/gu, profile.name)
+        .replace(/\{tag\}/gu, profile.tag)
+        .replace(/\{tags\}/gu, naiOutfitSlot ? naiBody : joinCsv([naiBody, outfitTags].filter(Boolean)))
+        .replace(/\{outfit\}/gu, outfitTags);
+      characters.push({ prompt: dedupeTags(filled.split(",").map(trimBlank).filter(Boolean)).join(", "), negativePrompt: "" });
+      continue;
+    }
     const body = sceneCounts ? withoutCountTags(profile.tags) : profile.tags;
     const look = joinCsv([body, outfitTags].filter(Boolean));
     if (profile.tag) characterTags.push(profile.tag);
@@ -297,7 +353,8 @@ export function composeStreamPrompt(
   }
   const parts: Record<ComposePart, string> = {
     quality: settings.qualityTags.trim(),
-    before: joinCsv(before),
+    // Character prompts carry no count tag; without counts in the scene, the base prompt gets them from the profiles.
+    before: joinCsv(captions && !sceneCounts ? [...before, ...countTagsFor(genders)] : before),
     rating,
     artist: settings.artistTags.trim(),
     characters: joinCsv(characterParts),
@@ -311,7 +368,8 @@ export function composeStreamPrompt(
   const filled = settings.composeTemplate.replace(COMPOSE_PART, (_m, key: ComposePart) => (key === "description" ? DESC : parts[key]));
   // Drop empty parts: split on commas (weights like "(a, b:0.8)" rejoin unchanged), keep everything non-empty.
   let pieces = dedupeTags(filled.split(",").map(trimBlank).filter(Boolean));
-  if (settings.escapeParentheses) pieces = pieces.map(escapeTagParens);
+  // NovelAI reads parentheses literally ({} / [] / "1.2::" are its weights): escaping would send the backslashes.
+  if (settings.escapeParentheses && !novelai) pieces = pieces.map(escapeTagParens);
   let prompt = pieces.join(", ");
   if (prompt.includes(DESC)) {
     prompt = parts.description
@@ -321,7 +379,7 @@ export function composeStreamPrompt(
     // A template without {description}: the sentences still reach the image model, after the tags.
     prompt = `${prompt.replace(/[\s.,]+$/u, "")}. ${parts.description}`;
   }
-  return { prompt: prompt.trim(), negativePrompt: settings.negativePrompt.trim(), missingProfiles: missing, parts };
+  return { prompt: prompt.trim(), negativePrompt: settings.negativePrompt.trim(), missingProfiles: missing, parts, characters };
 }
 
 /* ------------------------------------------------------------------------------------------------

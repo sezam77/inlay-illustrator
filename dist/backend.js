@@ -5320,8 +5320,16 @@ Known characters and their outfits (already stored, do not describe again): {{kn
 - Tags only: no names and no sentences anywhere in the tags. Write "sleeve grab", not "she grabs my sleeve". Never repeat body, outfit or character tags; they are inserted automatically.
 - At most {{max_images}} illustrations per reply. Never mention profiles, tags or illustrations in the story text.`;
 var DEFAULT_COMPOSE_TEMPLATE = "{quality}, {rating}, {before}, {character_tags}, {artist}, {appearance}, {after}. {description}";
+var DEFAULT_NOVELAI_CHARACTER_TEMPLATE = "{gender}, {tag}, {tags}, {outfit}";
 var LEGACY_CHARACTER_TEMPLATES = ["{tags}", "{tag}, {tags}"];
 var LEGACY_COMPOSE_TEMPLATE = "{quality}, {before}, {rating}, {artist}, {characters}, {after}";
+function streamImageTarget(generationProvider, model) {
+  const novelai = generationProvider === "novelai";
+  return { novelai, characterCaptions: novelai && /^nai-diffusion-(?:4|5)(?:-|$)/u.test(String(model ?? "").trim()) };
+}
+function novelaiDimension(value) {
+  return Math.min(2048, Math.max(64, Math.round(value / 64) * 64));
+}
 function defaultStreamingSettings() {
   return {
     enabled: false,
@@ -5336,6 +5344,8 @@ function defaultStreamingSettings() {
     qualityTags: "",
     negativePrompt: "",
     escapeParentheses: true,
+    novelaiCharacterPrompts: true,
+    novelaiCharacterTemplate: DEFAULT_NOVELAI_CHARACTER_TEMPLATE,
     width: 832,
     height: 1216,
     connectionId: "",
@@ -5397,6 +5407,8 @@ function normalizeStreamingSettings(value) {
     qualityTags: text3(s.qualityTags),
     negativePrompt: text3(s.negativePrompt),
     escapeParentheses: bool2(s.escapeParentheses, d.escapeParentheses),
+    novelaiCharacterPrompts: bool2(s.novelaiCharacterPrompts, d.novelaiCharacterPrompts),
+    novelaiCharacterTemplate: text3(s.novelaiCharacterTemplate).trim() ? text3(s.novelaiCharacterTemplate) : d.novelaiCharacterTemplate,
     width: int(s.width, d.width, 64, 4096),
     height: int(s.height, d.height, 64, 4096),
     connectionId: text3(s.connectionId),
@@ -59397,6 +59409,29 @@ function countPrefix(tags) {
 function withoutCountTags(tags) {
   return joinCsv(splitCsv(tags).filter((t) => !COUNT_TAG.test(matchKey(t))));
 }
+function genderWord(tags) {
+  for (const t of splitCsv(tags)) {
+    const k = matchKey(t);
+    if (!COUNT_TAG.test(k))
+      continue;
+    if (/girl/u.test(k))
+      return "girl";
+    if (/boy/u.test(k))
+      return "boy";
+    if (/other/u.test(k))
+      return "other";
+  }
+  return "";
+}
+function countTagsFor(genders) {
+  const out = [];
+  for (const [word, plural] of [["girl", "girls"], ["boy", "boys"], ["other", "others"]]) {
+    const n = genders.filter((g) => g === word).length;
+    if (n)
+      out.push(n === 1 ? `1${word}` : `${Math.min(n, 6)}${n > 6 ? "+" : ""}${plural}`);
+  }
+  return out;
+}
 var COMPOSE_PART = /\{(quality|before|rating|artist|characters|character_tags|appearance|after|description)\}/gu;
 var DESCRIPTION_START = new RegExp(`\\.[${BLANK_CHARS}]+(?=[\\p{Lu}"'“‘«])`, "u");
 function splitDescription(text6) {
@@ -59411,6 +59446,8 @@ function escapeTagParens(tag) {
   return tag.replace(/(?<!\\)\(/gu, "\\(").replace(/(?<!\\)\)/gu, "\\)");
 }
 function composeStreamPrompt(tag, settings, profiles, options = {}) {
+  const novelai = options.target?.novelai === true;
+  const captions = novelai && options.target?.characterCaptions === true && settings.novelaiCharacterPrompts;
   const split = splitDescription(tag.tags);
   const tags = splitCsv(split.tags);
   const ratings = new Set(splitCsv(settings.ratingTags).map(matchKey));
@@ -59424,7 +59461,10 @@ function composeStreamPrompt(tag, settings, profiles, options = {}) {
   const characterParts = [];
   const characterTags = [];
   const appearances = [];
+  const characters = [];
+  const genders = [];
   const outfitSlot = settings.characterTemplate.includes("{outfit}");
+  const naiOutfitSlot = settings.novelaiCharacterTemplate.includes("{outfit}");
   for (const name of tag.names) {
     if (options.userName && (isUserName(name, options.userName) || isUserName(splitOutfitName(name).name, options.userName)))
       continue;
@@ -59435,6 +59475,16 @@ function composeStreamPrompt(tag, settings, profiles, options = {}) {
     }
     if (unknownOutfit)
       missing.push(name);
+    if (captions) {
+      if (characters.length >= 6)
+        continue;
+      const gender = genderWord(profile.tags);
+      const naiBody = withoutCountTags(profile.tags);
+      genders.push(gender);
+      const filled3 = settings.novelaiCharacterTemplate.replace(/\{gender\}/gu, gender).replace(/\{name\}/gu, profile.name).replace(/\{tag\}/gu, profile.tag).replace(/\{tags\}/gu, naiOutfitSlot ? naiBody : joinCsv([naiBody, outfitTags].filter(Boolean))).replace(/\{outfit\}/gu, outfitTags);
+      characters.push({ prompt: dedupeTags(filled3.split(",").map(trimBlank).filter(Boolean)).join(", "), negativePrompt: "" });
+      continue;
+    }
     const body = sceneCounts ? withoutCountTags(profile.tags) : profile.tags;
     const look = joinCsv([body, outfitTags].filter(Boolean));
     if (profile.tag)
@@ -59445,7 +59495,7 @@ function composeStreamPrompt(tag, settings, profiles, options = {}) {
   }
   const parts = {
     quality: settings.qualityTags.trim(),
-    before: joinCsv(before),
+    before: joinCsv(captions && !sceneCounts ? [...before, ...countTagsFor(genders)] : before),
     rating: rating2,
     artist: settings.artistTags.trim(),
     characters: joinCsv(characterParts),
@@ -59457,7 +59507,7 @@ function composeStreamPrompt(tag, settings, profiles, options = {}) {
   const DESC = "\x00description\x00";
   const filled2 = settings.composeTemplate.replace(COMPOSE_PART, (_m2, key) => key === "description" ? DESC : parts[key]);
   let pieces = dedupeTags(filled2.split(",").map(trimBlank).filter(Boolean));
-  if (settings.escapeParentheses)
+  if (settings.escapeParentheses && !novelai)
     pieces = pieces.map(escapeTagParens);
   let prompt = pieces.join(", ");
   if (prompt.includes(DESC)) {
@@ -59465,7 +59515,7 @@ function composeStreamPrompt(tag, settings, profiles, options = {}) {
   } else if (parts.description) {
     prompt = `${prompt.replace(/[\s.,]+$/u, "")}. ${parts.description}`;
   }
-  return { prompt: prompt.trim(), negativePrompt: settings.negativePrompt.trim(), missingProfiles: missing, parts };
+  return { prompt: prompt.trim(), negativePrompt: settings.negativePrompt.trim(), missingProfiles: missing, parts, characters };
 }
 function escapeHtml(value) {
   return value.replace(/&/gu, "&amp;").replace(/"/gu, "&quot;").replace(/</gu, "&lt;").replace(/>/gu, "&gt;").replace(/\r\n?|\n/gu, "&#10;");
@@ -59582,6 +59632,10 @@ function errorText(error) {
 }
 function isAbort(error) {
   return !!error && typeof error === "object" && error.name === "AbortError";
+}
+function promptTitle(prompt, characters) {
+  return [prompt, ...characters.map((c, i) => `Character ${i + 1}: ${c.prompt}`)].join(`
+`);
 }
 var GEN_MAX_AGE_MS = 30 * 60000;
 var STOP_FINALIZE_DELAY_MS = 1500;
@@ -59771,17 +59825,26 @@ function createStreamingController(services2) {
     if (cancelledNow(job))
       return;
     const s3 = gen.settings;
-    const composed = composeStreamPrompt(job.tag, s3, gen.profiles, { userName: await gen.userName });
+    const target = await imageTarget(s3.connectionId);
+    if (cancelledNow(job))
+      return;
+    const width = target.novelai ? novelaiDimension(s3.width) : s3.width;
+    const height = target.novelai ? novelaiDimension(s3.height) : s3.height;
+    job.width = width;
+    job.height = height;
+    const composed = composeStreamPrompt(job.tag, s3, gen.profiles, { userName: await gen.userName, target });
     if (composed.missingProfiles.length)
       warn(`No profile for ${composed.missingProfiles.join(", ")}; rendering without their appearance.`);
     const cleanBlanks = fork2.settings.cached().blankToSpace;
-    let prompt = cleanBlanks ? blankToSpace(composed.prompt) : composed.prompt;
-    let negativePrompt = cleanBlanks ? blankToSpace(composed.negativePrompt) : composed.negativePrompt;
-    job.prompt = prompt;
+    const clean = (value) => cleanBlanks ? blankToSpace(value) : value;
+    let prompt = clean(composed.prompt);
+    let negativePrompt = clean(composed.negativePrompt);
+    let characters = composed.characters.map((c) => ({ prompt: clean(c.prompt), negativePrompt: clean(c.negativePrompt) }));
+    job.prompt = promptTitle(prompt, characters);
     try {
       if (s3.reviewPrompts) {
         job.state = "review";
-        const decision = await fork2.review.request({ purpose: "stream", chatId: job.chatId, prompt, negativePrompt, characters: [], width: s3.width, height: s3.height, sourceTag: job.tag.raw }, job.abort.signal);
+        const decision = await fork2.review.request({ purpose: "stream", chatId: job.chatId, prompt, negativePrompt, characters, width, height, sourceTag: job.tag.raw }, job.abort.signal);
         if (decision.action === "skip") {
           job.state = "cancelled";
           job.error = "Skipped in review.";
@@ -59790,16 +59853,19 @@ function createStreamingController(services2) {
         }
         prompt = decision.prompt ?? prompt;
         negativePrompt = decision.negativePrompt ?? negativePrompt;
-        job.prompt = prompt;
+        if (decision.characters)
+          characters = characters.map((c, i) => ({ prompt: decision.characters[i]?.prompt ?? c.prompt, negativePrompt: decision.characters[i]?.negativePrompt ?? c.negativePrompt }));
+        job.prompt = promptTitle(prompt, characters);
       }
       job.state = "rendering";
       const request = {
         purpose: "chat",
         prompt,
         negativePrompt,
-        width: s3.width,
-        height: s3.height,
+        width,
+        height,
         ownerChatId: job.chatId,
+        ...characters.length ? { novelai: { characters } } : {},
         ...s3.connectionId ? { connectionId: s3.connectionId } : {},
         forkPurpose: "stream",
         forkReview: false,
@@ -59808,7 +59874,7 @@ function createStreamingController(services2) {
       const result = await services2.images.generate(request, { signal: job.abort.signal });
       if (job.state !== "rendering")
         return;
-      job.result = { imageId: result.imageId, url: result.url, width: result.width || s3.width, height: result.height || s3.height };
+      job.result = { imageId: result.imageId, url: result.url, width: result.width || width, height: result.height || height };
       job.state = "done";
       info(`Illustration ready (${job.tag.names.join(", ") || "no characters"}).`);
     } catch (error) {
@@ -59821,6 +59887,14 @@ function createStreamingController(services2) {
       }
     }
     await afterJob(gen, job);
+  }
+  async function imageTarget(connectionId) {
+    try {
+      const target = await services2.images.resolveTarget(connectionId ? { connectionId } : {});
+      return streamImageTarget(target.generationProvider, target.model);
+    } catch {
+      return streamImageTarget(null, null);
+    }
   }
   async function afterJob(gen, job) {
     if (!job.messageId)
