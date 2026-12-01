@@ -4,7 +4,12 @@
  */
 import { useEffect, useMemo, useState } from "preact/hooks";
 import {
+  applyStreamingPreset,
   blankToSpace,
+  MAX_STREAMING_PRESETS,
+  newStreamingPresetId,
+  streamingPresetMatches,
+  streamingPresetValues,
   DEFAULT_NOVELAI_CHARACTER_TEMPLATE,
   DEFAULT_OUTFIT,
   DEFAULT_STREAM_INSTRUCTION,
@@ -19,6 +24,7 @@ import {
   type PromptRuleMode,
   type StreamInjection,
   type StreamOutfit,
+  type StreamingPreset,
   type StreamProfile,
   type StreamProfileScope,
   type StreamingSettings,
@@ -175,6 +181,8 @@ export function ForkStreamingPage() {
         finished tag goes to the image model at once, and the picture replaces the tag. Stopping the generation, swiping or regenerating cancels the images that aren't done.
       </p>
 
+      <StreamingPresetsSection draft={draft} setDraft={form.setDraft} />
+
       <SectionCard title="Mode">
         <SwitchRow title="Streaming mode" description="Inject the instruction and render images from the tags the model writes." checked={s.enabled} onCheckedChange={(enabled) => set({ enabled })} />
         <SwitchRow title="Skip the analyzer illustration" description="While streaming mode is on, the normal post-reply analyzer run is skipped. The footer buttons still work." checked={s.disableAnalyzerAuto} onCheckedChange={(disableAnalyzerAuto) => set({ disableAnalyzerAuto })} />
@@ -301,6 +309,95 @@ export function ForkStreamingPage() {
 
       <ProfilesSection scope={scope} />
     </SettingsFrame>
+  );
+}
+
+/* ------------------------------------------------------------------------------------------------
+ * Settings profiles (streaming presets)
+ * ---------------------------------------------------------------------------------------------- */
+
+type PresetEdit = { kind: "new" | "rename"; name: string } | { kind: "delete" } | null;
+
+function StreamingPresetsSection({ draft, setDraft }: { draft: ForkSettings; setDraft: (update: (d: ForkSettings | null) => ForkSettings | null) => void }) {
+  const [edit, setEdit] = useState<PresetEdit>(null);
+  const presets = draft.streamingPresets;
+  const active = presets.find((p) => p.id === draft.activeStreamingPreset) ?? null;
+  const modified = !!active && !streamingPresetMatches(draft.streaming, active);
+  const update = (patch: (d: ForkSettings) => ForkSettings) => setDraft((d) => (d ? patch(d) : d));
+  const now = () => new Date().toISOString();
+
+  const use = (id: string) => {
+    setEdit(null);
+    update((d) => {
+      const preset = d.streamingPresets.find((p) => p.id === id);
+      return preset ? { ...d, activeStreamingPreset: id, streaming: applyStreamingPreset(d.streaming, preset) } : { ...d, activeStreamingPreset: "" };
+    });
+  };
+  const saveActive = () =>
+    update((d) => ({ ...d, streamingPresets: d.streamingPresets.map((p) => (p.id === d.activeStreamingPreset ? { ...p, values: streamingPresetValues(d.streaming), updatedAt: now() } : p)) }));
+  const confirmName = () => {
+    if (!edit || edit.kind === "delete") return;
+    const name = edit.name.trim().slice(0, 80);
+    if (!name) return;
+    if (edit.kind === "new") {
+      const preset: StreamingPreset = { id: newStreamingPresetId(), name, values: streamingPresetValues(draft.streaming), updatedAt: now() };
+      update((d) => ({ ...d, streamingPresets: [...d.streamingPresets, preset], activeStreamingPreset: preset.id }));
+    } else {
+      update((d) => ({ ...d, streamingPresets: d.streamingPresets.map((p) => (p.id === d.activeStreamingPreset ? { ...p, name, updatedAt: now() } : p)) }));
+    }
+    setEdit(null);
+  };
+  const remove = () => {
+    update((d) => ({ ...d, streamingPresets: d.streamingPresets.filter((p) => p.id !== d.activeStreamingPreset), activeStreamingPreset: "" }));
+    setEdit(null);
+  };
+
+  const options: SelectOption[] = [{ value: "", label: presets.length ? "No profile" : "No profiles yet" }, ...presets.map((p) => ({ value: p.id, label: p.name }))];
+  const full = presets.length >= MAX_STREAMING_PRESETS;
+  const nameTaken = (name: string) => presets.some((p) => p.name.trim().toLowerCase() === name.trim().toLowerCase() && !(edit?.kind === "rename" && p.id === active?.id));
+
+  return (
+    <SectionCard title="Settings profiles">
+      <Row
+        title="Profile"
+        titleEnd={modified ? <Badge tone="warning" title="The settings below differ from the saved profile.">modified</Badge> : null}
+        description="Picking a profile loads its settings into this page (everything except the streaming on / off switch). Save the page to keep the change."
+      >
+        <div class="w-64"><Select value={active?.id ?? ""} options={options} onValueChange={use} aria-label="Settings profile" /></div>
+      </Row>
+      {edit && edit.kind !== "delete" ? (
+        <div class="flex flex-wrap items-center gap-2 py-3">
+          <div class="min-w-48 flex-1">
+            <TextField
+              value={edit.name}
+              placeholder="Profile name"
+              onInput={(e) => setEdit({ ...edit, name: (e.currentTarget as HTMLInputElement).value })}
+              onKeyDown={(e) => {
+                if (e.key === "Enter") confirmName();
+                if (e.key === "Escape") setEdit(null);
+              }}
+              aria-label="Profile name"
+            />
+          </div>
+          <Button size="sm" disabled={!edit.name.trim() || nameTaken(edit.name)} onClick={confirmName}>{edit.kind === "new" ? "Create" : "Rename"}</Button>
+          <Button size="sm" variant="ghost" onClick={() => setEdit(null)}>Cancel</Button>
+          {nameTaken(edit.name) ? <span class="w-full text-2xs text-warning">A profile with this name already exists.</span> : null}
+        </div>
+      ) : edit?.kind === "delete" && active ? (
+        <div class="flex flex-wrap items-center gap-2 py-3">
+          <span class="mr-auto text-xs">Delete the profile “{active.name}”? The settings on this page stay as they are.</span>
+          <Button size="sm" variant="danger" onClick={remove}>Delete</Button>
+          <Button size="sm" variant="ghost" onClick={() => setEdit(null)}>Cancel</Button>
+        </div>
+      ) : (
+        <div class="flex flex-wrap items-center gap-2 py-3">
+          <Button size="sm" variant="subtle" disabled={!modified} onClick={saveActive} title={active ? `Store the current settings in “${active.name}”` : "Pick a profile first"}>Update profile</Button>
+          <Button size="sm" variant="subtle" disabled={full} onClick={() => setEdit({ kind: "new", name: "" })} title={full ? `At most ${MAX_STREAMING_PRESETS} profiles` : "Save the current settings as a new profile"}>Save as new…</Button>
+          <Button size="sm" variant="ghost" disabled={!active} onClick={() => active && setEdit({ kind: "rename", name: active.name })}>Rename</Button>
+          <Button size="sm" variant="ghost" className="text-destructive" disabled={!active} onClick={() => setEdit({ kind: "delete" })}><TrashIcon />Delete</Button>
+        </div>
+      )}
+    </SectionCard>
   );
 }
 

@@ -5221,6 +5221,7 @@ var ANALYSIS_RECORD_MAX_BYTES = 512 * 1024;
 var FORK_SETTINGS_PATH = "config/fork.json";
 var FORK_PROFILES_DIR = "fork/profiles/";
 var STREAM_PLACEHOLDER = "[[INLAY_IMAGE_RULES]]";
+var MAX_STREAMING_PRESETS = 30;
 var BLANK_CHARS = "\\s\\u2800\\u3164\\u115f\\u1160\\uffa0\\u200b-\\u200d\\u2060";
 var EDGE_BLANKS = new RegExp(`^[${BLANK_CHARS}]+|[${BLANK_CHARS}]+$`, "gu");
 function trimBlank(value) {
@@ -5356,7 +5357,7 @@ function defaultStreamingSettings() {
   };
 }
 function defaultForkSettings() {
-  return { version: 1, inspectorEnabled: true, reviewImagePrompts: false, blankToSpace: true, promptRules: [], streaming: defaultStreamingSettings() };
+  return { version: 1, inspectorEnabled: true, reviewImagePrompts: false, blankToSpace: true, promptRules: [], streaming: defaultStreamingSettings(), streamingPresets: [], activeStreamingPreset: "" };
 }
 var RULE_MODES = ["append", "prepend", "replace", "find-replace"];
 var INJECTIONS = ["depth", "system-start", "placeholder-only"];
@@ -5427,8 +5428,43 @@ function normalizeForkSettings(value) {
     reviewImagePrompts: bool2(s.reviewImagePrompts, d.reviewImagePrompts),
     blankToSpace: bool2(s.blankToSpace, d.blankToSpace),
     promptRules: Array.isArray(s.promptRules) ? s.promptRules.slice(0, 50).map(normalizePromptRule) : [],
-    streaming: normalizeStreamingSettings(s.streaming)
+    streaming: normalizeStreamingSettings(s.streaming),
+    ...normalizePresets(s.streamingPresets, s.activeStreamingPreset)
   };
+}
+function streamingPresetValues(settings) {
+  const { enabled: _enabled, ...values } = normalizeStreamingSettings(settings);
+  return values;
+}
+function newStreamingPresetId() {
+  return `preset-${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 8)}`;
+}
+function normalizeStreamingPreset(value) {
+  const r = rec2(value);
+  const name = text3(r.name).trim().slice(0, 80);
+  if (!name)
+    return null;
+  return {
+    id: text3(r.id).trim() || newStreamingPresetId(),
+    name,
+    values: streamingPresetValues(normalizeStreamingSettings(r.values)),
+    updatedAt: text3(r.updatedAt) || new Date(0).toISOString()
+  };
+}
+function normalizePresets(list, active) {
+  const presets = [];
+  const ids = new Set;
+  for (const item of Array.isArray(list) ? list : []) {
+    const preset = normalizeStreamingPreset(item);
+    if (!preset || ids.has(preset.id))
+      continue;
+    ids.add(preset.id);
+    presets.push(preset);
+    if (presets.length >= MAX_STREAMING_PRESETS)
+      break;
+  }
+  const id = text3(active);
+  return { streamingPresets: presets, activeStreamingPreset: ids.has(id) ? id : "" };
 }
 var DEFAULT_OUTFIT = "default";
 function outfitKey(name) {

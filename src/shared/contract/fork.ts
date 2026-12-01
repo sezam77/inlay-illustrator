@@ -90,7 +90,23 @@ export interface ForkSettings {
   blankToSpace: boolean;
   promptRules: PromptRule[];
   streaming: StreamingSettings;
+  /** Named streaming setups (everything but the on / off switch). Using one copies its values into `streaming`. */
+  streamingPresets: StreamingPreset[];
+  /** Id of the preset last used or saved; "" = none. */
+  activeStreamingPreset: string;
 }
+
+/** Streaming settings a preset holds: all of them except `enabled`. */
+export type StreamingPresetValues = Omit<StreamingSettings, "enabled">;
+
+export interface StreamingPreset {
+  id: string;
+  name: string;
+  values: StreamingPresetValues;
+  updatedAt: string;
+}
+
+export const MAX_STREAMING_PRESETS = 30;
 
 /** Invisible "space" characters some setups use instead of spaces (braille blank, hangul fillers, zero-width, ...). */
 export const BLANK_CHARS = "\\s\\u2800\\u3164\\u115f\\u1160\\uffa0\\u200b-\\u200d\\u2060";
@@ -252,7 +268,7 @@ export function defaultStreamingSettings(): StreamingSettings {
 }
 
 export function defaultForkSettings(): ForkSettings {
-  return { version: 1, inspectorEnabled: true, reviewImagePrompts: false, blankToSpace: true, promptRules: [], streaming: defaultStreamingSettings() };
+  return { version: 1, inspectorEnabled: true, reviewImagePrompts: false, blankToSpace: true, promptRules: [], streaming: defaultStreamingSettings(), streamingPresets: [], activeStreamingPreset: "" };
 }
 
 const RULE_MODES: readonly PromptRuleMode[] = ["append", "prepend", "replace", "find-replace"];
@@ -330,7 +346,57 @@ export function normalizeForkSettings(value: unknown): ForkSettings {
     blankToSpace: bool(s.blankToSpace, d.blankToSpace),
     promptRules: Array.isArray(s.promptRules) ? s.promptRules.slice(0, 50).map(normalizePromptRule) : [],
     streaming: normalizeStreamingSettings(s.streaming),
+    ...normalizePresets(s.streamingPresets, s.activeStreamingPreset),
   };
+}
+
+/* ------------------------------------------------------------------------------------------------
+ * Streaming presets
+ * ---------------------------------------------------------------------------------------------- */
+
+export function streamingPresetValues(settings: StreamingSettings): StreamingPresetValues {
+  const { enabled: _enabled, ...values } = normalizeStreamingSettings(settings);
+  return values;
+}
+
+/** The streaming settings with a preset's values (the on / off switch stays as it is). */
+export function applyStreamingPreset(settings: StreamingSettings, preset: Pick<StreamingPreset, "values">): StreamingSettings {
+  return normalizeStreamingSettings({ ...preset.values, enabled: settings.enabled });
+}
+
+/** Whether the settings hold exactly the preset's values. */
+export function streamingPresetMatches(settings: StreamingSettings, preset: Pick<StreamingPreset, "values">): boolean {
+  return JSON.stringify(streamingPresetValues(settings)) === JSON.stringify(streamingPresetValues({ ...preset.values, enabled: false }));
+}
+
+export function newStreamingPresetId(): string {
+  return `preset-${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 8)}`;
+}
+
+export function normalizeStreamingPreset(value: unknown): StreamingPreset | null {
+  const r = rec(value);
+  const name = text(r.name).trim().slice(0, 80);
+  if (!name) return null;
+  return {
+    id: text(r.id).trim() || newStreamingPresetId(),
+    name,
+    values: streamingPresetValues(normalizeStreamingSettings(r.values)),
+    updatedAt: text(r.updatedAt) || new Date(0).toISOString(),
+  };
+}
+
+function normalizePresets(list: unknown, active: unknown): Pick<ForkSettings, "streamingPresets" | "activeStreamingPreset"> {
+  const presets: StreamingPreset[] = [];
+  const ids = new Set<string>();
+  for (const item of Array.isArray(list) ? list : []) {
+    const preset = normalizeStreamingPreset(item);
+    if (!preset || ids.has(preset.id)) continue;
+    ids.add(preset.id);
+    presets.push(preset);
+    if (presets.length >= MAX_STREAMING_PRESETS) break;
+  }
+  const id = text(active);
+  return { streamingPresets: presets, activeStreamingPreset: ids.has(id) ? id : "" };
 }
 
 /* ------------------------------------------------------------------------------------------------
