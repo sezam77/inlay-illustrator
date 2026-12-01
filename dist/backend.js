@@ -59477,12 +59477,23 @@ function unescapeHtml(value) {
   return value.replace(/&#10;/gu, `
 `).replace(/&#123;/gu, "{").replace(/&#125;/gu, "}").replace(/&#91;/gu, "[").replace(/&#93;/gu, "]").replace(/&lt;/gu, "<").replace(/&gt;/gu, ">").replace(/&quot;/gu, '"').replace(/&#39;/gu, "'").replace(/&amp;/gu, "&");
 }
-function renderStreamImage(block) {
-  const w = Math.max(1, Math.round(block.width) || 832);
-  const h = Math.max(1, Math.round(block.height) || 1216);
+function streamImageLayout(width, height) {
+  const w = Math.max(1, Math.round(width) || 832);
+  const h = Math.max(1, Math.round(height) || 1216);
   const ratio = `${w}/${h}`;
+  return {
+    w,
+    h,
+    wrapper: "display:flex;flex-direction:column;align-items:center;margin:10px 0;width:100%;",
+    frame: `position:relative;display:block;width:min(var(--ii-am-chat-image-width,70%),calc(min(994px,85vh)*${ratio}));max-width:100%;aspect-ratio:${ratio};overflow:hidden;border-radius:8px;`,
+    img: `display:block;width:100%;height:auto;max-width:100%;max-height:none;aspect-ratio:${ratio};object-fit:contain;border-radius:8px;`
+  };
+}
+var PLACEHOLDER_PIXEL = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR4nGNgYGBgAAAABQABpfZFQAAAAABJRU5ErkJggg==";
+function renderStreamImage(block) {
+  const l = streamImageLayout(block.width, block.height);
   return `${STREAM_MARKER}
-<div class="inlay-stream-image" ${STREAM_BLOCK_ATTR}="true" data-no-island ${STREAM_TAG_ATTR}="${escapeTagAttribute(block.tag)}" data-inlay-stream-image-id="${escapeHtml(block.imageId)}"` + ` style="display:flex;flex-direction:column;align-items:center;margin:10px 0;width:100%;">` + `<span class="inlay-stream-frame" style="position:relative;display:block;width:min(var(--ii-am-chat-image-width,70%),calc(min(994px,85vh)*${ratio}));max-width:100%;aspect-ratio:${ratio};overflow:hidden;border-radius:8px;">` + `<img class="inlay-stream-img" src="${escapeHtml(block.url)}" width="${w}" height="${h}" alt="Illustration" title="${escapeHtml(block.prompt)}" loading="lazy" decoding="async"` + ` style="display:block;width:100%;height:auto;max-width:100%;max-height:none;aspect-ratio:${ratio};object-fit:contain;border-radius:8px;"/></span></div>`;
+<div class="inlay-stream-image" ${STREAM_BLOCK_ATTR}="true" data-no-island ${STREAM_TAG_ATTR}="${escapeTagAttribute(block.tag)}" data-inlay-stream-image-id="${escapeHtml(block.imageId)}"` + ` style="${l.wrapper}">` + `<span class="inlay-stream-frame" style="${l.frame}">` + `<img class="inlay-stream-img" src="${escapeHtml(block.url)}" width="${l.w}" height="${l.h}" alt="Illustration" title="${escapeHtml(block.prompt)}" loading="lazy" decoding="async"` + ` style="${l.img}"/></span></div>`;
 }
 var PLACEHOLDER_TEXT = {
   queued: "Illustration queued",
@@ -59493,12 +59504,18 @@ var PLACEHOLDER_TEXT = {
   missing: "Illustration not rendered"
 };
 function renderPlaceholder(state2, names, detail = "", width = 832, height = 1216) {
-  const ratio = `${Math.max(1, width)}/${Math.max(1, height)}`;
   const who = names.length ? ` · ${names.join(", ")}` : "";
   const tone = state2 === "failed" ? "var(--lumiverse-danger,#ef7f86)" : "var(--lumiverse-text-muted,#bca98c)";
-  const info = detail ? `<br><small style="opacity:.75;">${escapeHtml(detail.slice(0, 200))}</small>` : "";
+  const label = escapeHtml(PLACEHOLDER_TEXT[state2] + who);
+  const box2 = `align-items:center;justify-content:center;text-align:center;padding:12px;box-sizing:border-box;border:1px dashed ${tone};border-radius:8px;color:${tone};font-size:.85em;background:color-mix(in srgb,${tone} 7%,transparent);`;
   const active = state2 === "queued" || state2 === "rendering" || state2 === "review";
-  return `<div class="inlay-stream-placeholder" data-no-island data-inlay-stream-state="${state2}" style="display:flex;justify-content:center;margin:10px 0;width:100%;">` + `<span style="display:flex;align-items:center;justify-content:center;text-align:center;width:min(var(--ii-am-chat-image-width,70%),calc(min(420px,45vh)*${ratio}));max-width:100%;aspect-ratio:${active ? ratio : "auto"};min-height:56px;padding:12px;box-sizing:border-box;border:1px dashed ${tone};border-radius:8px;color:${tone};font-size:.85em;background:color-mix(in srgb,${tone} 7%,transparent);">` + `${escapeHtml(PLACEHOLDER_TEXT[state2] + who)}${info}</span></div>`;
+  if (active) {
+    const l = streamImageLayout(width, height);
+    return `<div class="inlay-stream-placeholder" data-no-island data-inlay-stream-state="${state2}" style="${l.wrapper}">` + `<span class="inlay-stream-frame" style="${l.frame}">` + `<img src="${PLACEHOLDER_PIXEL}" width="${l.w}" height="${l.h}" alt="" aria-hidden="true" style="${l.img}pointer-events:none;"/>` + `<span role="status" style="position:absolute;inset:0;display:flex;${box2}">${label}</span></span></div>`;
+  }
+  const ratio = `${Math.max(1, width)}/${Math.max(1, height)}`;
+  const info = detail ? `<br><small style="opacity:.75;">${escapeHtml(detail.slice(0, 200))}</small>` : "";
+  return `<div class="inlay-stream-placeholder" data-no-island data-inlay-stream-state="${state2}" style="display:flex;justify-content:center;margin:10px 0;width:100%;">` + `<span style="display:flex;width:min(var(--ii-am-chat-image-width,70%),calc(min(420px,45vh)*${ratio}));max-width:100%;min-height:56px;${box2}">` + `${label}${info}</span></div>`;
 }
 function restoreStreamBlocks(text6, keepTags) {
   if (!text6.includes("inlay_stream"))
