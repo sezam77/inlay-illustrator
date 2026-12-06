@@ -2358,7 +2358,7 @@ function jsonClone2(value) {
 
 // src/backend/rpc/handlers/core.ts
 var EXTENSION_VERSION = "0.10.0";
-var REQUIRED_PERMISSIONS = ["interceptor", "image_gen", "chat_mutation", "images", "chats", "characters", "personas", "app_manipulation"];
+var REQUIRED_PERMISSIONS = ["generation", "interceptor", "image_gen", "chat_mutation", "images", "chats", "characters", "personas", "app_manipulation"];
 function requireId(value, name) {
   const id = str(value);
   if (!id)

@@ -9,8 +9,8 @@ import type { HandlerGroup, RpcContext } from "../types.js";
 import { asRecord, deepMergePatch, jsonClone, str } from "../../services/util.js";
 
 export const EXTENSION_VERSION = "0.10.0";
-/** Spindle permissions the backend features need (spindle.json). `app_manipulation` is the overlay mount (frontend). */
-export const REQUIRED_PERMISSIONS = ["interceptor", "image_gen", "chat_mutation", "images", "chats", "characters", "personas", "app_manipulation"] as const;
+/** Spindle permissions the backend features need (spindle.json). `generation` delivers GENERATION_* / STREAM_TOKEN_RECEIVED; `app_manipulation` is the overlay mount (frontend). */
+export const REQUIRED_PERMISSIONS = ["generation", "interceptor", "image_gen", "chat_mutation", "images", "chats", "characters", "personas", "app_manipulation"] as const;
 
 function requireId(value: unknown, name: string): string {
   const id = str(value);
