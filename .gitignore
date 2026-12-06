@@ -6,5 +6,8 @@ eval-results/raw/
 eval-results/image-study/raw/
 tmp-audit/
 
+# Local agent instructions, not published
+AGENTS.md
+
 # Build output of `bun run css` (imported as text by the frontend bundle)
 src/frontend/overlay/styles/overlay.generated.css
