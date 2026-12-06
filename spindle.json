@@ -1,7 +1,6 @@
 {
   "version": "0.10.0-fork.1",
   "name": "Inlay Illustrator (fork)",
-  "dev_mode": true,
   "identifier": "inlay_illustrator",
   "author": "japolino",
   "github": "https://github.com/japolino/inlay-illustrator",
