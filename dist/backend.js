@@ -5294,7 +5294,7 @@ Known characters (already stored, do not describe again): {{known_characters}}
   c. each visible character's expression, gaze, pose and action (smile, blush, looking at viewer, sitting, holding phone, reaching towards viewer, ...), and clothing changes.
 - Tags only: no names and no sentences anywhere in the tags. Write "sleeve grab", not "she grabs my sleeve". Never repeat appearance or character tags; they are inserted automatically.
 - At most {{max_images}} illustrations per reply. Never mention profiles, tags or illustrations in the story text.`;
-var DEFAULT_STREAM_INSTRUCTION = `[Illustration directives]
+var LEGACY_STREAM_INSTRUCTION_V4 = `[Illustration directives]
 You can place illustrations inside your reply. An anime image model that understands Danbooru tags renders them; the reader only sees the finished picture, never these tags.
 
 Point of view: every illustration shows what {{user}} sees, through {{user}}'s own eyes. {{user}} is the camera, not a character: never write a profile for {{user}}, never put {{user}} inside [ ], never describe {{user}}'s looks. If part of {{user}}'s body is in frame, tag only that part (pov hands, holding hands, ...).
@@ -5320,6 +5320,37 @@ Known characters and their outfits (already stored, do not describe again): {{kn
   c. each visible character's expression, gaze, pose and action (smile, blush, looking at viewer, sitting, holding phone, reaching towards viewer, ...), and the state of their clothes (wet clothes, open jacket, ...).
 - Tags only: no names and no sentences anywhere in the tags. Write "sleeve grab", not "she grabs my sleeve". Never repeat body, outfit or character tags; they are inserted automatically.
 - At most {{max_images}} illustrations per reply. Never mention profiles, tags or illustrations in the story text.`;
+var DEFAULT_STREAM_INSTRUCTION = `[Illustration directives]
+You can place illustrations inside your reply. An anime image model that understands Danbooru tags renders them; the reader only sees the finished picture, never these tags.
+
+{{persona_rules}}
+
+1. Character profiles. At the very start of your reply, for every character who will appear in an illustration and is NOT in the known list below, write two hidden profiles, their look and their usual outfit:
+<inlay-char name="Name" tag="character tag">body tags</inlay-char>
+<inlay-char name="Name.default">outfit tags</inlay-char>
+- tag: only for a character from an existing anime, game, manga or other franchise: their Danbooru character tag, lowercase, normally the name followed by the franchise in parentheses, e.g. tag="ichika (blue archive)". Leave tag out for original characters.
+- Body tags: Danbooru tags, comma-separated, permanent look only, 6 to 12 tags. First the count tag (1girl, 1boy or 1other), then hair colour, length and style, eye colour, distinctive features (halo, horns, wings, ...), body type. No clothing.
+- Outfit tags: only clothes and accessories, 4 to 10 tags.
+- When a character changes into an outfit that is not among their known outfits (swimsuit, pajamas, yukata, ...), write it before the illustration that shows it: <inlay-char name="Name.swimsuit">outfit tags</inlay-char>. Outfit names are one lowercase word.
+- No pose, expression, action, place or anything else that belongs to a scene.
+Known characters and their outfits (already stored, do not describe again): {{known_characters}}
+
+2. Illustrations. At a moment worth showing, on its own line, write:
+{[Name1, Name2.outfit] count tags, rating, scene tags}
+- Inside [ ]: the profiled characters visible in the picture, comma-separated. Add .outfit to a name for what they wear right now, e.g. [Ichika.swimsuit, Asuna]; a name without .outfit wears their default outfit. Use [] when no character is visible (scenery).
+- First the count tags of the visible characters (1girl, 2girls, 1boy, solo, ...).
+- Then exactly one rating tag from: {{rating_tags}}.
+- Then the scene, as Danbooru tags, in this order:
+  a. camera: pov, framing (close-up, upper body, cowboy shot, full body, wide shot), angle (from above, from below, dutch angle) when it matters;
+  b. background: indoors or outdoors, the exact place (classroom, cafe, alley, bedroom, city street, ...), at least four concrete things in it (brick wall, window, desk, trees, crowd, neon lights, ...), time of day, weather, lighting (sunlight, backlighting, dim lighting, sunset, ...);
+  c. each visible character's expression, gaze, pose and action (smile, blush, looking at viewer, sitting, holding phone, reaching towards viewer, ...), and the state of their clothes (wet clothes, open jacket, ...).
+- Tags only: no names and no sentences anywhere in the tags. Write "sleeve grab", not "she grabs my sleeve". Never repeat body, outfit or character tags; they are inserted automatically.
+- At most {{max_images}} illustrations per reply. Never mention profiles, tags or illustrations in the story text.`;
+var STREAM_POV_RULES = "Point of view: every illustration shows what {{user}} sees, through {{user}}'s own eyes. {{user}} is the camera, not a character: never write a profile for {{user}}, never put {{user}} inside [ ], never describe {{user}}'s looks, never count {{user}} in the count tags. If part of {{user}}'s body is in frame, tag only that part (pov hands, holding hands, ...).";
+var STREAM_PERSONA_RULES = `{{user}} (the user's own character) is drawn like every other character. Their look comes from {{user}}'s persona description you already have.
+- If {{user}} is not in the known list below, write {{user}}'s profiles in this reply, even before {{user}} appears in an illustration: body tags as <inlay-char name="{{user}}">...</inlay-char> and their usual outfit as <inlay-char name="{{user}}.default">...</inlay-char>, following the same rules as for the other characters. New outfits for {{user}} work the same way too.
+- When {{user}} is visible in an illustration, put {{user}} inside [ ] (with .outfit when needed) and count them in the count tags.
+- An illustration may also show the scene through {{user}}'s own eyes: then leave {{user}} out of [ ] and the count tags, and tag only the parts of their body in frame (pov hands, holding hands, ...).`;
 var DEFAULT_COMPOSE_TEMPLATE = "{quality}, {rating}, {before}, {character_tags}, {artist}, {appearance}, {after}. {description}";
 var DEFAULT_NOVELAI_CHARACTER_TEMPLATE = "{gender}, {tag}, {tags}, {outfit}";
 var LEGACY_CHARACTER_TEMPLATES = ["{tags}", "{tag}, {tags}"];
@@ -5338,6 +5369,7 @@ function defaultStreamingSettings() {
     depth: 1,
     instruction: DEFAULT_STREAM_INSTRUCTION,
     knownWithTags: false,
+    personaProfiles: false,
     ratingTags: "general, sensitive, questionable, explicit, sfw, nsfw, safe",
     composeTemplate: DEFAULT_COMPOSE_TEMPLATE,
     characterTemplate: "{tag}, {tags}, {outfit}",
@@ -5390,7 +5422,7 @@ function normalizePromptRule(value, index = 0) {
 function isLegacyInstruction(value) {
   const v = value.replace(/\r\n?/gu, `
 `).trim();
-  return v === LEGACY_STREAM_INSTRUCTION || v === LEGACY_STREAM_INSTRUCTION_V2 || v === LEGACY_STREAM_INSTRUCTION_V3;
+  return v === LEGACY_STREAM_INSTRUCTION || v === LEGACY_STREAM_INSTRUCTION_V2 || v === LEGACY_STREAM_INSTRUCTION_V3 || v === LEGACY_STREAM_INSTRUCTION_V4;
 }
 function normalizeStreamingSettings(value) {
   const d = defaultStreamingSettings();
@@ -5401,6 +5433,7 @@ function normalizeStreamingSettings(value) {
     depth: int(s.depth, d.depth, 0, 50),
     instruction: !text3(s.instruction).trim() || isLegacyInstruction(text3(s.instruction)) ? d.instruction : text3(s.instruction),
     knownWithTags: bool2(s.knownWithTags, d.knownWithTags),
+    personaProfiles: bool2(s.personaProfiles, d.personaProfiles),
     ratingTags: typeof s.ratingTags === "string" ? s.ratingTags : d.ratingTags,
     composeTemplate: text3(s.composeTemplate).trim() && text3(s.composeTemplate).trim() !== LEGACY_COMPOSE_TEMPLATE ? text3(s.composeTemplate) : d.composeTemplate,
     characterTemplate: text3(s.characterTemplate).trim() && !LEGACY_CHARACTER_TEMPLATES.includes(text3(s.characterTemplate).trim()) ? text3(s.characterTemplate) : d.characterTemplate,
@@ -59502,7 +59535,7 @@ function composeStreamPrompt(tag, settings, profiles, options = {}) {
   const outfitSlot = settings.characterTemplate.includes("{outfit}");
   const naiOutfitSlot = settings.novelaiCharacterTemplate.includes("{outfit}");
   for (const name of tag.names) {
-    if (options.userName && (isUserName(name, options.userName) || isUserName(splitOutfitName(name).name, options.userName)))
+    if (!settings.personaProfiles && options.userName && (isUserName(name, options.userName) || isUserName(splitOutfitName(name).name, options.userName)))
       continue;
     const { profile, outfitTags, unknownOutfit } = resolveCharacter(name, profiles);
     if (!profile || !profile.tags && !profile.tag && !outfitTags) {
@@ -59642,7 +59675,7 @@ function bakedStreamBlocks(text6) {
   return out;
 }
 function renderInstruction(settings, profiles, userName = "") {
-  const shown = userName ? profiles.filter((p) => !isUserName(p.name, userName)) : profiles;
+  const shown = userName && !settings.personaProfiles ? profiles.filter((p) => !isUserName(p.name, userName)) : profiles;
   const withOutfits = shown.some((p) => p.outfits.length);
   const known = shown.length ? shown.map((p) => {
     const look = settings.knownWithTags && (p.tags || p.tag) ? ` (${[p.tag, p.tags].filter(Boolean).join(", ")})` : "";
@@ -59650,7 +59683,11 @@ function renderInstruction(settings, profiles, userName = "") {
     return `${p.name}${look}${outfits}`;
   }).join(settings.knownWithTags || withOutfits ? "; " : ", ") : "none yet";
   const ratings = splitCsv(settings.ratingTags).join(", ") || "sfw, nsfw";
-  return settings.instruction.replace(/\{\{known_characters\}\}/gu, known).replace(/\{\{rating_tags\}\}/gu, ratings).replace(/\{\{max_images\}\}/gu, String(settings.maxImagesPerReply)).replace(/\{\{user\}\}/giu, userName || "the user");
+  const personaRules = settings.personaProfiles ? STREAM_PERSONA_RULES : STREAM_POV_RULES;
+  const template = settings.instruction.includes("{{persona_rules}}") || !settings.personaProfiles ? settings.instruction : `${settings.instruction.trimEnd()}
+
+${personaRules}`;
+  return template.replace(/\{\{persona_rules\}\}/gu, personaRules).replace(/\{\{known_characters\}\}/gu, known).replace(/\{\{rating_tags\}\}/gu, ratings).replace(/\{\{max_images\}\}/gu, String(settings.maxImagesPerReply)).replace(/\{\{user\}\}/giu, userName || "the user");
 }
 
 // src/backend/fork/streaming.ts
@@ -59803,7 +59840,7 @@ function createStreamingController(services2) {
     for (const p of found)
       gen.seenProfiles.add(profileSeenKey(p));
     const work = gen.userName.then(async (userName) => {
-      const fresh = userName ? found.filter((p) => !isUserName(p.name, userName)) : found;
+      const fresh = userName && !gen.settings.personaProfiles ? found.filter((p) => !isUserName(p.name, userName)) : found;
       if (!fresh.length)
         return;
       const items = fresh.map((p) => ({ name: p.name, aliases: p.aliases, tag: p.tag, tags: p.tags, outfit: p.outfit }));

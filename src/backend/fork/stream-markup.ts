@@ -10,7 +10,7 @@
  * renders placeholders / images over the tags while the message streams, and finally bakes image blocks into the
  * stored message. Block markers deliberately avoid "inlay-illustrator" so the upstream strip never touches them.
  */
-import { BLANK_CHARS, DEFAULT_OUTFIT, findProfileOutfit, splitOutfitName, trimBlank, type StreamImageTarget, type StreamingSettings, type StreamProfile } from "../../shared/contract/fork.js";
+import { BLANK_CHARS, DEFAULT_OUTFIT, findProfileOutfit, splitOutfitName, STREAM_PERSONA_RULES, STREAM_POV_RULES, trimBlank, type StreamImageTarget, type StreamingSettings, type StreamProfile } from "../../shared/contract/fork.js";
 
 const BLANK_RUN = new RegExp(`[${BLANK_CHARS}]+`, "gu");
 
@@ -261,6 +261,7 @@ export interface ComposedStreamPrompt {
 }
 
 export interface ComposeStreamOptions {
+  /** The persona's name: left out of the picture (POV) unless `settings.personaProfiles` is on. */
   userName?: string;
   /** The image connection (default: a flat prompt as for ComfyUI). */
   target?: StreamImageTarget;
@@ -315,8 +316,8 @@ export function composeStreamPrompt(
   const outfitSlot = settings.characterTemplate.includes("{outfit}");
   const naiOutfitSlot = settings.novelaiCharacterTemplate.includes("{outfit}");
   for (const name of tag.names) {
-    // POV: the user is the camera; their appearance never goes into the picture.
-    if (options.userName && (isUserName(name, options.userName) || isUserName(splitOutfitName(name).name, options.userName))) continue;
+    // POV: the user is the camera; their appearance never goes into the picture (unless persona profiles are on).
+    if (!settings.personaProfiles && options.userName && (isUserName(name, options.userName) || isUserName(splitOutfitName(name).name, options.userName))) continue;
     const { profile, outfitTags, unknownOutfit } = resolveCharacter(name, profiles);
     if (!profile || (!profile.tags && !profile.tag && !outfitTags)) {
       missing.push(name);
@@ -541,7 +542,8 @@ export function bakedStreamBlocks(text: string): Array<{ start: number; end: num
 
 /** Instruction text for the roleplay model. */
 export function renderInstruction(settings: StreamingSettings, profiles: readonly StreamProfile[], userName = ""): string {
-  const shown = userName ? profiles.filter((p) => !isUserName(p.name, userName)) : profiles;
+  // POV mode: the persona is never profiled, so it is not listed (an old persona profile would only confuse the model).
+  const shown = userName && !settings.personaProfiles ? profiles.filter((p) => !isUserName(p.name, userName)) : profiles;
   const withOutfits = shown.some((p) => p.outfits.length);
   const known = shown.length
     ? shown
@@ -555,7 +557,11 @@ export function renderInstruction(settings: StreamingSettings, profiles: readonl
         .join(settings.knownWithTags || withOutfits ? "; " : ", ")
     : "none yet";
   const ratings = splitCsv(settings.ratingTags).join(", ") || "sfw, nsfw";
-  return settings.instruction
+  const personaRules = settings.personaProfiles ? STREAM_PERSONA_RULES : STREAM_POV_RULES;
+  // A custom instruction without the placeholder still gets the persona rules when they are on.
+  const template = settings.instruction.includes("{{persona_rules}}") || !settings.personaProfiles ? settings.instruction : `${settings.instruction.trimEnd()}\n\n${personaRules}`;
+  return template
+    .replace(/\{\{persona_rules\}\}/gu, personaRules)
     .replace(/\{\{known_characters\}\}/gu, known)
     .replace(/\{\{rating_tags\}\}/gu, ratings)
     .replace(/\{\{max_images\}\}/gu, String(settings.maxImagesPerReply))

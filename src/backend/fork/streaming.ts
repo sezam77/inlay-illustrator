@@ -76,7 +76,7 @@ interface GenState {
   seenProfiles: Set<string>;
   overCap: Set<string>;
   scopeKey: Promise<string>;
-  /** The chat's persona name (POV: never drawn, never profiled). */
+  /** The chat's persona name (POV: never drawn, never profiled; persona profiles on: profiled like everyone). */
   userName: Promise<string>;
   profiles: StreamProfile[];
   /** Profiles the model wrote in this reply (re-applied when the stored list arrives later). */
@@ -273,12 +273,12 @@ export function createStreamingController(services: BackendServices): StreamingC
     }
   }
 
-  /** Merges profiles the model just wrote into this reply's set and stores them (the user's own profile is skipped). */
+  /** Merges profiles the model just wrote into this reply's set and stores them (the user's own profile is skipped unless persona profiles are on). */
   function storeProfiles(gen: GenState, found: ReturnType<typeof findProfiles>): void {
     for (const p of found) gen.seenProfiles.add(profileSeenKey(p));
     // Set synchronously: a job started by the same scan waits for this merge.
     const work = gen.userName.then(async (userName) => {
-      const fresh = userName ? found.filter((p) => !isUserName(p.name, userName)) : found;
+      const fresh = userName && !gen.settings.personaProfiles ? found.filter((p) => !isUserName(p.name, userName)) : found;
       if (!fresh.length) return;
       const items: ModelProfileItem[] = fresh.map((p) => ({ name: p.name, aliases: p.aliases, tag: p.tag, tags: p.tags, outfit: p.outfit }));
       gen.written.push(...items);

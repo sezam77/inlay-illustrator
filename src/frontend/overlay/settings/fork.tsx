@@ -198,9 +198,15 @@ export function ForkStreamingPage() {
 
       <SectionCard title="Instruction for the roleplay model" end={<Button variant="ghost" size="sm" onClick={() => set({ instruction: DEFAULT_STREAM_INSTRUCTION })}>Reset to default</Button>}>
         <div class="grid gap-2 py-3">
-          <p class="text-2xs text-muted-foreground">Placeholders: <code>{"{{known_characters}}"}</code> (stored profiles), <code>{"{{rating_tags}}"}</code>, <code>{"{{max_images}}"}</code>.</p>
+          <p class="text-2xs text-muted-foreground">Placeholders: <code>{"{{known_characters}}"}</code> (stored profiles), <code>{"{{rating_tags}}"}</code>, <code>{"{{max_images}}"}</code>, <code>{"{{persona_rules}}"}</code> (point-of-view rules or persona rules, see the persona switch below), <code>{"{{user}}"}</code> (persona name).</p>
           <TextArea rows={16} className="min-h-80 font-mono" value={s.instruction} onInput={(e) => set({ instruction: (e.currentTarget as HTMLTextAreaElement).value })} aria-label="Instruction" />
         </div>
+        <SwitchRow
+          title="Persona profiles"
+          description="The model also writes a profile and outfits for your persona (from the persona description it already has) and can draw your persona in the illustrations. Off: your persona is the camera and never drawn. A custom instruction without {{persona_rules}} gets the persona rules added at the end; remove its own point-of-view paragraph."
+          checked={s.personaProfiles}
+          onCheckedChange={(personaProfiles) => set({ personaProfiles })}
+        />
         <SwitchRow title="List appearance tags of known characters" description="Show the model each stored profile's tags, not just the names. Costs more tokens." checked={s.knownWithTags} onCheckedChange={(knownWithTags) => set({ knownWithTags })} />
         <Row title="Preview for the current chat" description="The exact text the model gets now (saved settings + stored profiles).">
           <Button variant="subtle" disabled={previewBusy} onClick={() => void loadPreview()}>{previewBusy ? <SpinnerIcon /> : null}Show</Button>
