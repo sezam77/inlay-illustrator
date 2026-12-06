@@ -1,13 +1,15 @@
 import { describe, expect, test } from "bun:test";
 import { createRequest, isRpcResponse, RPC_METHODS, RPC_MESSAGE_TYPE, type RpcMethod } from "../../shared/contract/index.js";
-import { createFakeServices } from "../testing/fake-services.js";
+import { createServices } from "../services/index.js";
+import { createFakeHost } from "../testing/fake-host.js";
 import { fail } from "./errors.js";
 import { HANDLER_GROUPS } from "./handlers/index.js";
 import { createRouter } from "./router.js";
 import type { HandlerGroup, RpcContext } from "./types.js";
 
 function setup(handlers: HandlerGroup) {
-  const fx = createFakeServices();
+  const fake = createFakeHost();
+  const fx = { services: createServices(fake.host, fake.userId) };
   const sent: Array<{ payload: any; userId?: string }> = [];
   const contexts: Array<{ userId: string; meta: unknown }> = [];
   const router = createRouter({
@@ -34,7 +36,7 @@ describe("rpc router", () => {
     const sent: Array<{ requestId: string; userId?: string; options?: { frontendSessionId?: string } }> = [];
     const router = createRouter({
       host: { sendToFrontend: (payload: any, userId?: string, options?: { frontendSessionId?: string }) => void sent.push({ requestId: payload.requestId, userId, options }) },
-      getContext: () => ({ ...createFakeServices().services, modules: {} }) as RpcContext,
+      getContext: () => ({ ...createServices(createFakeHost().host, "u1"), modules: {} }) as RpcContext,
       handlers: { "logs.clear": () => ({ ok: true as const }) },
     });
     await router.handleFrontendMessage(createRequest("logs.clear", {}, "r1"), "u1", "tab-2");
@@ -97,12 +99,8 @@ describe("rpc router", () => {
     expect([...owners.keys()].filter((m) => !(RPC_METHODS as readonly string[]).includes(m))).toEqual([]);
   });
 
-  // PENDING until the pipeline (chat.ts) and analysis (workspace.ts) handler groups land. Run with INLAY_STRICT_HANDLERS=1
-  // to enforce; without it the test only reports the methods that still have no handler.
-  test("every RPC method has exactly one handler (strict with INLAY_STRICT_HANDLERS=1)", () => {
+  test("every RPC method has a handler", () => {
     const handled = new Set(Object.values(HANDLER_GROUPS).flatMap((h) => Object.keys(h)));
-    const missing = (RPC_METHODS as readonly RpcMethod[]).filter((m) => !handled.has(m));
-    if (process.env.INLAY_STRICT_HANDLERS === "1") expect(missing).toEqual([]);
-    else if (missing.length) console.warn(`[router.test] PENDING: ${missing.length} RPC methods without handler: ${missing.join(", ")}`);
+    expect((RPC_METHODS as readonly RpcMethod[]).filter((m) => !handled.has(m))).toEqual([]);
   });
 });

@@ -7,11 +7,11 @@ export interface RpcContext extends BackendServices {
   /** Frontend client id from `session.hello` (if any). */
   clientId?: string;
   frontendSessionId?: string;
-  /** Feature modules registered at startup (pipeline, analysis, ...), looked up by handlers. */
+  /** Feature modules registered at startup (streaming), looked up by handlers. */
   modules: BackendModules;
 }
 
-/** Feature controllers per user. Each module owner declares its entry by declaration merging (see pipeline/analysis index). */
+/** Feature controllers per user. Each module owner declares its entry by declaration merging (see fork/index.ts). */
 // eslint-disable-next-line @typescript-eslint/no-empty-interface
 export interface BackendModules {}
 

@@ -1,12 +1,9 @@
-/**
- * Shared building blocks of the settings pages (Asset Maid `i5`/`n0`/`XI`/`k0t`/`C0t`/`u5`/`ib`/`FH`/`Bn`/`Un`/`$H`,
- * AssetMaid.pretty.js 141306-141470, 143053-143072, 62305-62359, 62900-62921, 144892).
- */
+/** Shared building blocks of the settings pages (layouts inherited from the Asset Maid port). */
 import type { ComponentChildren, JSX } from "preact";
 import { useEffect, useId, useState } from "preact/hooks";
-import { Button, CheckIcon, IconButton, Slider, StopIcon, Switch, TextField, cn } from "../ui/index.js";
+import { Button, CheckIcon, IconButton, Switch, TextField, cn } from "../ui/index.js";
 import { COMMON_LABELS as C } from "./labels.js";
-import { MinusIcon, PlusIcon, SaveIcon, SparkleIcon, SpinnerIcon } from "./icons.js";
+import { MinusIcon, PlusIcon, SaveIcon, SpinnerIcon } from "./icons.js";
 
 /** Settings page frame: header (`C0t`) + centred body (max-w-190). */
 export function SettingsFrame({ section, title, actions, banner, children, className }: {
@@ -107,42 +104,6 @@ export function SwitchRow({ title, titleEnd, description, checked, disabled, onC
     <Row title={title} titleEnd={titleEnd} description={description} {...rest}>
       <Switch checked={checked} disabled={disabled} aria-label={title} onCheckedChange={onCheckedChange} />
     </Row>
-  );
-}
-
-/** Slider with a local value that commits on release (`k0t` + `zwe`). */
-export function CommitSlider({ value, min, max, step, label, format, disabled, onCommit, className }: {
-  value: number;
-  min: number;
-  max: number;
-  step: number;
-  label: string;
-  format: (value: number) => string;
-  disabled?: boolean;
-  onCommit: (value: number) => void;
-  className?: string;
-}) {
-  const [draft, setDraft] = useState(value);
-  useEffect(() => setDraft(value), [value]);
-  return (
-    <div class={cn("flex h-8 w-full items-center gap-3", className)}>
-      <Slider aria-label={label} value={draft} min={min} max={max} step={step} disabled={disabled} onValueChange={setDraft}
-        onValueCommit={(next) => { if (next !== value) onCommit(next); }} />
-      <span class="w-12 shrink-0 text-right text-xs tabular-nums text-muted-foreground">{format(draft)}</span>
-    </div>
-  );
-}
-
-/** Slider row (`k0t`, inline layout). */
-export function SliderRow({ title, description, ...slider }: { title: string; description?: string } & Omit<Parameters<typeof CommitSlider>[0], "label">) {
-  return (
-    <div class="grid min-h-14 w-full grid-cols-[minmax(0,1fr)_minmax(7rem,40%)] items-center gap-4 py-3 mobile:grid-cols-1 mobile:gap-2">
-      <div class="min-w-0">
-        <strong class="block text-xs font-bold">{title}</strong>
-        {description ? <span class="mt-0.5 block max-w-140 text-xs leading-relaxed text-muted-foreground">{description}</span> : null}
-      </div>
-      <CommitSlider label={title} {...slider} />
-    </div>
   );
 }
 
@@ -262,24 +223,6 @@ export function Stepper({ value, label, format, min, max, decreaseLabel, increas
   );
 }
 
-/** Analyze / stop button (`$H`). */
-export function AnalyzeButton({ running, disabled, title, labels, onRun, onCancel }: {
-  running: boolean;
-  disabled?: boolean;
-  title?: string;
-  labels: { analyze: string; stop: string; stopAnalysis: string };
-  onRun: () => void;
-  onCancel: () => void;
-}) {
-  return (
-    <Button variant="commandAction" disabled={disabled} onClick={running ? onCancel : onRun}
-      aria-label={running ? labels.stopAnalysis : labels.analyze} title={running ? labels.stopAnalysis : title ?? labels.analyze}>
-      {running ? <StopIcon /> : <SparkleIcon className="text-primary" />}
-      {running ? labels.stop : labels.analyze}
-    </Button>
-  );
-}
-
 /** Large radio card (analysis profile `jwe`, image provider `oxt`). */
 export function ChoiceCard({ selected, label, description, onSelect, gradient, image, monogram, disabled, ...rest }: {
   selected: boolean;
@@ -354,16 +297,6 @@ export function LoadingBox({ label = C.loading }: { label?: string }) {
     <div class="grid min-h-40 place-items-center rounded-lg bg-card text-muted-foreground" role="status" aria-busy="true">
       <SpinnerIcon className="size-5" />
       <span class="sr-only">{label}</span>
-    </div>
-  );
-}
-
-/** Error box with a reload button (`N0e` error state). */
-export function ErrorBox({ message, onRetry }: { message: string; onRetry?: () => void }) {
-  return (
-    <div class="grid justify-items-start gap-3 rounded-lg bg-card p-4" role="alert">
-      <p class="text-xs text-destructive">{message}</p>
-      {onRetry ? <Button variant="subtle" onClick={onRetry}>{C.reload}</Button> : null}
     </div>
   );
 }

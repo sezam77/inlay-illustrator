@@ -1,52 +1,37 @@
-# Inlay Illustrator
+# Inlay Illustrator (streaming build)
 
-Inlay Illustrator draws illustrations into your Lumiverse chats and manages the look of your characters. Version 0.10
-replaces the old Lightboard pipeline of 0.9.x.
+A stripped-down fork of Inlay Illustrator for Lumiverse that keeps only **streaming mode**: your roleplay model writes
+image tags while it replies, and the extension renders them with your Lumiverse NovelAI or ComfyUI connection as soon as
+each tag is complete.
 
-## What it does
+The analyzer pipeline, character asset workspace, Maid Atelier, zoom viewer, count panel and image puppet of upstream
+Inlay Illustrator are not part of this build.
 
-- **Scene illustrations.** After a reply, an LLM analyzer reads the message and plans images for its paragraphs. The images
-  are generated with your Lumiverse image connection and shown between the paragraphs. The image blocks are removed
-  from the prompt before every LLM request, so the model never sees them.
-- **Chat controls.** Under each reply: generate, reroll, retry and cancel, plus a revision pager. On each image: previous /
-  next image, regenerate, and a click opens the zoom viewer.
-- **Zoom viewer.** Image history, prompt editing, character coordinates, seed and size, artist and outfit choice,
-  AI prompt edit, delete image or slot, and the accumulated chat state.
-- **Character asset manager.** A full-screen workspace per character: roster (lorebook characters, custom characters,
-  personas), prompt analysis from text or images, forms and outfits, reference images, outfit image generation,
-  artist presets, per-character settings.
-- **Count panel** in the chat: how many images per reply (fixed, range or automatic) and the scene preset.
+## How it works
+
+- **Instruction.** Before every generation, an interceptor injects the streaming instruction (at a depth, into the main
+  system prompt, or wherever you put `[[INLAY_IMAGE_RULES]]`). It lists the characters already known in this chat.
+- **Profiles.** At the start of a reply the model writes hidden profiles for new characters and outfits:
+  `<inlay-char name="Mika" tag="mika (blue archive)">body tags</inlay-char>`, `<inlay-char name="Mika.swimsuit">outfit tags</inlay-char>`.
+  They are stored per chat and hidden from the message.
+- **Image tags.** Where a picture fits, the model writes `{[Mika.swimsuit, Asuna] 2girls, rating, scene tags}`. Each finished
+  tag is composed (rating split, quality and artist tags, the characters' stored look and outfit, NovelAI character prompts
+  on V4+) and sent to the image model while the text keeps streaming. A placeholder shows until the picture replaces the tag.
+- **History.** Older replies show the model their tags instead of the images, so it keeps the format.
+- Stopping, swiping or regenerating cancels the images that are not done. Click a streamed image to render it again, copy
+  its prompt or open it.
 
 ## Setup
 
-1. Install the extension and grant its permissions. `app_manipulation` is a privileged permission: an admin must
-   approve it. Without it, the workspace opens in a full-screen float widget (`ui_panels`) instead.
-2. Open the workspace and go to **Settings**.
-3. **Model settings:** choose the Lumiverse connection profile (and model) for the analyzer. JSON mode and a vision
-   model give the best results. Use **Message test** to check it.
-4. **Image generation model settings:** choose a Lumiverse image generation connection. NovelAI (V4.5 / V4) gets the full
-   feature set (character prompts, coordinates, director references). ComfyUI and other providers get a flat prompt.
-5. In the workspace, select the character, register the roster entries you want illustrated, and run the prompt
-   analysis on the **Assets** or **Prompts** tab.
-6. Automatic generation is on by default. Turn it on or off in the drawer tab.
+1. Install the extension and grant its permissions. `app_manipulation` is privileged (an admin approves it); without it the
+   settings open in a full-screen float widget (`ui_panels`).
+2. Drawer tab **Inlay Illustrator** → **Open settings**.
+3. **Image generation:** pick a Lumiverse NovelAI or ComfyUI connection, the model, and the sampling / workflow settings.
+4. **Streaming mode:** turn it on, adjust the instruction, rating / quality / artist tags, prompt template and image size.
+   The drawer tab also has an on / off switch.
 
-## Open the workspace
-
-- Drawer tab **Inlay Illustrator** → **Open Inlay Illustrator**.
-- Input-bar action **Inlay Illustrator**.
-- Click an illustration in a message to open the image viewer (zoom) on that chat's images.
-
-The count toggle above the composer sets how many images a message gets. Its expanded panel also has a button that
-illustrates the latest reply (or rerolls it when it has images). The drawer tab sets the screen corner of the toggle and
-its toast stack.
-
-## Known gaps
-
-- Unique tag search (Danbooru) and community preset sharing are not available.
-- All LLM calls go through Lumiverse connection profiles: there are no direct provider settings, prompt caching or PDF
-  transport.
-- Settings and character data from 0.9.x are not migrated. Old 0.9.x images stay in the messages but have no controls.
-- The UI is in English only.
+Other pages: **Prompt inspector** (the last 40 image prompts and the tags they came from), **Run logs**, **Display**
+(interface size of the extension's screens).
 
 ## Development
 
@@ -54,15 +39,22 @@ its toast stack.
 bun install --frozen-lockfile
 bun test
 bun run typecheck
-bun run build
+bun run build      # scoped Tailwind CSS + dist/backend.js + dist/frontend.js
+bun run deploy     # build, then copy into the local Lumiverse extension folder
 ```
 
-`build` compiles the scoped Tailwind CSS, type-checks the runtime code and bundles `dist/backend.js` (readable) and
-`dist/frontend.js` (minified, identifiers kept). See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md),
-[docs/BACKEND.md](docs/BACKEND.md) and [docs/CONTRACT.md](docs/CONTRACT.md), and
-[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for attribution.
+Layout:
+
+- `src/backend.ts`: entry; interceptor, render hook, host events, RPC channel.
+- `src/backend/fork/`: streaming controller (`streaming.ts`), tag / profile parsing and prompt composition
+  (`stream-markup.ts`), settings / inspector / review / profile stores (`services.ts`), RPC handlers (`index.ts`).
+- `src/backend/services/`: storage, image service (NovelAI / ComfyUI through `spindle.imageGen`), sources, run log.
+- `src/frontend.tsx`, `src/frontend/`: drawer launcher, settings overlay, chat-side review dialog and image menu.
+- `src/shared/contract/`: types and normalizers shared by both sides (`fork.ts` = streaming, `rpc.ts` = protocol). The
+  image settings schema (`config.ts`) is inherited from the Asset Maid port and still built on `character.ts`, `chat.ts`,
+  `history.ts` and `atelier.ts`.
 
 ## Credits
 
-The analyzer, prompt engine and workspace design are ported from the RisuAI plugin
-[Asset Maid](https://github.com/acahaAM/Asset-Maid) by acahaAM (ported from 0.9.88, kept in step with upstream up to 0.9.89.6).
+Upstream: [Inlay Illustrator](https://github.com/japolino/inlay-illustrator) by japolino, whose image service and settings
+schema are ported from the RisuAI plugin [Asset Maid](https://github.com/acahaAM/Asset-Maid) by acahaAM.

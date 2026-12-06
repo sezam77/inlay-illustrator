@@ -3,7 +3,7 @@ import { render } from "preact";
 import { OVERLAY_FRAME_CLASS, OVERLAY_ROOT_CLASS } from "./constants.js";
 import { handleOverlayEscape } from "./escape.js";
 import { createOverlayHost, type OverlayHost, type OverlayHostKind } from "./host.js";
-import type { SettingsSection, WorkspaceTab } from "./labels.js";
+import type { SettingsSection } from "./labels.js";
 import { OverlayApp, type OverlayNavigation } from "./App.js";
 import type { FrontendStore } from "./store.js";
 import type { AppController } from "../state/app-state.js";
@@ -11,8 +11,7 @@ import { LayerStack } from "./ui/layers.js";
 import { ToastStore } from "./ui/toast.js";
 import { trackKeyboardInset } from "./viewport.js";
 
-/** `characterId` selects that roster character first; `tab` is then applied to it. */
-export type OverlayOpenOptions = { tab?: WorkspaceTab; settings?: SettingsSection | true; characterId?: string; atelier?: true };
+export type OverlayOpenOptions = { settings?: SettingsSection };
 
 export type OverlayController = {
   open(options?: OverlayOpenOptions): void;
@@ -94,14 +93,8 @@ export function createOverlayController(ctx: SpindleFrontendContext, options: Ov
 
   const controller: OverlayController = {
     open(openOptions) {
-      if (openOptions?.tab || openOptions?.settings || openOptions?.characterId || openOptions?.atelier) {
-        navigation = {
-          requestId: navigation.requestId + 1,
-          tab: openOptions.tab,
-          settings: openOptions.settings === true ? "charx" : openOptions.settings,
-          characterId: openOptions.characterId,
-          ...(openOptions.atelier ? { atelier: true as const } : {})
-        };
+      if (openOptions?.settings) {
+        navigation = { requestId: navigation.requestId + 1, settings: openOptions.settings };
         if (host) renderApp();
       }
       ensureMounted();

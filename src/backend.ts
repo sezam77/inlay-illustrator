@@ -1,14 +1,12 @@
 /**
- * Inlay Illustrator backend (Asset Maid 0.9.88 port).
+ * Inlay Illustrator backend (streaming-only build).
  *
- * - Per-user runtime (src/backend/runtime.ts): services (storage, LLM, images, image bytes, sources, events, run log),
- *   feature modules (chat pipeline, asset analysis) and the RPC router (src/shared/contract/rpc.ts).
- * - Interceptor: strips our baked illustration blocks (and decodes native-asset suppression carriers) before every LLM request.
- * - Host events: GENERATION_ENDED starts automatic illustration; message/chat/character events keep the pipeline consistent.
- * - Frontend channel: fetch-bridge answers and RPC envelopes (other messages are ignored).
+ * - Per-user runtime (src/backend/runtime.ts): services (storage, images, sources, events, run log, streaming services),
+ *   the streaming module and the RPC router (src/shared/contract/rpc.ts).
+ * - Interceptor: streaming-mode instruction + baked stream images back to their tags before every LLM request.
+ * - Host events: streaming follows tokens, generation start / end / stop, swipes and deletes.
+ * - Frontend channel: RPC envelopes (other messages are ignored).
  */
-import { createAnalysisModule } from "./backend/analysis/index.js";
-import { createPipelineModule, stripForInterceptor } from "./backend/pipeline/index.js";
 import { createBackendRuntime, type ModuleFactory } from "./backend/runtime.js";
 import { createForkModule } from "./backend/fork/index.js";
 import { setRenderHookInstaller } from "./backend/fork/render-hook.js";
@@ -16,39 +14,30 @@ import type { SpindleHost } from "./backend/services/types.js";
 
 declare const spindle: SpindleHost;
 
-const pipelineModule: ModuleFactory = (services, getModules) => {
-  const created = createPipelineModule(services, getModules);
-  void created.pipeline.recover().catch((error: unknown) => services.log.append("warn", "pipeline", `Recovery failed: ${errorText(error)}`));
-  return created;
-};
-const analysisModule: ModuleFactory = (services, getModules) => createAnalysisModule(services, getModules);
-// Fork: streaming mode (+ fork RPC handlers in src/backend/fork/index.ts).
 const forkModule: ModuleFactory = (services) => createForkModule(services);
 
-const runtime = createBackendRuntime({ host: spindle, modules: [pipelineModule, analysisModule, forkModule] });
+const runtime = createBackendRuntime({ host: spindle, modules: [forkModule] });
 
 function errorText(error: unknown): string {
   return error instanceof Error ? error.message : String(error);
 }
 
 spindle.registerInterceptor(async (messages, context) => {
-  const stripped = stripForInterceptor(messages as unknown as Parameters<typeof stripForInterceptor>[0]);
   try {
-    // Fork: streaming-mode instruction + baked stream images back to their tags.
     const streaming = runtime.modules(context?.userId).fork.streaming;
     if ((await runtime.services(context?.userId).fork?.settings.get())?.streaming.enabled) ensureRenderHook();
-    return (await streaming.intercept(stripped, { chatId: context?.chatId, characterId: context?.characterId ?? null, generationType: context?.generationType })) as unknown as typeof messages;
+    return (await streaming.intercept(messages as unknown as Parameters<typeof streaming.intercept>[0], { chatId: context?.chatId, characterId: context?.characterId ?? null, generationType: context?.generationType })) as unknown as typeof messages;
   } catch (error) {
     try {
       runtime.services(context?.userId).log.append("error", "stream", `Interceptor failed: ${errorText(error)}`);
     } catch {
       /* ignore */
     }
-    return stripped as unknown as typeof messages;
+    return messages;
   }
 });
 
-// Fork: display-only rewrite of streaming-mode replies (placeholders / finished images over the tags, hidden profiles).
+// Display-only rewrite of streaming-mode replies (placeholders / finished images over the tags, hidden profiles).
 // Registered lazily, only once streaming mode is on: while any render processor exists Lumiverse sends every display
 // update (each streamed chunk included) through a server round trip and turns off its fast streaming path.
 // Lumiverse has no unregister call: turning streaming mode off removes the hook at the next extension reload.
@@ -94,12 +83,8 @@ function forUser(userId: string | undefined, run: (userId: string | undefined) =
 
 spindle.on("GENERATION_ENDED", (payload, userId) => {
   forUser(userId, async (user) => {
-    const mods = runtime.modules(user);
-    // Fork: streaming mode bakes its images; the analyzer's automatic illustration is skipped while it is on.
     await runtime.services(user).fork?.settings.get();
-    const streamed = mods.fork.streaming.onGenerationEnded(payload);
-    if (!mods.fork.streaming.blocksAnalyzerAuto()) await mods.pipeline.handleGenerationEnded(payload);
-    await streamed;
+    await runtime.modules(user).fork.streaming.onGenerationEnded(payload);
   });
 });
 
@@ -107,32 +92,23 @@ spindle.on("STREAM_TOKEN_RECEIVED", (payload, userId) => {
   forUser(userId, (user) => runtime.modules(user).fork.streaming.onToken(payload));
 });
 
-const PIPELINE_HOST_EVENTS = [
-  "GENERATION_STARTED",
-  "GENERATION_STOPPED",
-  "MESSAGE_SWIPED",
-  "MESSAGE_DELETED",
-  "MESSAGE_EDITED",
-  "SWIPE_EDITED",
-  "CHAT_CHANGED",
-  "CHAT_SWITCHED",
-  "CHARACTER_EDITED",
-  "CHARACTER_DELETED",
-] as const;
-for (const event of PIPELINE_HOST_EVENTS) {
+spindle.on("GENERATION_STARTED", (payload, userId) => {
+  forUser(userId, (user) => runtime.modules(user).fork.streaming.onGenerationStarted(payload));
+});
+spindle.on("GENERATION_STOPPED", (payload, userId) => {
+  forUser(userId, (user) => runtime.modules(user).fork.streaming.onGenerationStopped(payload));
+});
+spindle.on("MESSAGE_SWIPED", (payload, userId) => {
+  forUser(userId, (user) => runtime.modules(user).fork.streaming.onMessageSwiped(payload));
+});
+spindle.on("MESSAGE_DELETED", (payload, userId) => {
+  forUser(userId, (user) => runtime.modules(user).fork.streaming.onMessageDeleted(payload));
+});
+for (const event of ["CHARACTER_EDITED", "CHARACTER_DELETED"] as const) {
   spindle.on(event, (payload: unknown, userId?: string) => {
     forUser(userId, (user) => {
-      if (event === "CHARACTER_EDITED" || event === "CHARACTER_DELETED") {
-        const characterId = (payload as { id?: unknown; characterId?: unknown } | null)?.characterId ?? (payload as { id?: unknown } | null)?.id;
-        runtime.services(user).sources.invalidate(typeof characterId === "string" ? characterId : undefined);
-      }
-      // Fork: streaming mode follows starts, stops, swipes and deletes (cancels unfinished images).
-      const streaming = runtime.modules(user).fork.streaming;
-      if (event === "GENERATION_STARTED") streaming.onGenerationStarted(payload);
-      else if (event === "GENERATION_STOPPED") void streaming.onGenerationStopped(payload);
-      else if (event === "MESSAGE_SWIPED") void streaming.onMessageSwiped(payload);
-      else if (event === "MESSAGE_DELETED") streaming.onMessageDeleted(payload);
-      return runtime.modules(user).pipeline.handleHostEvent(event, payload);
+      const characterId = (payload as { characterId?: unknown } | null)?.characterId ?? (payload as { id?: unknown } | null)?.id;
+      runtime.services(user).sources.invalidate(typeof characterId === "string" ? characterId : undefined);
     });
   });
 }
@@ -151,4 +127,4 @@ spindle.onFrontendMessage(async (payload: unknown, userId, frontendSessionId) =>
   }
 });
 
-spindle.log.info("Inlay Illustrator loaded.");
+spindle.log.info("Inlay Illustrator (streaming) loaded.");

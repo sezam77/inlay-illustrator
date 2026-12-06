@@ -1,6 +1,6 @@
 /**
- * Fork services (per user): settings (`config/fork.json`), prompt inspector ring, image review gate, streaming profiles.
- * Created by `createServices` before the LLM / image services so those can be hooked (see `llmHooks`, `wrapImageService`).
+ * Streaming services (per user): settings (`config/fork.json`), prompt inspector ring, image review gate, character profiles.
+ * Created by `createServices` before the image service so it can be wrapped (see `wrapImageService`).
  */
 import {
   blankToSpace,
@@ -13,18 +13,12 @@ import {
   type ImageReviewDecision,
   type ImageReviewRequest,
   type InspectorEntry,
-  type InspectorImageEntry,
-  type InspectorLlmEntry,
   type ModelProfileItem,
   type StreamProfile,
 } from "../../shared/contract/fork.js";
-import type { EventBus, ImageGenerateRequest, ImageGenerateResult, ImageService, LlmMessage, RunLog, StorageService } from "../services/types.js";
-import { applyPromptRules, inspectorMessages } from "./prompt-rules.js";
+import type { EventBus, ImageGenerateRequest, ImageGenerateResult, ImageService, RunLog, StorageService } from "../services/types.js";
 
 export const INSPECTOR_LIMIT = 40;
-const MAX_TEXT = 400_000;
-
-type NewEntry<T extends InspectorEntry> = Omit<T, "seq" | "at">;
 
 export interface ForkSettingsStore {
   get(): Promise<ForkSettings>;
@@ -34,8 +28,7 @@ export interface ForkSettingsStore {
 }
 
 export interface PromptInspector {
-  recordLlm(entry: NewEntry<InspectorLlmEntry>): void;
-  recordImage(entry: NewEntry<InspectorImageEntry>): void;
+  record(entry: Omit<InspectorEntry, "seq" | "at">): void;
   list(): InspectorEntry[];
   clear(): void;
 }
@@ -59,10 +52,6 @@ export interface ForkServices {
   inspector: PromptInspector;
   review: ReviewGate;
   profiles: ProfileStore;
-}
-
-function clip(text: string): string {
-  return text.length > MAX_TEXT ? `${text.slice(0, MAX_TEXT)}\n…(${(text.length - MAX_TEXT).toLocaleString("en-US")} more characters)` : text;
 }
 
 function abortError(): Error {
@@ -112,11 +101,7 @@ export function createForkServices(deps: { storage: StorageService; events: Even
     events.emit("fork.inspector.appended", { entry });
   };
   const inspector: PromptInspector = {
-    recordLlm(entry) {
-      if (!current.inspectorEnabled) return;
-      push({ ...entry, seq: ++seq, at: new Date().toISOString(), response: clip(entry.response), messages: entry.messages.map((m) => ({ role: m.role, text: clip(m.text) })) });
-    },
-    recordImage(entry) {
+    record(entry) {
       if (!current.inspectorEnabled) return;
       push({ ...entry, seq: ++seq, at: new Date().toISOString() });
     },
@@ -189,46 +174,12 @@ export function createForkServices(deps: { storage: StorageService; events: Even
 }
 
 /* ------------------------------------------------------------------------------------------------
- * LLM hooks (consumed by src/backend/services/llm.ts)
- * ---------------------------------------------------------------------------------------------- */
-
-export interface LlmForkHooks {
-  rewrite(purpose: string, messages: LlmMessage[]): Promise<{ messages: LlmMessage[]; applied: string[] }>;
-  record(entry: { purpose: string; provider: string; model: string; messages: LlmMessage[]; applied: string[]; response: string; error: string; durationMs: number; attempts: number }): void;
-}
-
-export function llmHooks(fork: ForkServices): LlmForkHooks {
-  return {
-    async rewrite(purpose, messages) {
-      const settings = await fork.settings.get();
-      if (!settings.promptRules.length) return { messages, applied: [] };
-      return applyPromptRules(messages, purpose, settings.promptRules);
-    },
-    record(entry) {
-      fork.inspector.recordLlm({
-        kind: "llm",
-        purpose: entry.purpose,
-        provider: entry.provider,
-        model: entry.model,
-        messages: inspectorMessages(entry.messages),
-        appliedRules: entry.applied,
-        response: entry.response,
-        error: entry.error,
-        durationMs: entry.durationMs,
-        attempts: entry.attempts,
-      });
-    },
-  };
-}
-
-/* ------------------------------------------------------------------------------------------------
- * Image service wrapper: inspector + review gate
+ * Image service wrapper: blank cleanup + inspector
  * ---------------------------------------------------------------------------------------------- */
 
 /** Extra fields the streaming controller passes along with a request (ignored by the image service). */
 export interface ForkImageRequestExtras {
   forkPurpose?: string;
-  forkReview?: boolean;
   forkSource?: { tag: string; names: string[]; missingProfiles: string[] };
 }
 
@@ -248,6 +199,7 @@ function withoutBlanks<T extends ImageGenerateRequest>(request: T): T {
   return next;
 }
 
+/** Records every image request in the inspector (the streaming controller runs the review gate itself, before this). */
 export function wrapImageService(inner: ImageService, fork: ForkServices): ImageService {
   return {
     ...inner,
@@ -255,45 +207,9 @@ export function wrapImageService(inner: ImageService, fork: ForkServices): Image
       const extras = request as ImageGenerateRequest & ForkImageRequestExtras;
       const settings = await fork.settings.get();
       const purpose = extras.forkPurpose ?? request.purpose;
-      if (settings.blankToSpace) request = withoutBlanks(request);
-      let req: ImageGenerateRequest = request;
-      let reviewed: InspectorImageEntry["reviewed"];
-      const wantsReview = extras.forkReview ?? (settings.reviewImagePrompts && (request.purpose === "chat" || request.purpose === "regenerate"));
-      if (wantsReview) {
-        const characters = (request.novelai?.characters ?? []).map((c) => ({ prompt: c.prompt, negativePrompt: c.negativePrompt }));
-        const decision = await fork.review.request(
-          {
-            purpose,
-            chatId: request.ownerChatId ?? "",
-            prompt: request.prompt,
-            negativePrompt: request.negativePrompt,
-            characters,
-            width: request.width,
-            height: request.height,
-            ...(extras.forkSource ? { sourceTag: extras.forkSource.tag } : {}),
-          },
-          options.signal,
-        );
-        if (decision.action === "skip") {
-          const error = new Error("Skipped in prompt review.");
-          error.name = "AbortError";
-          throw error;
-        }
-        const prompt = decision.prompt ?? request.prompt;
-        const negativePrompt = decision.negativePrompt ?? request.negativePrompt;
-        const edited = prompt !== request.prompt || negativePrompt !== request.negativePrompt || (decision.characters ? JSON.stringify(decision.characters) !== JSON.stringify(characters) : false);
-        reviewed = edited ? "edited" : "sent";
-        req = { ...request, prompt, negativePrompt };
-        if (decision.characters && request.novelai?.characters) {
-          req.novelai = {
-            ...request.novelai,
-            characters: request.novelai.characters.map((c, i) => ({ ...c, prompt: decision.characters![i]?.prompt ?? c.prompt, negativePrompt: decision.characters![i]?.negativePrompt ?? c.negativePrompt })),
-          };
-        }
-      }
+      const req = settings.blankToSpace ? withoutBlanks(request) : request;
       const started = Date.now();
       const base = {
-        kind: "image" as const,
         purpose,
         prompt: req.prompt,
         negativePrompt: req.negativePrompt,
@@ -301,14 +217,13 @@ export function wrapImageService(inner: ImageService, fork: ForkServices): Image
         width: req.width,
         height: req.height,
         ...(extras.forkSource ? { source: extras.forkSource } : {}),
-        ...(reviewed ? { reviewed } : {}),
       };
       try {
         const result: ImageGenerateResult = await inner.generate(req, options);
-        fork.inspector.recordImage({ ...base, provider: result.lumiverseProvider || result.provider, model: result.model, seed: result.seed, imageId: result.imageId, url: result.url, error: "", durationMs: Date.now() - started });
+        fork.inspector.record({ ...base, provider: result.lumiverseProvider || result.provider, model: result.model, seed: result.seed, imageId: result.imageId, url: result.url, error: "", durationMs: Date.now() - started });
         return result;
       } catch (error) {
-        fork.inspector.recordImage({ ...base, provider: "", model: req.model ?? "", seed: String(req.seed ?? ""), imageId: "", url: "", error: errorText(error), durationMs: Date.now() - started });
+        fork.inspector.record({ ...base, provider: "", model: req.model ?? "", seed: String(req.seed ?? ""), imageId: "", url: "", error: errorText(error), durationMs: Date.now() - started });
         throw error;
       }
     },

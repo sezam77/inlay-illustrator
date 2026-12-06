@@ -1,7 +1,6 @@
 /**
- * Fork additions (not in upstream Inlay Illustrator):
- * - Prompt inspector: the exact messages / image prompts the extension sends, and what came back.
- * - Prompt rules: user edits applied to the extension's own LLM requests (append / prepend / replace / find-replace).
+ * Streaming-mode contract:
+ * - Prompt inspector: the exact image prompts the extension sends, and what came back.
  * - Review gate: approve or edit image prompts before they are sent to the image model.
  * - Streaming mode: the roleplay model itself writes image tags `{[Names] tags}` and hidden character profiles
  *   `<inlay-char name="...">tags</inlay-char>` while it streams; the extension renders the images as tags complete.
@@ -16,21 +15,6 @@ export const STREAM_PLACEHOLDER = "[[INLAY_IMAGE_RULES]]";
 /* ------------------------------------------------------------------------------------------------
  * Settings
  * ---------------------------------------------------------------------------------------------- */
-
-export type PromptRuleMode = "append" | "prepend" | "replace" | "find-replace";
-
-/** One edit of the extension's own LLM requests. Applies to the first system message of matching calls. */
-export interface PromptRule {
-  id: string;
-  enabled: boolean;
-  /** Call purpose as shown in the inspector ("analyzer", "character-analysis", ...); "*" = every call. */
-  purpose: string;
-  mode: PromptRuleMode;
-  /** find-replace: literal text to find (every occurrence). */
-  find: string;
-  text: string;
-  note: string;
-}
 
 export type StreamInjection = "depth" | "system-start" | "placeholder-only";
 
@@ -82,18 +66,13 @@ export interface StreamingSettings {
   keepTagsInHistory: boolean;
   /** Ask before each streaming image is sent. */
   reviewPrompts: boolean;
-  /** Skip the normal analyzer illustration after each reply while streaming mode is on. */
-  disableAnalyzerAuto: boolean;
 }
 
 export interface ForkSettings {
   version: 1;
   inspectorEnabled: boolean;
-  /** Ask before analyzer-pipeline images (chat, regenerate) are sent. */
-  reviewImagePrompts: boolean;
   /** Replace braille blanks (U+2800 "⠀") with normal spaces in every prompt sent to the image model. */
   blankToSpace: boolean;
-  promptRules: PromptRule[];
   streaming: StreamingSettings;
   /** Named streaming setups (everything but the on / off switch). Using one copies its values into `streaming`. */
   streamingPresets: StreamingPreset[];
@@ -306,15 +285,13 @@ export function defaultStreamingSettings(): StreamingSettings {
     maxImagesPerReply: 3,
     keepTagsInHistory: true,
     reviewPrompts: false,
-    disableAnalyzerAuto: true,
   };
 }
 
 export function defaultForkSettings(): ForkSettings {
-  return { version: 1, inspectorEnabled: true, reviewImagePrompts: false, blankToSpace: true, promptRules: [], streaming: defaultStreamingSettings(), streamingPresets: [], activeStreamingPreset: "" };
+  return { version: 1, inspectorEnabled: true, blankToSpace: true, streaming: defaultStreamingSettings(), streamingPresets: [], activeStreamingPreset: "" };
 }
 
-const RULE_MODES: readonly PromptRuleMode[] = ["append", "prepend", "replace", "find-replace"];
 const INJECTIONS: readonly StreamInjection[] = ["depth", "system-start", "placeholder-only"];
 
 function rec(value: unknown): Record<string, unknown> {
@@ -329,20 +306,6 @@ function bool(value: unknown, fallback: boolean): boolean {
 function int(value: unknown, fallback: number, min: number, max: number): number {
   const n = Math.round(Number(value));
   return Number.isFinite(n) ? Math.min(max, Math.max(min, n)) : fallback;
-}
-
-export function normalizePromptRule(value: unknown, index = 0): PromptRule {
-  const r = rec(value);
-  const mode = RULE_MODES.includes(r.mode as PromptRuleMode) ? (r.mode as PromptRuleMode) : "append";
-  return {
-    id: text(r.id) || `rule-${index + 1}-${Math.random().toString(36).slice(2, 8)}`,
-    enabled: bool(r.enabled, true),
-    purpose: text(r.purpose).trim() || "*",
-    mode,
-    find: text(r.find),
-    text: text(r.text),
-    note: text(r.note),
-  };
 }
 
 function isLegacyInstruction(value: string): boolean {
@@ -376,7 +339,6 @@ export function normalizeStreamingSettings(value: unknown): StreamingSettings {
     maxImagesPerReply: int(s.maxImagesPerReply, d.maxImagesPerReply, 1, 12),
     keepTagsInHistory: bool(s.keepTagsInHistory, d.keepTagsInHistory),
     reviewPrompts: bool(s.reviewPrompts, d.reviewPrompts),
-    disableAnalyzerAuto: bool(s.disableAnalyzerAuto, d.disableAnalyzerAuto),
   };
 }
 
@@ -386,9 +348,7 @@ export function normalizeForkSettings(value: unknown): ForkSettings {
   return {
     version: 1,
     inspectorEnabled: bool(s.inspectorEnabled, d.inspectorEnabled),
-    reviewImagePrompts: bool(s.reviewImagePrompts, d.reviewImagePrompts),
     blankToSpace: bool(s.blankToSpace, d.blankToSpace),
-    promptRules: Array.isArray(s.promptRules) ? s.promptRules.slice(0, 50).map(normalizePromptRule) : [],
     streaming: normalizeStreamingSettings(s.streaming),
     ...normalizePresets(s.streamingPresets, s.activeStreamingPreset),
   };
@@ -447,29 +407,10 @@ function normalizePresets(list: unknown, active: unknown): Pick<ForkSettings, "s
  * Inspector
  * ---------------------------------------------------------------------------------------------- */
 
-export interface InspectorMessage { role: string; text: string }
-
-export interface InspectorLlmEntry {
-  kind: "llm";
+export interface InspectorEntry {
   seq: number;
   at: string;
-  purpose: string;
-  provider: string;
-  model: string;
-  messages: InspectorMessage[];
-  /** Prompt rules that changed this request (ids). */
-  appliedRules: string[];
-  response: string;
-  error: string;
-  durationMs: number;
-  attempts: number;
-}
-
-export interface InspectorImageEntry {
-  kind: "image";
-  seq: number;
-  at: string;
-  /** "chat", "regenerate", "outfit", "reference", "test", "stream". */
+  /** "stream" (or the image service purpose of other requests). */
   purpose: string;
   provider: string;
   model: string;
@@ -486,10 +427,7 @@ export interface InspectorImageEntry {
   durationMs: number;
   /** Streaming mode: the tag the model wrote and how it was composed. */
   source?: { tag: string; names: string[]; missingProfiles: string[] };
-  reviewed?: "sent" | "edited";
 }
-
-export type InspectorEntry = InspectorLlmEntry | InspectorImageEntry;
 
 /* ------------------------------------------------------------------------------------------------
  * Review gate

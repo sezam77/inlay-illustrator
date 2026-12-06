@@ -28,7 +28,20 @@ import type {
   WorldBookDTO,
   WorldBookEntryDTO,
 } from "lumiverse-spindle-types";
-import type { CharacterGalleryItem, SpindleHost } from "../services/types.js";
+import type { SpindleHost } from "../services/types.js";
+
+/** One item of `spindle.characters.getGallery` (same fields as `GET /api/v1/characters/:id/gallery`). */
+interface CharacterGalleryItem {
+  id: string;
+  image_id: string;
+  reference: string;
+  caption: string;
+  sort_order: number;
+  created_at: number;
+  width: number | null;
+  height: number | null;
+  mime_type: string;
+}
 
 /** One scripted reply: a value (returned), an Error (thrown) or a function of the request. */
 export type Scripted<TReq, TRes> = TRes | Error | ((request: TReq, call: number) => TRes | Promise<TRes>);

@@ -1,6 +1,6 @@
 /**
- * Fork settings pages: streaming mode (settings, instruction, composition preview, character profiles), prompt rules +
- * review gate, and the prompt inspector. Contract: src/shared/contract/fork.ts.
+ * Streaming settings pages: streaming mode (settings, instruction, composition preview, character profiles), the prompt
+ * inspector and the display size. Contract: src/shared/contract/fork.ts.
  */
 import { useEffect, useMemo, useState } from "preact/hooks";
 import {
@@ -17,11 +17,8 @@ import {
   streamImageTarget,
   STREAM_PLACEHOLDER,
   normalizeForkSettings,
-  normalizePromptRule,
   type ForkSettings,
   type InspectorEntry,
-  type PromptRule,
-  type PromptRuleMode,
   type StreamInjection,
   type StreamOutfit,
   type StreamingPreset,
@@ -33,7 +30,7 @@ import { composeStreamPrompt, findImageTags, splitCsv } from "../../../backend/f
 import { lumiverseFontScale, readZoomPreference, setZoomPreference, ZOOM_PRESETS, type ZoomPreference } from "../../fork/display.js";
 import { useApp, useAppState, useRpcQuery } from "../../state/app-state.js";
 import { toRpcError } from "../../rpc/client.js";
-import { Button, CheckIcon, IconButton, Select, Switch, TextArea, TextField, TrashIcon, cn, type SelectOption } from "../ui/index.js";
+import { Button, CheckIcon, IconButton, Select, TextArea, TextField, TrashIcon, cn, type SelectOption } from "../ui/index.js";
 import { CopyIcon, SpinnerIcon } from "./icons.js";
 import { Badge, ErrorBanner, Field, LoadingBox, NumberField, Row, SaveActions, SectionCard, SettingsFrame, SwitchRow } from "./parts.js";
 
@@ -56,8 +53,14 @@ function useForkSettings() {
         setDraft(settings);
       })
       .catch((caught) => alive && setError(toRpcError(caught).message));
+    // The drawer switch turns streaming on / off elsewhere: follow it, keeping the other unsaved edits.
+    const off = app.client.on("fork.settings.changed", ({ settings }) => {
+      setSaved(settings);
+      setDraft((d) => (d ? { ...d, streaming: { ...d.streaming, enabled: settings.streaming.enabled } } : settings));
+    });
     return () => {
       alive = false;
+      off();
     };
   }, [app]);
   const dirty = !!draft && !!saved && JSON.stringify(draft) !== JSON.stringify(saved);
@@ -169,7 +172,7 @@ export function ForkStreamingPage() {
     );
   }
   const connectionOptions: SelectOption[] = [
-    { value: "", label: "Image model settings connection" },
+    { value: "", label: "Image generation page connection" },
     ...(connections.data?.connections ?? []).map((c) => ({ value: c.id, label: `${c.name} (${c.provider})` })),
   ];
 
@@ -185,7 +188,6 @@ export function ForkStreamingPage() {
 
       <SectionCard title="Mode">
         <SwitchRow title="Streaming mode" description="Inject the instruction and render images from the tags the model writes." checked={s.enabled} onCheckedChange={(enabled) => set({ enabled })} />
-        <SwitchRow title="Skip the analyzer illustration" description="While streaming mode is on, the normal post-reply analyzer run is skipped. The footer buttons still work." checked={s.disableAnalyzerAuto} onCheckedChange={(disableAnalyzerAuto) => set({ disableAnalyzerAuto })} />
         <Row title="Where the instruction goes" description={<>A <code>{STREAM_PLACEHOLDER}</code> placeholder anywhere in your preset, lorebook or author's note is always replaced with the instruction. Without one, this setting decides.</>}>
           <div class="w-64"><Select value={s.injection} options={INJECTION_OPTIONS} onValueChange={(injection) => set({ injection })} aria-label="Instruction position" /></div>
         </Row>
@@ -306,7 +308,7 @@ export function ForkStreamingPage() {
         />
         <SwitchRow
           title="Replace ⠀ with normal spaces"
-          description="Turns braille blanks (U+2800) into spaces in every prompt sent to the image model, normal mode included."
+          description="Turns braille blanks (U+2800) into spaces in every prompt sent to the image model."
           checked={draft.blankToSpace}
           onCheckedChange={(blankToSpace) => form.setDraft((d) => (d ? { ...d, blankToSpace } : d))}
         />
@@ -515,68 +517,6 @@ function ProfilesSection({ scope }: { scope: ProfilesState }) {
 }
 
 /* ------------------------------------------------------------------------------------------------
- * Prompt rules + review
- * ---------------------------------------------------------------------------------------------- */
-
-const MODE_OPTIONS: SelectOption<PromptRuleMode>[] = [
-  { value: "append", label: "Append to system prompt" },
-  { value: "prepend", label: "Prepend to system prompt" },
-  { value: "replace", label: "Replace system prompt" },
-  { value: "find-replace", label: "Find and replace (all messages)" },
-];
-
-export function ForkPromptsPage() {
-  const app = useApp();
-  const form = useForkSettings();
-  const [purposes, setPurposes] = useState<string[]>([]);
-  useEffect(() => {
-    app.call("fork.inspector.list", {})
-      .then(({ entries }) => setPurposes([...new Set(entries.filter((e) => e.kind === "llm").map((e) => e.purpose))].sort()))
-      .catch(() => undefined);
-  }, [app]);
-  const draft = form.draft;
-  const setRules = (rules: PromptRule[]) => form.setDraft((d) => (d ? { ...d, promptRules: rules } : d));
-  const update = (index: number, patch: Partial<PromptRule>) => draft && setRules(draft.promptRules.map((r, i) => (i === index ? { ...r, ...patch } : r)));
-  const actions = <SaveActions dirty={form.dirty} saving={form.saving} error={form.error} onSave={() => void form.save()} />;
-  if (!draft) return <SettingsFrame section="fork-prompts" title="Prompt rules & review" actions={actions}><LoadingBox /></SettingsFrame>;
-  return (
-    <SettingsFrame section="fork-prompts" title="Prompt rules & review" actions={actions} banner={<ErrorBanner message={form.error} />} className="gap-6">
-      <SectionCard title="Image prompts">
-        <SwitchRow title="Review analyzer image prompts before sending" description="Pauses each chat image (generate, reroll, regenerate) and shows its prompt and character prompts. Edit, then send or skip. Skipping cancels that image." checked={draft.reviewImagePrompts} onCheckedChange={(reviewImagePrompts) => form.setDraft({ ...draft, reviewImagePrompts })} />
-        <SwitchRow title="Prompt inspector" description="Keep the last 40 requests (LLM messages and image prompts) in memory for the inspector page." checked={draft.inspectorEnabled} onCheckedChange={(inspectorEnabled) => form.setDraft({ ...draft, inspectorEnabled })} />
-      </SectionCard>
-
-      <SectionCard title="Rules for the extension's LLM requests" end={<Button variant="ghost" size="sm" onClick={() => setRules([...draft.promptRules, normalizePromptRule({ purpose: "*", mode: "append" }, draft.promptRules.length)])}>Add rule</Button>}>
-        <div class="grid gap-3 py-3">
-          <p class="text-2xs leading-relaxed text-muted-foreground">
-            Rules edit what the extension sends to its analyzer model, in order. The purpose is the label shown in the inspector
-            {purposes.length ? <> (seen: {purposes.map((p, i) => <><code>{p}</code>{i < purposes.length - 1 ? ", " : ""}</>)})</> : null}; <code>*</code> = every call, or list several separated by commas.
-            Append, prepend and replace act on the first system message. Find and replace changes a literal text in every message, which is good for changing one instruction inside a long built-in prompt.
-            Check the inspector to see the result.
-          </p>
-          {!draft.promptRules.length ? <p class="text-xs text-muted-foreground">No rules.</p> : null}
-          {draft.promptRules.map((rule, index) => (
-            <div key={rule.id} class="grid gap-2 rounded-md bg-surface-prompt-field/60 p-3">
-              <div class="flex flex-wrap items-center gap-2">
-                <Switch checked={rule.enabled} aria-label="Rule enabled" onCheckedChange={(enabled) => update(index, { enabled })} />
-                <TextField className="h-8 w-44" value={rule.purpose} placeholder="Purpose (* = all)" onInput={(e) => update(index, { purpose: (e.currentTarget as HTMLInputElement).value })} aria-label="Purpose" />
-                <div class="w-60"><Select value={rule.mode} options={MODE_OPTIONS} onValueChange={(mode) => update(index, { mode })} aria-label="Mode" /></div>
-                <TextField className="h-8 min-w-32 flex-1" value={rule.note} placeholder="Note" onInput={(e) => update(index, { note: (e.currentTarget as HTMLInputElement).value })} aria-label="Note" />
-                <IconButton label="Delete rule" className="size-8" onClick={() => setRules(draft.promptRules.filter((_, i) => i !== index))}><TrashIcon className="size-3.5" /></IconButton>
-              </div>
-              {rule.mode === "find-replace" ? (
-                <TextArea rows={2} className="min-h-14 font-mono" value={rule.find} placeholder="Find (exact text)" onInput={(e) => update(index, { find: (e.currentTarget as HTMLTextAreaElement).value })} aria-label="Find" />
-              ) : null}
-              <TextArea rows={4} className="min-h-20 font-mono" value={rule.text} placeholder={rule.mode === "find-replace" ? "Replace with" : "Text"} onInput={(e) => update(index, { text: (e.currentTarget as HTMLTextAreaElement).value })} aria-label="Text" />
-            </div>
-          ))}
-        </div>
-      </SectionCard>
-    </SettingsFrame>
-  );
-}
-
-/* ------------------------------------------------------------------------------------------------
  * Display
  * ---------------------------------------------------------------------------------------------- */
 
@@ -611,12 +551,6 @@ export function ForkDisplayPage() {
  * ---------------------------------------------------------------------------------------------- */
 
 function entryText(entry: InspectorEntry): string {
-  if (entry.kind === "llm") {
-    const lines = [`[${entry.at}] LLM · ${entry.purpose} · ${entry.provider}/${entry.model} · ${entry.durationMs} ms`];
-    for (const m of entry.messages) lines.push(`--- ${m.role} ---`, m.text);
-    lines.push("--- response ---", entry.error ? `ERROR: ${entry.error}` : entry.response);
-    return lines.join("\n");
-  }
   return [
     `[${entry.at}] Image · ${entry.purpose} · ${entry.provider} ${entry.model} · ${entry.width}x${entry.height} · seed ${entry.seed}`,
     entry.source ? `Model tag: ${entry.source.tag}` : "",
@@ -629,8 +563,8 @@ function entryText(entry: InspectorEntry): string {
 
 export function ForkInspectorPage() {
   const app = useApp();
+  const form = useForkSettings();
   const [entries, setEntries] = useState<InspectorEntry[] | null>(null);
-  const [filter, setFilter] = useState<"all" | "llm" | "image">("all");
   const [copied, copy] = useCopy();
   useEffect(() => {
     let alive = true;
@@ -645,76 +579,53 @@ export function ForkInspectorPage() {
     await app.call("fork.inspector.clear", {}).catch((caught) => app.notifyError(caught));
     setEntries([]);
   };
-  const shown = (entries ?? []).filter((e) => filter === "all" || e.kind === filter);
-  const filterOptions: SelectOption<"all" | "llm" | "image">[] = [
-    { value: "all", label: "Everything" },
-    { value: "llm", label: "LLM requests" },
-    { value: "image", label: "Image prompts" },
-  ];
+  const shown = entries ?? [];
   return (
     <SettingsFrame
       section="fork-inspector"
       title="Prompt inspector"
       actions={
         <div class="flex items-center gap-2">
-          <div class="w-40"><Select value={filter} options={filterOptions} onValueChange={setFilter} aria-label="Filter" /></div>
+          <SaveActions dirty={form.dirty} saving={form.saving} error={form.error} onSave={() => void form.save()} />
           <Button variant="danger" disabled={!entries?.length} onClick={() => void clear()}><TrashIcon />Clear</Button>
         </div>
       }
       className="gap-3"
     >
       <p class="text-xs leading-relaxed text-muted-foreground">
-        Every request the extension sent, newest first: the full messages to the analyzer model (after your prompt rules) with its answer, and every
-        prompt sent to the image model, including streaming-mode tags and how they were composed. Kept in memory only (last 40).
+        Every prompt sent to the image model, newest first: the tag the model wrote and how it was composed. Kept in memory only (last 40).
       </p>
-      {entries === null ? <LoadingBox /> : !shown.length ? <p class="rounded-lg bg-card p-6 text-center text-xs text-muted-foreground">Nothing yet. Generate an illustration.</p> : null}
+      {form.draft ? (
+        <SectionCard title="Recording">
+          <SwitchRow title="Prompt inspector" description="Keep the last 40 image prompts in memory for this page." checked={form.draft.inspectorEnabled}
+            onCheckedChange={(inspectorEnabled) => form.setDraft((d) => (d ? { ...d, inspectorEnabled } : d))} />
+        </SectionCard>
+      ) : null}
+      {entries === null ? <LoadingBox /> : !shown.length ? <p class="rounded-lg bg-card p-6 text-center text-xs text-muted-foreground">Nothing yet. Let the model write an illustration tag.</p> : null}
       {shown.map((entry) => (
         <details key={entry.seq} class="group rounded-lg bg-card px-4 py-3">
           <summary class="flex cursor-pointer list-none items-center gap-2 select-none">
-            <Badge tone={entry.kind === "llm" ? "primary" : "success"}>{entry.kind === "llm" ? "LLM" : "Image"}</Badge>
+            <Badge tone="success">Image</Badge>
             <Badge>{entry.purpose}</Badge>
             {entry.error ? <Badge tone="danger">failed</Badge> : null}
-            {entry.kind === "llm" && entry.appliedRules.length ? <Badge tone="warning">{`${entry.appliedRules.length} rule(s)`}</Badge> : null}
-            {entry.kind === "image" && entry.reviewed ? <Badge tone="warning">{entry.reviewed}</Badge> : null}
-            {entry.kind === "image" && entry.source?.missingProfiles.length ? <Badge tone="warning">{`no profile: ${entry.source.missingProfiles.join(", ")}`}</Badge> : null}
-            <span class="min-w-0 truncate text-2xs text-muted-foreground">{entry.kind === "llm" ? `${entry.provider}/${entry.model}` : entry.prompt}</span>
+            {entry.source?.missingProfiles.length ? <Badge tone="warning">{`no profile: ${entry.source.missingProfiles.join(", ")}`}</Badge> : null}
+            <span class="min-w-0 truncate text-2xs text-muted-foreground">{entry.prompt}</span>
             <span class="ml-auto shrink-0 text-2xs text-muted-foreground tabular-nums">{new Date(entry.at).toLocaleTimeString()} · {(entry.durationMs / 1000).toFixed(1)}s</span>
             <CopyButton text={entryText(entry)} id={`e${entry.seq}`} copied={copied} onCopy={copy} label="Copy entry" />
           </summary>
           <div class="mt-3 grid gap-2">
-            {entry.kind === "llm" ? (
-              <>
-                {entry.messages.map((m, i) => (
-                  <div key={i} class="grid gap-1">
-                    <div class="flex items-center justify-between text-2xs font-bold text-muted-foreground">
-                      <span>{`#${i + 1} ${m.role} · ${m.text.length.toLocaleString()} chars`}</span>
-                      <CopyButton text={m.text} id={`e${entry.seq}m${i}`} copied={copied} onCopy={copy} />
-                    </div>
-                    <Pre>{m.text}</Pre>
-                  </div>
-                ))}
-                <div class="flex items-center justify-between text-2xs font-bold text-muted-foreground">
-                  <span>Response</span>
-                  <CopyButton text={entry.error || entry.response} id={`e${entry.seq}r`} copied={copied} onCopy={copy} />
-                </div>
-                <Pre className={entry.error ? "text-destructive" : undefined}>{entry.error || entry.response}</Pre>
-              </>
-            ) : (
-              <>
-                {entry.source ? <><span class="text-2xs font-bold text-muted-foreground">Tag the model wrote</span><Pre>{entry.source.tag}</Pre></> : null}
-                <span class="text-2xs font-bold text-muted-foreground">Prompt</span>
-                <Pre>{entry.prompt}</Pre>
-                {entry.negativePrompt ? <><span class="text-2xs font-bold text-muted-foreground">Negative</span><Pre>{entry.negativePrompt}</Pre></> : null}
-                {entry.characters.map((c, i) => (
-                  <div key={i} class="grid gap-1">
-                    <span class="text-2xs font-bold text-muted-foreground">{`Character ${i + 1}`}</span>
-                    <Pre>{c.negativePrompt ? `${c.prompt}\n\nNegative: ${c.negativePrompt}` : c.prompt}</Pre>
-                  </div>
-                ))}
-                <p class="text-2xs text-muted-foreground">{`${entry.provider} ${entry.model} · ${entry.width}×${entry.height} · seed ${entry.seed || "random"}`}{entry.url ? <> · <a class="underline" href={entry.url} target="_blank" rel="noreferrer">open image</a></> : null}</p>
-                {entry.error ? <p class="text-xs text-destructive">{entry.error}</p> : null}
-              </>
-            )}
+            {entry.source ? <><span class="text-2xs font-bold text-muted-foreground">Tag the model wrote</span><Pre>{entry.source.tag}</Pre></> : null}
+            <span class="text-2xs font-bold text-muted-foreground">Prompt</span>
+            <Pre>{entry.prompt}</Pre>
+            {entry.negativePrompt ? <><span class="text-2xs font-bold text-muted-foreground">Negative</span><Pre>{entry.negativePrompt}</Pre></> : null}
+            {entry.characters.map((c, i) => (
+              <div key={i} class="grid gap-1">
+                <span class="text-2xs font-bold text-muted-foreground">{`Character ${i + 1}`}</span>
+                <Pre>{c.negativePrompt ? `${c.prompt}\n\nNegative: ${c.negativePrompt}` : c.prompt}</Pre>
+              </div>
+            ))}
+            <p class="text-2xs text-muted-foreground">{`${entry.provider} ${entry.model} · ${entry.width}×${entry.height} · seed ${entry.seed || "random"}`}{entry.url ? <> · <a class="underline" href={entry.url} target="_blank" rel="noreferrer">open image</a></> : null}</p>
+            {entry.error ? <p class="text-xs text-destructive">{entry.error}</p> : null}
           </div>
         </details>
       ))}

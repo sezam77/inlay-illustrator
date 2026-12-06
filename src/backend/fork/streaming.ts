@@ -24,7 +24,7 @@ import {
   type StreamingSettings,
   type StreamProfile,
 } from "../../shared/contract/fork.js";
-import { loadMessages, swipeContent, writeSwipeContent, type ChatMessageView } from "../pipeline/host-chat.js";
+import { loadMessages, swipeContent, writeSwipeContent, type ChatMessageView } from "./host-chat.js";
 import type { BackendServices, ImageGenerateRequest } from "../services/types.js";
 import type { ForkImageRequestExtras, ForkServices } from "./services.js";
 import {
@@ -99,7 +99,6 @@ export interface InterceptorMessageLike {
 
 export interface StreamingController {
   enabled(): boolean;
-  blocksAnalyzerAuto(): boolean;
   onGenerationStarted(payload: unknown): void;
   onToken(payload: unknown): void;
   onGenerationEnded(payload: unknown): Promise<void>;
@@ -375,7 +374,6 @@ export function createStreamingController(services: BackendServices): StreamingC
         ...(characters.length ? { novelai: { characters } } : {}),
         ...(s.connectionId ? { connectionId: s.connectionId } : {}),
         forkPurpose: "stream",
-        forkReview: false,
         forkSource: { tag: job.tag.raw, names: job.tag.names, missingProfiles: composed.missingProfiles },
       };
       const result = await services.images.generate(request, { signal: job.abort.signal });
@@ -510,7 +508,6 @@ export function createStreamingController(services: BackendServices): StreamingC
 
   const controller: StreamingController = {
     enabled: () => settings().enabled,
-    blocksAnalyzerAuto: () => settings().enabled && settings().disableAnalyzerAuto,
 
     onGenerationStarted(payload) {
       const p = rec(payload);

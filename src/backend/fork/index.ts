@@ -1,6 +1,6 @@
 /**
- * Fork module: streaming mode controller + RPC handlers of the fork additions (prompt inspector, prompt rules, review
- * gate, streaming profiles). Registered in src/backend.ts next to the upstream pipeline / analysis modules.
+ * Streaming module: streaming mode controller + its RPC handlers (settings, prompt inspector, review gate, character
+ * profiles, reroll). Registered in src/backend.ts.
  */
 import { ensureRenderHook } from "./render-hook.js";
 import { fail } from "../rpc/errors.js";

@@ -31,13 +31,13 @@ describe("storage layout", () => {
 
 describe("rpc envelopes", () => {
   test("request/response pairing and guards", () => {
-    const req = createRequest("workspace.load", { characterId: "c1" }, "ui:1");
+    const req = createRequest("logs.list", {}, "ui:1");
     expect(isRpcRequest(req)).toBe(true);
     expect(isRpcRequest({ ...req, method: "nope" })).toBe(false);
     const ok = okResponse(req, { ok: true } as never);
     expect(isRpcResponse(ok)).toBe(true);
     expect(ok.requestId).toBe("ui:1");
-    const err = errorResponse(req, rpcError("not-found", "Character not found."));
+    const err = errorResponse(req, rpcError("not-found", "Not found."));
     expect(err.ok).toBe(false);
     const ev = createEvent("notice", { tone: "info", message: "hi" }, 3);
     expect(isRpcEvent(ev)).toBe(true);
@@ -49,6 +49,7 @@ describe("rpc envelopes", () => {
     expect(typeof contract.validateHistoryTree).toBe("function");
     expect(typeof contract.normalizeChatData).toBe("function");
     expect(typeof contract.createRequest).toBe("function");
+    expect(typeof contract.normalizeForkSettings).toBe("function");
     expect(contract.STORAGE_PATHS.configModel).toBe("config/model.json");
   });
 });

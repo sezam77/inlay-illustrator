@@ -1,6 +1,6 @@
 /**
- * Fork chat-side surfaces (body-level, independent of the overlay):
- * - Image prompt review dialog (review gate of the analyzer pipeline and of streaming mode).
+ * Streaming chat-side surfaces (body-level, independent of the overlay):
+ * - Image prompt review dialog (review gate of streaming mode).
  * - A small menu on streaming-mode images / placeholders: render again, copy prompt, open image.
  */
 import { render } from "preact";

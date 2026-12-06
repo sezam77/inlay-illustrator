@@ -1,8 +1,6 @@
-/** Image generation model settings page (Asset Maid `axt` panel "image-model" 144098; provider boxes 144108-144577). */
+/** Image generation settings page: connection, model, NovelAI sampling / ComfyUI workflow, queue and retries (used by streaming mode). */
 import { useRef, useState } from "preact/hooks";
 import {
-  CHARACTER_REFERENCE_TYPES,
-  IMAGE_SIZE_PRESETS,
   NOVELAI_MODELS,
   NOVELAI_V5_FULL_MODEL,
   NOVELAI_V5_MEDIUM_MODEL,
@@ -12,8 +10,6 @@ import {
   novelAIEffortAvailable,
   type NovelAIEffort,
   promptCodecForProvider,
-  type CharacterReferenceType,
-  type CustomImageSize,
   type GenerationProvider,
   type InlayConfig
 } from "../../../shared/contract/config.js";
@@ -24,7 +20,7 @@ import { IconButton, Select, TextField, cn, type SelectOption } from "../ui/inde
 import { useConfigForm, type ConfigForm } from "./config-form.js";
 import { AlertCircleIcon, PlugIcon, SpinnerIcon } from "./icons.js";
 import { COMMON_LABELS as C, IMAGE_LABELS as I, PAGE_TITLES } from "./labels.js";
-import { Badge, Card, ChoiceCard, Column, Columns, CommitSlider, ErrorBanner, Field, LabeledCheckbox, LoadingBox, NumberField, SaveActions, SettingsFrame, useFieldId } from "./parts.js";
+import { Badge, Card, ChoiceCard, Column, Columns, ErrorBanner, Field, LabeledCheckbox, LoadingBox, NumberField, SaveActions, SettingsFrame, Stepper, useFieldId } from "./parts.js";
 
 const PROVIDER_KINDS: Array<{ value: GenerationProvider; gradient: string }> = [
   { value: "novelai", gradient: "from-primary/28 via-primary/10 to-transparent" },
@@ -40,17 +36,6 @@ export function resolveImageConnection(connections: readonly ImageConnectionSumm
 export function connectionPatch(connections: readonly ImageConnectionSummary[], connectionId: string) {
   const connection = resolveImageConnection(connections, connectionId);
   return { image: { connectionId, provider: connection?.provider ?? "", model: "" } };
-}
-
-/** Size preset options: built-in sizes + custom sizes (`Z0`). */
-export function sizeOptions(customSizes: readonly CustomImageSize[], width: number, height: number): SelectOption[] {
-  const options: SelectOption[] = [
-    ...IMAGE_SIZE_PRESETS.map((p) => ({ value: `${p.width}x${p.height}`, label: `${p.width} × ${p.height}` })),
-    ...customSizes.map((s) => ({ value: `${s.width}x${s.height}`, label: `${s.width} × ${s.height} · ${I.customSize}` }))
-  ];
-  const current = `${width}x${height}`;
-  if (!options.some((o) => o.value === current)) options.push({ value: current, label: C.existingValue(`${width} × ${height}`) });
-  return options;
 }
 
 export function ImageModelSettingsPage() {
@@ -132,7 +117,7 @@ export function ImageModelSettingsPage() {
           <Column>
             <Field label={I.model}>
               <Select aria-label={I.modelAria} value={config.image.model} options={modelOptions}
-                onValueChange={(value) => void form.apply({ image: { model: value }, ...(kind === "novelai" && isNovelAIV5Model(value) ? { novelai: { characterReferenceEnabled: false } } : {}) })} />
+                onValueChange={(value) => void form.apply({ image: { model: value } })} />
             </Field>
             {kind === "novelai" ? <EffortField form={form} config={config} model={config.image.model || resolved?.model || ""} /> : null}
             <div class="flex flex-wrap items-center gap-2 text-xs font-bold text-muted-foreground">
@@ -149,6 +134,7 @@ export function ImageModelSettingsPage() {
           <p class="text-xs leading-relaxed text-muted-foreground">{I.unsupportedNote}</p>
         </Card>
       ) : null}
+      <QueueBox form={form} config={config} />
     </SettingsFrame>
   );
 }
@@ -172,39 +158,15 @@ function EffortField({ form, config, model }: { form: ConfigForm; config: InlayC
 
 function NovelAIBox({ form, config, model }: { form: ConfigForm; config: InlayConfig; model: string }) {
   const nai = config.novelai;
-  const v5 = isNovelAIV5Model(model);
-  const referenceDisabled = v5;
   const ids = { steps: useFieldId("ii-nai-steps"), scale: useFieldId("ii-nai-scale"), rescale: useFieldId("ii-nai-rescale") };
   const sampling = novelAISamplingOptions(model);
   const samplerOptions: SelectOption[] = sampling.samplers.map((s) => ({ value: s.value, label: s.label }));
   if (!samplerOptions.some((o) => o.value === nai.sampler)) samplerOptions.push({ value: nai.sampler, label: C.existingValue(nai.sampler), disabled: true });
   const scheduleOptions: SelectOption[] = sampling.noiseSchedules.map((s) => ({ value: s, label: s }));
   if (!scheduleOptions.some((o) => o.value === nai.noiseSchedule)) scheduleOptions.push({ value: nai.noiseSchedule, label: C.existingValue(nai.noiseSchedule), disabled: true });
-  const referenceTypes: SelectOption<CharacterReferenceType>[] = CHARACTER_REFERENCE_TYPES.map((t) => ({ value: t, label: t }));
   return (
     <Card title={I.novelaiBox} data-image-provider-settings-box="novelai">
       <Columns>
-        <Column className={cn(referenceDisabled && "opacity-45")}>
-          <div class="grid gap-3" aria-disabled={referenceDisabled || undefined} inert={referenceDisabled || undefined}>
-            <div class="flex flex-wrap items-end gap-3">
-              <LabeledCheckbox label={I.referenceEnabled} checked={nai.characterReferenceEnabled && !v5} background="promptField"
-                className="h-9" onCheckedChange={(checked) => void form.apply({ novelai: { characterReferenceEnabled: checked } })} />
-              <Field label={I.referenceType} className="min-w-40 flex-1">
-                <Select aria-label={I.referenceType} value={nai.characterReferenceType} options={referenceTypes}
-                  onValueChange={(value) => void form.apply({ novelai: { characterReferenceType: value } })} />
-              </Field>
-            </div>
-            <Field label={`${I.referenceStrength} · ${nai.characterReferenceStrength.toFixed(2)}`}>
-              <CommitSlider label={I.referenceStrength} value={nai.characterReferenceStrength} min={0} max={1} step={0.05} format={(v) => v.toFixed(2)}
-                onCommit={(value) => void form.apply({ novelai: { characterReferenceStrength: value } })} />
-            </Field>
-            <Field label={`${I.referenceFidelity} · ${nai.characterReferenceFidelity.toFixed(2)}`}>
-              <CommitSlider label={I.referenceFidelity} value={nai.characterReferenceFidelity} min={0} max={1} step={0.05} format={(v) => v.toFixed(2)}
-                onCommit={(value) => void form.apply({ novelai: { characterReferenceFidelity: value } })} />
-            </Field>
-          </div>
-          {v5 ? <p class="text-2xs text-muted-foreground">{I.referenceV5Note}</p> : null}
-        </Column>
         <Column>
           <div class="grid grid-cols-2 gap-3">
             <Field label={I.sampler}>
@@ -225,17 +187,11 @@ function NovelAIBox({ form, config, model }: { form: ConfigForm; config: InlayCo
               <NumberField id={ids.rescale} value={nai.cfgRescale} min={0} max={1} step={0.1} onValueChange={(value) => form.draft({ novelai: { cfgRescale: value } })} />
             </Field>
           </div>
-          <Field label={I.size}>
-            <Select aria-label={I.sizeAria} value={`${nai.width}x${nai.height}`} options={sizeOptions(config.runtime.customImageSizes, nai.width, nai.height)}
-              onValueChange={(value) => {
-                const [width, height] = value.split("x").map(Number);
-                if (width && height) void form.apply({ novelai: { width, height } });
-              }} />
-          </Field>
+        </Column>
+        <Column>
           <div class="grid gap-2">
             <LabeledCheckbox label={I.qualityToggle} checked={nai.qualityToggle} background="promptField" className="h-9 w-full" onCheckedChange={(checked) => void form.apply({ novelai: { qualityToggle: checked } })} />
             <LabeledCheckbox label={I.useOrder} checked={nai.useOrder} background="promptField" className="h-9 w-full" onCheckedChange={(checked) => void form.apply({ novelai: { useOrder: checked } })} />
-            <LabeledCheckbox label={I.useCoords} checked={nai.useCoords} background="promptField" className="h-9 w-full" onCheckedChange={(checked) => void form.apply({ novelai: { useCoords: checked } })} />
           </div>
         </Column>
       </Columns>
@@ -253,6 +209,8 @@ function ComfyBox({ form, config }: { form: ConfigForm; config: InlayConfig }) {
             <TextField id={ids.workflow} className="bg-surface-prompt-field" value={config.image.comfyuiWorkflowId} aria-label={I.workflowIdAria} autoComplete="off"
               onInput={(event) => form.draft({ image: { comfyuiWorkflowId: (event.currentTarget as HTMLInputElement).value } })} />
           </Field>
+        </Column>
+        <Column>
           <Field label={I.timeout} htmlFor={ids.timeout}>
             <div class="flex items-center gap-2">
               <NumberField id={ids.timeout} aria-label={I.timeoutAria} value={Math.round(config.runtime.comfyuiCompletionTimeoutMs / 1000)} min={1} max={3600} step={1}
@@ -261,12 +219,25 @@ function ComfyBox({ form, config }: { form: ConfigForm; config: InlayConfig }) {
             </div>
           </Field>
         </Column>
-        <Column>
-          <LabeledCheckbox label={I.characterReference} checked={config.runtime.comfyuiCharacterReferenceEnabled} background="promptField" className="h-9 w-full"
-            onCheckedChange={(checked) => void form.apply({ runtime: { comfyuiCharacterReferenceEnabled: checked } })} />
-          <LabeledCheckbox label={I.outfitReference} checked={config.runtime.comfyuiOutfitReferenceEnabled} background="promptField" className="h-9 w-full"
-            onCheckedChange={(checked) => void form.apply({ runtime: { comfyuiOutfitReferenceEnabled: checked } })} />
-        </Column>
+      </Columns>
+    </Card>
+  );
+}
+
+/** Request queue and automatic retries (apply to every image request). */
+function QueueBox({ form, config }: { form: ConfigForm; config: InlayConfig }) {
+  const runtime = config.runtime;
+  return (
+    <Card title={I.queueBox} data-image-provider-settings-box="queue">
+      <Columns>
+        <Field label={I.queue.title} hint={I.queue.description}>
+          <Stepper value={runtime.novelaiParallelIntervalSec} label={I.queue.title} format={C.seconds} decreaseLabel={I.queue.decrease} increaseLabel={I.queue.increase}
+            min={0} max={30} onChange={(value) => void form.apply({ runtime: { novelaiCallMode: "sequential", novelaiParallelIntervalSec: value } })} />
+        </Field>
+        <Field label={I.retry.title} hint={I.retry.description}>
+          <Stepper value={runtime.generationAutoRetryCount} label={I.retry.title} format={C.times} decreaseLabel={I.retry.decrease} increaseLabel={I.retry.increase}
+            min={0} max={10} onChange={(value) => void form.apply({ runtime: { generationAutoRetryCount: value } })} />
+        </Field>
       </Columns>
     </Card>
   );

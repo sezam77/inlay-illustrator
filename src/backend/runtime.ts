@@ -1,5 +1,5 @@
 /**
- * Per-user backend runtime: services (createServicesRegistry) + feature modules (pipeline, analysis) + the RPC router.
+ * Per-user backend runtime: services (createServicesRegistry) + feature modules (streaming) + the RPC router.
  * `src/backend.ts` wires it to the Spindle host; tests build it over the fake host.
  */
 import { createRouter, type Router } from "./rpc/router.js";
@@ -19,7 +19,7 @@ export interface BackendRuntime {
   context(userId: string | undefined, meta?: { clientId?: string; frontendSessionId?: string }): RpcContext;
   /** Every user that has a runtime (host events without userId fan out to these). */
   users(): Array<string | undefined>;
-  /** Fetch-bridge answers, then RPC requests. True when consumed. */
+  /** RPC requests. True when consumed. */
   handleFrontendMessage(payload: unknown, userId: string, frontendSessionId?: string): Promise<boolean>;
   dispose(): void;
 }
@@ -49,7 +49,7 @@ export function createBackendRuntime(options: BackendRuntimeOptions): BackendRun
 
   // User-scoped installs: host events carry no userId (the owner) and frontend messages the installer's real userId. The
   // first real userId seen is taken as that owner: both share whichever runtime was built first ("" when a host event
-  // came before any frontend message), so one host event never runs two pipelines for the same person.
+  // came before any frontend message), so one host event never runs two controllers for the same person.
   let first: string | undefined | null = null;
   let owner: string | undefined;
   const runtimeUser = (userId: string | undefined): string | undefined => {
@@ -59,7 +59,6 @@ export function createBackendRuntime(options: BackendRuntimeOptions): BackendRun
   };
   const registry: ServicesRegistry = {
     get: (userId) => servicesByUser.get(runtimeUser(userId)),
-    acceptFrontendMessage: (payload, userId) => servicesByUser.acceptFrontendMessage(payload, runtimeUser(userId)),
     all: () => servicesByUser.all(),
   };
 
@@ -107,7 +106,6 @@ export function createBackendRuntime(options: BackendRuntimeOptions): BackendRun
     context,
     users: () => [...modulesByUser.keys()].map((key) => (key === "" ? undefined : key)),
     async handleFrontendMessage(payload, userId, frontendSessionId) {
-      if (registry.acceptFrontendMessage(payload, userId)) return true;
       return router.handleFrontendMessage(payload, userId, frontendSessionId);
     },
     dispose() {

@@ -1,18 +1,14 @@
-/** Drawer-tab launcher + status panel: backend status, running jobs, quick settings, open buttons. */
-import { useState } from "preact/hooks";
-import { AppContext, useAppState, useRpcQuery, type AppController } from "../state/app-state.js";
-import { RUNTIME_CORNER_OPTIONS, type RuntimeCorner, type RuntimeCornerPreference } from "../chat/corner.js";
+/** Drawer-tab launcher + status panel: backend status, streaming on / off, open button. */
+import { useEffect, useState } from "preact/hooks";
+import type { ForkSettings } from "../../shared/contract/fork.js";
+import { AppContext, useApp, useAppState, useRpcQuery, type AppController } from "../state/app-state.js";
 import { LAUNCHER_LABELS as L } from "./labels.js";
 import { resolveImageConnection } from "./settings/image-model.js";
-import { useStore, type FrontendStore } from "./store.js";
-import { Button, Select, SettingsIcon, Switch, cn } from "./ui/index.js";
+import { Button, Switch, cn } from "./ui/index.js";
 
 export type LauncherPanelProps = {
   app: AppController;
-  store: FrontendStore;
   onOpen: () => void;
-  onOpenSettings: () => void;
-  corner: Pick<RuntimeCornerPreference, "get" | "set">;
 };
 
 export function LauncherPanel(props: LauncherPanelProps) {
@@ -32,55 +28,68 @@ function StatusRow({ label, value, tone }: { label: string; value: string; tone?
   );
 }
 
-function LauncherBody({ app, store, onOpen, onOpenSettings, corner: cornerPreference }: LauncherPanelProps) {
-  const snapshot = useStore(store);
+/** The streaming settings, kept current through `fork.settings.changed`. */
+function useForkSettings(ready: boolean): [ForkSettings | null, (next: ForkSettings) => void] {
+  const app = useApp();
+  const [settings, setSettings] = useState<ForkSettings | null>(null);
+  useEffect(() => {
+    if (!ready) return;
+    let alive = true;
+    app.call("fork.settings.get", {}).then((r) => alive && setSettings(r.settings)).catch(() => undefined);
+    const off = app.client.on("fork.settings.changed", (event) => setSettings(event.settings));
+    return () => {
+      alive = false;
+      off();
+    };
+  }, [app, ready]);
+  return [settings, setSettings];
+}
+
+function LauncherBody({ app, onOpen }: LauncherPanelProps) {
   const connection = useAppState((s) => s.connection);
   const connectionError = useAppState((s) => s.connectionError);
   const status = useAppState((s) => s.status);
-  const characterName = useAppState((s) => s.characters?.find((c) => c.characterId === s.status?.activeCharacterId)?.name ?? null);
-  const generationJobs = useAppState((s) => Object.values(s.generationJobs));
-  const analysisJobs = useAppState((s) => Object.values(s.analysisJobs).filter((job) => !job.finishedAt));
-  const chatSettings = useAppState((s) => s.chatImageGeneration);
   // "" is the Lumiverse default connection: connected when some connection resolves (unknown until the list loads).
   const connectionId = useAppState((s) => s.config?.image.connectionId);
   const imageConnections = useRpcQuery("connections.listImage", connection === "ready" ? {} : null, [connectionId]).data?.connections;
   const imageConnected = connectionId === undefined || !imageConnections || !!resolveImageConnection(imageConnections, connectionId);
-  const [corner, setCorner] = useState<RuntimeCorner>(cornerPreference.get());
+  const [fork, setFork] = useForkSettings(connection === "ready");
+
+  const toggleStreaming = async (enabled: boolean) => {
+    if (!fork) return;
+    const previous = fork;
+    setFork({ ...fork, streaming: { ...fork.streaming, enabled } });
+    try {
+      const { settings } = await app.call("fork.settings.set", { settings: { ...previous, streaming: { ...previous.streaming, enabled } } });
+      setFork(settings);
+    } catch (error) {
+      setFork(previous);
+      app.notifyError(error);
+    }
+  };
 
   const connectionText = connection === "ready" ? L.ready : connection === "error" ? `${L.error}: ${connectionError?.message ?? ""}` : L.connecting;
-  const jobs = [...generationJobs.map((job) => job.progress.label), ...analysisJobs.map((job) => job.progress.label)];
   return (
     <div class="grid gap-3 p-3 text-foreground" data-ii-launcher="">
       <div class="grid gap-1">
         <h2 class="text-sm font-extrabold">{L.title}</h2>
         <p class="text-xs leading-relaxed text-muted-foreground">{L.subtitle}</p>
       </div>
-      <div class="grid grid-cols-[minmax(0,1fr)_auto] gap-1.5">
-        <Button className="w-full" onClick={onOpen} aria-pressed={snapshot.overlayOpen}>{L.open}</Button>
-        <Button variant="subtle" size="icon" aria-label={L.settings} title={L.settings} onClick={onOpenSettings}><SettingsIcon /></Button>
-      </div>
-      <section class="grid rounded-md bg-card px-3 py-2" role="status" aria-live="polite" aria-label={L.status}>
-        <StatusRow label={L.backend} value={connectionText} tone={connection === "error" ? "danger" : connection === "ready" ? "success" : undefined} />
-        <StatusRow label={L.character} value={characterName ?? L.none} />
-        <StatusRow label={L.imageProvider} value={!imageConnected ? L.notConnected : status?.generationProvider ?? "-"} tone={!imageConnected ? "warning" : undefined} />
-        {status?.missingPermissions.length ? <StatusRow label={L.permissions} value={L.missing(status.missingPermissions.join(", "))} tone="warning" /> : null}
-        <StatusRow label={L.jobs} value={jobs.length ? jobs.join(" · ") : L.idle} />
-      </section>
-      {chatSettings ? (
+      <Button className="w-full" onClick={onOpen}>{L.open}</Button>
+      {fork ? (
         <label class="flex items-center justify-between gap-3 rounded-md bg-card px-3 py-2">
           <span class="grid gap-0.5">
-            <span class="text-xs font-bold">{L.autoGeneration}</span>
-            <span class="text-2xs text-muted-foreground">{L.autoGenerationHint}</span>
+            <span class="text-xs font-bold">{L.streaming}</span>
+            <span class="text-2xs text-muted-foreground">{L.streamingHint}</span>
           </span>
-          <Switch aria-label={L.autoGeneration} checked={chatSettings.autoGenerationEnabled} onCheckedChange={(checked) => void app.setChatImageGeneration({ ...chatSettings, autoGenerationEnabled: checked })} />
+          <Switch aria-label={L.streaming} checked={fork.streaming.enabled} onCheckedChange={(checked) => void toggleStreaming(checked)} />
         </label>
       ) : null}
-      <div class="flex items-center justify-between gap-3 rounded-md bg-card px-3 py-2">
-        <span class="text-xs font-bold" id="ii-launcher-runtime-corner">{L.runtimeCorner}</span>
-        <div class="w-36">
-          <Select<RuntimeCorner> native aria-labelledby="ii-launcher-runtime-corner" value={corner} options={RUNTIME_CORNER_OPTIONS} onValueChange={(value) => { setCorner(value); cornerPreference.set(value); }} />
-        </div>
-      </div>
+      <section class="grid rounded-md bg-card px-3 py-2" role="status" aria-live="polite" aria-label={L.status}>
+        <StatusRow label={L.backend} value={connectionText} tone={connection === "error" ? "danger" : connection === "ready" ? "success" : undefined} />
+        <StatusRow label={L.imageProvider} value={!imageConnected ? L.notConnected : status?.generationProvider ?? "-"} tone={!imageConnected ? "warning" : undefined} />
+        {status?.missingPermissions.length ? <StatusRow label={L.permissions} value={L.missing(status.missingPermissions.join(", "))} tone="warning" /> : null}
+      </section>
     </div>
   );
 }

@@ -4,7 +4,7 @@
  */
 import { beforeAll, beforeEach, describe, expect, test } from "bun:test";
 import type { InterceptorResultDTO, LlmMessageDTO } from "lumiverse-spindle-types";
-import { createRequest, isRpcResponse, renderIllustrationBlock, RPC_METHODS } from "./shared/contract/index.js";
+import { createRequest, isRpcResponse, RPC_METHODS, STREAM_PLACEHOLDER } from "./shared/contract/index.js";
 import { createFakeHost, type FakeHost } from "./backend/testing/fake-host.js";
 
 type Interceptor = (messages: LlmMessageDTO[], context: unknown) => Promise<LlmMessageDTO[] | InterceptorResultDTO>;
@@ -34,7 +34,7 @@ async function rpc(method: string, params: Record<string, unknown>): Promise<Rec
 describe("backend wiring", () => {
   test("registers the interceptor and the host event listeners", () => {
     expect(fake.interceptors.length).toBe(1);
-    for (const event of ["GENERATION_ENDED", "MESSAGE_SWIPED", "MESSAGE_DELETED", "CHARACTER_EDITED"]) {
+    for (const event of ["GENERATION_STARTED", "GENERATION_ENDED", "GENERATION_STOPPED", "STREAM_TOKEN_RECEIVED", "MESSAGE_SWIPED", "MESSAGE_DELETED", "CHARACTER_EDITED"]) {
       expect(fake.eventHandlers.get(event)?.size ?? 0).toBeGreaterThan(0);
     }
   });
@@ -64,25 +64,14 @@ describe("backend wiring", () => {
   });
 });
 
-describe("primary-model context interceptor", () => {
-  test("strips baked illustration blocks and keeps non-content data", async () => {
-    const block = renderIllustrationBlock({
-      chatId: "c", messageId: "m", swipeId: 0, messageKey: "illustration:m@0", revisionId: "r", slotId: "illustration:m@0:slot:0",
-      slotIndex: 0, entryId: "e", assetName: "a", imageId: "i", entryIndex: 1, entryCount: 1, canRegenerate: true, imageIndex: 0,
-    });
-    const legacy = '<!-- inlay_illustrator -->\n<div data-inlay-illustrator="true"><img src="/generated.png"></div>';
-    const imagePart = { type: "image" as const, data: "image-data", mime_type: "image/png" };
-    const assistant: LlmMessageDTO = { role: "assistant", content: `First.\n\n${block}\n\nSecond.`, name: "narrator", sourceMessageId: "a-1" } as LlmMessageDTO;
-    const multipart: LlmMessageDTO = { role: "assistant", content: [{ type: "text", text: `Before.\n\n${legacy}\n\nAfter.` }, imagePart] };
+describe("streaming interceptor", () => {
+  test("streaming off: messages pass through, a leftover placeholder is removed", async () => {
     const plain: LlmMessageDTO = { role: "user", content: "hello" };
+    const withPlaceholder: LlmMessageDTO = { role: "system", content: `Rules.${STREAM_PLACEHOLDER}` };
     const interceptor = fake.interceptors[0]!.handler as Interceptor;
-    const result = await interceptor([plain, assistant, multipart], { generationType: "normal" });
+    const result = await interceptor([plain, withPlaceholder], { generationType: "normal" });
     if (!Array.isArray(result)) throw new Error("Expected messages.");
     expect(result[0]).toBe(plain);
-    expect(result[1]).toMatchObject({ content: "First.\n\nSecond.", name: "narrator", sourceMessageId: "a-1" });
-    const parts = result[2]!.content as Array<Record<string, unknown>>;
-    expect(parts[0]).toEqual({ type: "text", text: "Before.\n\nAfter." });
-    expect(parts[1]).toBe(imagePart);
-    expect(String(assistant.content)).toContain("inlay_illustrator");
+    expect(result[1]).toMatchObject({ role: "system", content: "Rules." });
   });
 });

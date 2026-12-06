@@ -15,18 +15,11 @@ describe("createServices", () => {
     expect(fake.logs).toEqual([{ level: "warn", message: "[Inlay:test] hello" }]);
   });
 
-  test("registry: one service set per user; frontend bridge answers are routed", async () => {
+  test("registry: one service set per user", () => {
     const fake = createFakeHost();
     const registry = createServicesRegistry(fake.host);
     expect(registry.get("u1")).toBe(registry.get("u1"));
     expect(registry.get("u1")).not.toBe(registry.get("u2"));
-    const services = registry.get("u1");
-    fake.onSend = (payload) => {
-      const p = payload as { type: string; requestId: string };
-      if (p.type === "inlay-illustrator:fetch-request") queueMicrotask(() => registry.acceptFrontendMessage({ type: "inlay-illustrator:fetch-response", requestId: p.requestId, json: { ok: true } }, "u1"));
-    };
-    expect(await services.imageBytes.getJson<unknown>("/api/v1/characters/c1/gallery")).toEqual({ ok: true });
-    expect(registry.acceptFrontendMessage({ type: "unrelated" }, "u1")).toBe(false);
     expect(registry.all()).toHaveLength(2);
   });
 });

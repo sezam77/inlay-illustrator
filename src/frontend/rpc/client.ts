@@ -1,5 +1,5 @@
 /**
- * Frontend RPC client (spec: docs/CONTRACT.md §7, src/shared/contract/rpc.ts).
+ * Frontend RPC client (protocol: src/shared/contract/rpc.ts).
  * - Requests are paired with responses by `requestId`; each call has a timeout.
  * - Events are dispatched to per-event and catch-all listeners.
  * - Non-RPC backend messages (fetch bridge requests, ...) go to `onForeign` listeners.

@@ -617,7 +617,7 @@ export function createImageService(deps: ImageServiceDeps): ImageService {
           } catch (error) {
             if (isAbortLike(error) || signal?.aborted) throw abortError(signal?.reason);
             // Another image is being drawn on the account (a shared key, another device): that is a wait, not a failed
-            // attempt, so it is waited out here even when the caller does the retrying (`retries: 0`, the chat pipeline).
+            // attempt, so it is waited out here even when the caller does the retrying (`retries: 0`).
             if (isConcurrentLockError(error) && lockWaitedMs < LOCKED_WAIT_BUDGET_MS) {
               lockWaits += 1;
               const delay = Math.min(LOCKED_RETRY_MAX_MS, LOCKED_RETRY_STEP_MS * lockWaits, LOCKED_WAIT_BUDGET_MS - lockWaitedMs);
