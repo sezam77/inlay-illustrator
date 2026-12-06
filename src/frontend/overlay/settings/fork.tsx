@@ -203,7 +203,7 @@ export function ForkStreamingPage() {
         </div>
         <SwitchRow
           title="Persona profiles"
-          description="The model also writes a profile and outfits for your persona (from the persona description it already has) and can draw your persona in the illustrations. Off: your persona is the camera and never drawn. A custom instruction without {{persona_rules}} gets the persona rules added at the end; remove its own point-of-view paragraph."
+          description="The model also writes a profile and outfits for your persona (from the persona description it already has) and can draw your persona in the illustrations. Off: your persona is the camera and never drawn. The rules go where the instruction has {{persona_rules}}; an instruction without it gets nothing added."
           checked={s.personaProfiles}
           onCheckedChange={(personaProfiles) => set({ personaProfiles })}
         />

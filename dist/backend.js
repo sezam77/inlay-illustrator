@@ -59684,10 +59684,7 @@ function renderInstruction(settings, profiles, userName = "") {
   }).join(settings.knownWithTags || withOutfits ? "; " : ", ") : "none yet";
   const ratings = splitCsv(settings.ratingTags).join(", ") || "sfw, nsfw";
   const personaRules = settings.personaProfiles ? STREAM_PERSONA_RULES : STREAM_POV_RULES;
-  const template = settings.instruction.includes("{{persona_rules}}") || !settings.personaProfiles ? settings.instruction : `${settings.instruction.trimEnd()}
-
-${personaRules}`;
-  return template.replace(/\{\{persona_rules\}\}/gu, personaRules).replace(/\{\{known_characters\}\}/gu, known).replace(/\{\{rating_tags\}\}/gu, ratings).replace(/\{\{max_images\}\}/gu, String(settings.maxImagesPerReply)).replace(/\{\{user\}\}/giu, userName || "the user");
+  return settings.instruction.replace(/\{\{persona_rules\}\}/gu, personaRules).replace(/\{\{known_characters\}\}/gu, known).replace(/\{\{rating_tags\}\}/gu, ratings).replace(/\{\{max_images\}\}/gu, String(settings.maxImagesPerReply)).replace(/\{\{user\}\}/giu, userName || "the user");
 }
 
 // src/backend/fork/streaming.ts

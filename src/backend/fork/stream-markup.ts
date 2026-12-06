@@ -558,9 +558,8 @@ export function renderInstruction(settings: StreamingSettings, profiles: readonl
     : "none yet";
   const ratings = splitCsv(settings.ratingTags).join(", ") || "sfw, nsfw";
   const personaRules = settings.personaProfiles ? STREAM_PERSONA_RULES : STREAM_POV_RULES;
-  // A custom instruction without the placeholder still gets the persona rules when they are on.
-  const template = settings.instruction.includes("{{persona_rules}}") || !settings.personaProfiles ? settings.instruction : `${settings.instruction.trimEnd()}\n\n${personaRules}`;
-  return template
+  // Only where the instruction has the placeholder: nothing is added to an instruction without one.
+  return settings.instruction
     .replace(/\{\{persona_rules\}\}/gu, personaRules)
     .replace(/\{\{known_characters\}\}/gu, known)
     .replace(/\{\{rating_tags\}\}/gu, ratings)
